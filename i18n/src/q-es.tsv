@@ -4,16 +4,16 @@ m01-pca.title	Guía de Aprendizaje de Fundamentos
 m01-pca.nextLabel	Continúa con el Módulo 02 - Mecánica de campo de un árbitro
 m02-mkc.title	Fundamentos - Mecánica de campo de un árbitro
 m02-mkc.nextLabel	Continúa con las presentaciones - De los Fundamentos al Apéndice 4
-m02-mkc.0.q	Según la descripción general del Sistema de Un Árbitro, ¿cuáles son los «Cuatro Elementos Esenciales» que el árbitro debe intentar mantener siempre a la vista?
-m02-mkc.0.o0	La pelota, los jugadores a la defensiva, los jugadores a la ofensiva y la base o la zona de la jugada
-m02-mkc.0.o1	La pelota, los corredores, los entrenadores y el marcador
-m02-mkc.0.o2	El lanzador, el receptor, el bateador y el infield
-m02-mkc.0.o3	La pelota, los fildeadores, las líneas de foul y los dugouts
-m02-mkc.1.q	En el Sistema de Un Árbitro, ¿qué debe hacer el árbitro en cada bola bateada, antes de dictaminar nada?
-m02-mkc.1.o0	Permanecer detrás del plato hasta que se fildee la pelota
-m02-mkc.1.o1	Salir rápidamente de detrás del plato hacia el infield para tener la mejor visión de la jugada
-m02-mkc.1.o2	Pedir «Time» de inmediato para reordenar la defensa
-m02-mkc.1.o3	Moverse directamente a primera base sin importar adónde se batee la pelota
+m02-mkc.0.q	En el Sistema de Un Árbitro, ¿cuáles son los Cuatro Elementos Esenciales que el árbitro intenta mantener a la vista?
+m02-mkc.0.o0	La pelota, la defensa, la ofensiva y la base o la zona de la jugada
+m02-mkc.0.o1	La pelota, los corredores, los coaches de base y la base
+m02-mkc.0.o2	La pelota, el lanzador, el bateador-corredor y la primera base
+m02-mkc.0.o3	La pelota, los fildeadores, las líneas de foul y el plato de home
+m02-mkc.1.q	En el Sistema de Un Árbitro, batean una pelota cerca de la línea de foul. ¿Qué hace el árbitro de home para decidir fair o foul?
+m02-mkc.1.o0	Ir a la línea y colocarse a horcajadas sobre ella
+m02-mkc.1.o1	Quedarse detrás del receptor y mirar a lo largo de la línea
+m02-mkc.1.o2	Salir por delante del plato hacia la zona del lanzador
+m02-mkc.1.o3	Esperar a que un fildeador la toque y juzgar desde ahí
 m02-mkc.2.q	Según la sección de Convenciones, ¿cómo se denomina al árbitro de home en todo este manual?
 m02-mkc.2.o0	«Umpire-in-Chief» o «UIC»
 m02-mkc.2.o1	«Home» o «HU»
@@ -24,11 +24,11 @@ m02-mkc.3.o0	Tres
 m02-mkc.3.o1	Siete
 m02-mkc.3.o2	Cinco
 m02-mkc.3.o3	Diez
-m02-mkc.4.q	En cada bola bateada, ¿por qué lado indica el manual que debe salir el árbitro de home de detrás del receptor?
-m02-mkc.4.o0	Por el lado derecho, salvo que el bateador sea zurdo
-m02-mkc.4.o1	Por el lado más cercano a donde se bateó la pelota
-m02-mkc.4.o2	Directamente por el centro, entre el receptor y el bateador
-m02-mkc.4.o3	Por el lado izquierdo, incluso con un bateador zurdo
+m02-mkc.4.q	En el Sistema de Un Árbitro, ¿qué hace primero el árbitro de home, antes de colocarse detrás del receptor?
+m02-mkc.4.o0	Barrer el plato y comprobar que el campo está despejado y listo
+m02-mkc.4.o1	Revisar las alineaciones con ambos entrenadores
+m02-mkc.4.o2	Revisar el guante del lanzador y las pelotas del partido
+m02-mkc.4.o3	Acordar con el receptor el número de lanzamientos de calentamiento
 m02-pca.title	Fundamentos - Mecánica de campo de un árbitro
 m02-pca.nextLabel	Continúa con el Módulo 03 - Mecánica de campo de dos árbitros
 m02-pca.0.q	No hay corredores en base y el bateador batea un rodado rutinario al shortstop. Según la mecánica de «Sin corredores en base», ¿hacia dónde debe moverse el árbitro de home para tener la mejor visión de la jugada?
@@ -46,41 +46,41 @@ m02-pca.2.o0	Hacia delante del plato, en dirección a la zona del lanzador
 m02-pca.2.o1	Hacia la línea de foul del jardín derecho
 m02-pca.2.o2	Directamente detrás de segunda base
 m02-pca.2.o3	Hacia el territorio de foul, en dirección a tercera base
-m02-pca.3.q	El árbitro de home se ha movido a la posición para una posible jugada en primera base sobre un rodado. ¿Qué secuencia prescribe el manual para dictaminar?
-m02-pca.3.o0	Dictaminar de inmediato al ver el tiro y luego confirmar con una señal
-m02-pca.3.o1	Señalar primero y después cantar verbalmente
+m02-pca.3.q	El árbitro de home se ha colocado para una posible jugada en primera base en un roletazo. ¿Qué secuencia da el manual para tomar la decisión?
+m02-pca.3.o0	Cantar cuando llega la pelota y después parar y señalar
+m02-pca.3.o1	Señalar primero y después dar la decisión verbal
 m02-pca.3.o2	Parar… Esperar… Dictaminar y señalar
-m02-pca.3.o3	Moverse continuamente mientras se dictamina para mantener el ángulo sobre la jugada
+m02-pca.3.o3	Cantar sin dejar de moverse, para seguir el ritmo de la jugada
 m02-pca.4.q	Se batea un fly hacia el outfield sin corredores en base. Antes de moverse hacia la base donde se hará la jugada, ¿qué debe juzgar el árbitro?
 m02-pca.4.o0	Solo si la pelota es fair o foul
-m02-pca.4.o1	La distancia de despegue del corredor
-m02-pca.4.o2	Si el fildeador es zurdo o diestro
+m02-pca.4.o1	Si el bateador-corredor ha pisado la primera base
+m02-pca.4.o2	Si el fildeador puede tirar a tiempo
 m02-pca.4.o3	Si hay atrapada o no
-m02-pca.5.q	La pelota ha regresado al infield tras una jugada en el outfield y el juego se ha detenido por completo. Según el manual, ¿qué debe hacer el árbitro de home?
-m02-pca.5.o0	Puede dictaminar y señalar «Time»
-m02-pca.5.o1	Seguir persiguiendo activamente la jugada por si un corredor intenta avanzar de nuevo
-m02-pca.5.o2	Regresar de inmediato a la zona del dugout
-m02-pca.5.o3	Convocar automáticamente una conferencia con los entrenadores
+m02-pca.5.q	La pelota ha vuelto al cuadro tras una jugada en los jardines y toda la acción ha terminado. ¿Qué dice el manual que puede hacer el árbitro de home?
+m02-pca.5.o0	Cantar y señalar "Tiempo" y volver detrás del plato
+m02-pca.5.o1	Seguir moviéndose con los corredores hasta que el lanzador esté en la placa
+m02-pca.5.o2	Volver detrás del plato sin cantar "Tiempo"
+m02-pca.5.o3	Cantar "Tiempo" solo cuando el receptor esté de nuevo detrás del plato
 m02-pca.6.q	Con corredores en primera y segunda base, se batea un fly hacia el jardín izquierdo que puede ser atrapado o no. De acuerdo con la instrucción del Sistema de Un Árbitro de dar prioridad en el posicionamiento, ¿qué corredor debe influir más en la posición del árbitro?
 m02-pca.6.o0	El bateador-corredor que va hacia primera base
 m02-pca.6.o1	El corredor de primera base
 m02-pca.6.o2	El corredor de segunda base (el corredor adelantado)
 m02-pca.6.o3	El corredor que esté físicamente más cerca de la posición actual del árbitro
-m02-pca.7.q	Se batea un rodado con un corredor en primera base. El tiro a primera para el bateador-corredor parece una jugada rutinaria y sin oposición, pero el corredor de primera puede intentar avanzar con el tiro. ¿Qué indica el manual que debe hacer el árbitro?
-m02-pca.7.o0	Permanecer fijo en la jugada de primera base hasta que termine por completo
-m02-pca.7.o1	Desplazarse hacia donde puede producirse la siguiente jugada, sobre todo porque es una posible jugada de tag
-m02-pca.7.o2	Pedir «Time» de inmediato en cuanto se suelta el tiro a primera
-m02-pca.7.o3	Moverse al outfield para preparar al siguiente bateador
+m02-pca.7.q	Con un corredor en primera, la primera jugada es un tiro rutinario a primera, pero el corredor de primera puede intentar avanzar. ¿Qué indica el manual que haga el árbitro?
+m02-pca.7.o0	Quedarse en la jugada de primera hasta que termine
+m02-pca.7.o1	Desplazarse hacia la siguiente jugada posible, sobre todo si es de tag
+m02-pca.7.o2	Cantar "Tiempo" en cuanto se suelta el tiro
+m02-pca.7.o3	Mirar la pelota hasta que se devuelva al lanzador
 m02-pca.8.q	Se batea con fuerza un rodado por la línea de tercera base con un corredor en tercera. Además de moverse hacia el territorio de foul en dirección a tercera base, ¿qué responsabilidad adicional asigna el manual al árbitro en esta situación?
 m02-pca.8.o0	Mantenerse cerca de la línea para dictaminar fair/foul
 m02-pca.8.o1	Señalar «Out» de inmediato antes de que termine la jugada
 m02-pca.8.o2	Declarar out al corredor por correr fuera de la línea de base
 m02-pca.8.o3	Pedir ayuda al coach de tercera base
-m02-pca.9.q	Mientras se mueve con decisión para ponerse en posición para una jugada que se está desarrollando, ¿qué principio de posicionamiento debe observar el árbitro, según la descripción general del Sistema de Un Árbitro?
-m02-pca.9.o0	Colocarse siempre exactamente a mitad de camino entre las dos bases implicadas en la jugada
-m02-pca.9.o1	Asegurarse de que la posición elegida no lo ponga en el camino de un jugador ni de una pelota lanzada
-m02-pca.9.o2	Mirar siempre al lanzador, sin importar dónde se desarrolle la jugada
-m02-pca.9.o3	Mantener siempre una distancia fija respecto a la base
+m02-pca.9.q	Mientras te mueves con decisión hacia una jugada que se está desarrollando, ¿qué dice la introducción del Sistema de Un Árbitro que no debe hacer la posición que elijas?
+m02-pca.9.o0	Ponerte en el camino de un jugador o de una pelota lanzada
+m02-pca.9.o1	Alejarte más de unos pasos del plato de home
+m02-pca.9.o2	Dejarte de espaldas a la zona del lanzador
+m02-pca.9.o3	Llevarte a territorio foul
 m03-mkc.title	Fundamentos - Mecánica de campo de dos árbitros
 m03-mkc.nextLabel	Continúa con las presentaciones - De los Fundamentos al Apéndice 4
 m03-pca.title	Fundamentos - Mecánica de campo de dos árbitros
@@ -176,17 +176,17 @@ m07-pca.title	Apéndice 5b: Sistema de tres árbitros
 m07-pca.nextLabel	Continúa con la presentación - Apéndice 5c y d: Sistemas de cuatro, cinco y seis árbitros
 m08-pca.title	Apéndice 5c y d: Sistemas de cuatro, cinco y seis árbitros
 m08-pca.nextLabel	Has completado los ocho módulos obligatorios - consulta tu registro completo de evaluaciones
-m02-pca.10.q	En el Sistema de Un Árbitro, ¿dónde se coloca el árbitro de home entre entradas?
-m02-pca.10.o0	En la placa del lanzador, mirando hacia home
-m02-pca.10.o1	Detrás del receptor en todo momento
-m02-pca.10.o2	A aproximadamente un tercio del camino de home hacia primera base en una media entrada y hacia tercera base en la otra, a unos 30 cm (12 pulgadas) de la línea, en territorio de foul
-m02-pca.10.o3	En segunda base, mirando hacia home
+m02-pca.10.q	Entre entradas en el Sistema de Un Árbitro, ¿dónde se coloca el árbitro de home?
+m02-pca.10.o0	A un tercio de una línea de foul, 30 cm dentro del territorio foul
+m02-pca.10.o1	A mitad de una línea de foul, sobre la propia línea
+m02-pca.10.o2	Delante del plato de home, de frente al círculo del lanzador
+m02-pca.10.o3	Cerca del círculo del lanzador, de frente a home
 m02-pca.10.why	El árbitro se coloca mirando al cuadro con las manos relajadas a los lados y la máscara bajo el brazo izquierdo.
 m02-pca.11.q	Entre entradas en el Sistema de Un Árbitro, ¿de qué lado se coloca el árbitro de home?
-m02-pca.11.o0	Siempre del lado de tercera base
-m02-pca.11.o1	Siempre del lado de primera base
-m02-pca.11.o2	Del lado del equipo que sale al campo
-m02-pca.11.o3	Del lado del equipo que sale del campo
+m02-pca.11.o0	El lado del equipo que sale a defender
+m02-pca.11.o1	El lado del equipo que sale del campo
+m02-pca.11.o2	El lado del banquillo del equipo local
+m02-pca.11.o3	El lado del banquillo del equipo visitante
 m02-pca.11.why	El árbitro también apura a los equipos para que entren y salgan del campo.
 m02-pca.12.q	¿Cuántos lanzamientos de calentamiento se permiten al inicio de cada entrada después de la primera?
 m02-pca.12.o0	Cinco
@@ -212,29 +212,29 @@ m02-pca.15.o1	Al corredor de adelante
 m02-pca.15.o2	Al jugador de campo que tiene la pelota
 m02-pca.15.o3	Al bateador-corredor
 m02-pca.15.why	En cada batazo el árbitro sale de detrás del plato hacia el cuadro para tener la mejor vista de la jugada que se desarrolla.
-m02-pca.16.q	¿Qué dice el manual del Sistema de Un Árbitro sobre cantar una jugada que no sea cantar bolas y strikes?
-m02-pca.16.o0	Esperar a que el entrenador pregunte
-m02-pca.16.o1	Nunca se debe cantar una jugada sin salir de detrás del plato, salvo en home
-m02-pca.16.o2	Cantar las jugadas desde detrás del plato para no estorbar
-m02-pca.16.o3	Cantar la jugada antes de que llegue la pelota
-m02-pca.16.why	El árbitro único no tiene compañero que le ayude, así que debe moverse con determinación para obtener la mejor posición posible, detenerse y cantar la jugada.
-m02-pca.17.q	¿Por qué debe saber el árbitro del Sistema de Un Árbitro dónde están los corredores cada vez que se lanza la pelota?
-m02-pca.17.o0	Para hacer señales a los entrenadores
-m02-pca.17.o1	Para contar el número de tiros
-m02-pca.17.o2	Para saber qué base limpiar
-m02-pca.17.o3	Por si la pelota sale del campo de juego
+m02-pca.16.q	Aparte de bolas y strikes, ¿qué dice el Sistema de Un Árbitro sobre desde dónde tomar tus decisiones?
+m02-pca.16.o0	Salir de detrás del plato antes de tomar cualquier decisión
+m02-pca.16.o1	Decidir desde detrás del plato, para no estorbar a los jugadores
+m02-pca.16.o2	Salir solo cuando la jugada es en segunda o tercera base
+m02-pca.16.o3	Salir solo cuando es probable que un entrenador cuestione la decisión
+m02-pca.16.why	El manual dice que nunca debes tomar una decisión sin salir de detrás del plato. En cada pelota bateada, sal rápido hacia el cuadro para tener la mejor visión de la jugada.
+m02-pca.17.q	¿Qué motivo da el manual para saber dónde están los corredores cada vez que se lanza la pelota?
+m02-pca.17.o0	Para saber qué base cubrir a continuación
+m02-pca.17.o1	Para juzgar si un corredor salió antes de tiempo de una base
+m02-pca.17.o2	Por si la pelota se lanza fuera de juego
+m02-pca.17.o3	Para saber qué corredor tiene prioridad en tu posicionamiento
 m02-pca.17.why	El árbitro también debe echar un vistazo rápido a los corredores cuando tocan las bases, sobre todo al anotar en home.
 m02-pca.18.q	¿Dónde lleva la máscara el árbitro de home entre entradas en el Sistema de Un Árbitro?
 m02-pca.18.o0	En la cabeza
 m02-pca.18.o1	Bajo el brazo derecho
 m02-pca.18.o2	Bajo el brazo izquierdo
-m02-pca.18.o3	En la bolsa de pelotas
+m02-pca.18.o3	Colgando de la mano derecha
 m02-pca.18.why	Durante la primera media entrada y cuando hay un cambio de lanzador, el árbitro puede ponerse la máscara para observar los lanzamientos de calentamiento.
-m02-pca.19.q	En el Sistema de Un Árbitro, ¿de qué decisiones es responsable el árbitro de home?
-m02-pca.19.o0	De todas las decisiones del partido, incluidos los lanzamientos ilegales, las bolas fair/foul, las infracciones de bateo y los quietos y outs
-m02-pca.19.o1	Solo de bolas y strikes
-m02-pca.19.o2	Solo de las decisiones en home
-m02-pca.19.o3	Solo de las bolas fair/foul
+m02-pca.19.q	En el Sistema de Un Árbitro, ¿de qué decisiones es responsable el árbitro?
+m02-pca.19.o0	De todas las decisiones del partido
+m02-pca.19.o1	De bolas, strikes y jugadas en el plato de home
+m02-pca.19.o2	De todas, salvo obstrucción e interferencia
+m02-pca.19.o3	De bolas y strikes; los entrenadores ayudan con el resto
 m02-pca.19.why	Es evidente que no se verá todo lo que ocurra, por lo que el árbitro único debe moverse con determinación por el cuadro y dentro de él para obtener la mejor posición.
 m05-pca.10.q	¿Qué es la técnica de la «fotografía mental» que describe el Apéndice 4?
 m05-pca.10.o0	Contar los lanzamientos de cada turno al bate
@@ -1228,3 +1228,5 @@ m08-pca.21.o1	Solo las afirmaciones 1, 2 y 4.
 m08-pca.21.o2	Solo las afirmaciones 2, 3 y 4.
 m08-pca.21.o3	Las cuatro afirmaciones.
 m08-pca.21.why	Las afirmaciones 1, 2 y 4 son correctas. Los árbitros de outfield dedicados mantienen a los árbitros de base en sus funciones asignadas del infield. La posición inicial en el outfield protege la visión del bateador y el ángulo para las pelotas atrapadas a ras de suelo; reclama con claridad la decisión y usa la línea y una profundidad adecuada para las decisiones sobre la línea o el poste. Una señal de salida para los árbitros de base no forma parte de este reparto con seis árbitros.
+m02-mkc.1.why	Si la pelota está cerca de la línea de foul, el árbitro de home va a la línea y se coloca a horcajadas sobre ella para decidir fair o foul.
+m02-mkc.4.why	En todos los casos, el árbitro de home barre el plato y comprueba que el campo está despejado y listo para jugar; después se coloca detrás del receptor.

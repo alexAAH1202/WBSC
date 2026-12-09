@@ -154,16 +154,17 @@ m01-pca.19.o3	Let it go late in a close game to avoid deciding the result
 m01-pca.19.why	The added framework states that championship play does not vary with domestic enforcement customs. Apply a consistent WBSC standard from the first pitch to the final out, balancing clear enforcement with avoiding over-officiating trivial technicalities.
 m02-mkc.title	Foundations - One-Umpire Field Mechanics
 m02-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4
-m02-mkc.0.q	According to the One-Umpire System overview, what are the "Four Essential Elements" the umpire should always try to keep in view?
-m02-mkc.0.o0	The ball, the defensive players, the offensive players, and the base or the area of play
-m02-mkc.0.o1	The ball, the runners, the coaches, and the scoreboard
-m02-mkc.0.o2	The pitcher, the catcher, the batter, and the infield
-m02-mkc.0.o3	The ball, the fielders, the foul lines, and the dugouts
-m02-mkc.1.q	In the One-Umpire System, what must the umpire do on every hit ball, before making any call?
-m02-mkc.1.o0	Remain behind the plate until the ball is fielded
-m02-mkc.1.o1	Quickly move out from behind the plate and into the infield for the best view of the play
-m02-mkc.1.o2	Call "Time" immediately to reset the defense
-m02-mkc.1.o3	Move directly to first base regardless of where the ball is hit
+m02-mkc.0.q	In the One-Umpire System, what are the Four Essential Elements the umpire tries to keep in view?
+m02-mkc.0.o0	The ball, the defence, the offence, and the base or area of play
+m02-mkc.0.o1	The ball, the runners, the base coaches and the base
+m02-mkc.0.o2	The ball, the pitcher, the batter-runner and first base
+m02-mkc.0.o3	The ball, the fielders, the foul lines and home plate
+m02-mkc.1.q	In the One-Umpire System, a ball is hit close to the foul line. What does the plate umpire do to make the fair/foul call?
+m02-mkc.1.o0	Move to the line and straddle it
+m02-mkc.1.o1	Stay behind the catcher and sight down the line
+m02-mkc.1.o2	Move in front of the plate toward the pitcher's area
+m02-mkc.1.o3	Wait for a fielder to touch it, then judge from there
+m02-mkc.1.why	If the ball is close to the foul line, the plate umpire moves to the line and straddles it to make the fair/foul call.
 m02-mkc.2.q	Per the Conventions section, how is the plate umpire referred to throughout this manual?
 m02-mkc.2.o0	"Umpire-in-Chief" or "UIC"
 m02-mkc.2.o1	"Home" or "HU"
@@ -174,11 +175,12 @@ m02-mkc.3.o0	Three
 m02-mkc.3.o1	Seven
 m02-mkc.3.o2	Five
 m02-mkc.3.o3	Ten
-m02-mkc.4.q	On every hit ball, which side does the manual instruct the plate umpire to exit from behind the catcher?
-m02-mkc.4.o0	The right side, unless the batter is left-handed
-m02-mkc.4.o1	Whichever side is closer to where the ball was hit
-m02-mkc.4.o2	Directly up the middle, between catcher and batter
-m02-mkc.4.o3	The left side, even on a left-handed batter
+m02-mkc.4.q	In the One-Umpire System, what does the plate umpire do first, before taking a position behind the catcher?
+m02-mkc.4.o0	Sweep the plate and check the field is clear and ready
+m02-mkc.4.o1	Check the line-up cards with both coaches
+m02-mkc.4.o2	Inspect the pitcher's glove and the game balls
+m02-mkc.4.o3	Agree the number of warm-up pitches with the catcher
+m02-mkc.4.why	In all cases the plate umpire sweeps home plate and checks that the field is clear and ready for play, then takes a position behind the catcher.
 m02-pca.title	Foundations - One-Umpire Field Mechanics
 m02-pca.nextLabel	Continue to Module 03 - Two-Umpire Field Mechanics
 m02-pca.0.q	There are no runners on base, and the batter hits a routine ground ball to the shortstop. Per the mechanics for "No Runners on Base," where should the plate umpire move to get the best view of the play?
@@ -196,52 +198,52 @@ m02-pca.2.o0	Out in front of home plate toward the pitcher's area
 m02-pca.2.o1	Toward the right field foul line
 m02-pca.2.o2	Directly behind second base
 m02-pca.2.o3	Into foul ball territory toward third base
-m02-pca.3.q	The plate umpire has moved into position for a potential play at first base on a ground ball. What sequence does the manual prescribe for making the call?
-m02-pca.3.o0	Call immediately upon seeing the throw, then confirm with a signal
-m02-pca.3.o1	Signal first, then verbally call
+m02-pca.3.q	The plate umpire has moved into position for a possible play at first base on a ground ball. What sequence does the manual give for making the call?
+m02-pca.3.o0	Call as the ball arrives, then stop and signal
+m02-pca.3.o1	Signal first, then give the verbal call
 m02-pca.3.o2	Stop… Wait… Call and Signal
-m02-pca.3.o3	Move continuously while calling to keep angle on the play
+m02-pca.3.o3	Call while still moving, to keep pace with the play
 m02-pca.4.q	A fly ball is hit to the outfield with no runners on base. Before moving toward the base where the play will be made, what must the umpire judge?
 m02-pca.4.o0	Whether the ball is fair or foul only
-m02-pca.4.o1	The runner's lead-off distance
-m02-pca.4.o2	Whether the fielder is left- or right-handed
+m02-pca.4.o1	Whether the batter-runner has touched first base
+m02-pca.4.o2	Whether the fielder can make a throw in time
 m02-pca.4.o3	Catch or no catch
-m02-pca.5.q	The ball has returned to the infield after a play in the outfield, and all play has ceased. What should the plate umpire do, per the manual?
-m02-pca.5.o0	May call and signal "Time"
-m02-pca.5.o1	Continue actively pursuing the play in case a runner attempts another advance
-m02-pca.5.o2	Immediately return to the dugout area
-m02-pca.5.o3	Call an automatic conference with the coaches
+m02-pca.5.q	The ball has come back to the infield after a play in the outfield, and all play has ceased. What does the manual say the plate umpire may do?
+m02-pca.5.o0	Call and signal "Time", and return behind the plate
+m02-pca.5.o1	Keep moving with the runners until the pitcher is on the plate
+m02-pca.5.o2	Return behind the plate without calling "Time"
+m02-pca.5.o3	Call "Time" only once the catcher is back behind the plate
 m02-pca.6.q	With runners on first and second base, a fly ball is hit to left field that may or may not be caught. Consistent with the One-Umpire System's instruction to give priority in positioning, which runner should most influence the umpire's positioning?
 m02-pca.6.o0	The batter-runner heading to first base
 m02-pca.6.o1	The runner on first base
 m02-pca.6.o2	The runner on second base (the lead runner)
 m02-pca.6.o3	Whichever runner is physically closest to the umpire's current position
-m02-pca.7.q	A ground ball is hit with a runner on first base. The throw to first base for the batter-runner appears to be a routine, uncontested play, but the runner from first may try to advance on the throw. What does the manual instruct the umpire to do?
-m02-pca.7.o0	Stay fixed on the play at first base until it is fully completed
-m02-pca.7.o1	Shift towards where the next play may occur, especially since it is a possible tag play
-m02-pca.7.o2	Call "Time" immediately once the throw to first is released
-m02-pca.7.o3	Move to the outfield to prepare for the next batter
+m02-pca.7.q	With a runner on first base, the first play is a routine throw to first, but the runner from first may try to advance. What does the manual tell the umpire to do?
+m02-pca.7.o0	Stay on the play at first until it is completed
+m02-pca.7.o1	Shift toward the next possible play, especially a tag play
+m02-pca.7.o2	Call "Time" as soon as the throw is released
+m02-pca.7.o3	Watch the ball until it is returned to the pitcher
 m02-pca.8.q	A ground ball is hit sharply down the third base line with a runner on third base. Besides moving into foul ball territory toward third base, what additional responsibility does the manual assign the umpire in this situation?
 m02-pca.8.o0	Stay close to the line to call fair/foul
 m02-pca.8.o1	Immediately signal "Out" before the play concludes
 m02-pca.8.o2	Call the runner out for running outside the baseline
 m02-pca.8.o3	Request assistance from the third base coach
-m02-pca.9.q	While moving with purpose to get into position for a developing play, what positioning principle must the umpire observe, according to the One-Umpire System overview?
-m02-pca.9.o0	Always stand exactly halfway between the two bases involved in the play
-m02-pca.9.o1	Ensure the chosen position does not put the umpire in the way of a player or a thrown ball
-m02-pca.9.o2	Always face the pitcher regardless of where the play is developing
-m02-pca.9.o3	Remain a fixed distance from the base at all times
-m02-pca.10.q	Where does the plate umpire stand between innings in the One-Umpire System?
-m02-pca.10.o0	At the pitcher's plate, facing home
-m02-pca.10.o1	Behind the catcher at all times
-m02-pca.10.o2	About one third of the way from home plate toward first base in one half inning and toward third base in the other, about 30 cm (12 inches) off the line in foul territory
-m02-pca.10.o3	At second base, facing home plate
+m02-pca.9.q	While moving with purpose into position for a developing play, what does the One-Umpire overview say your chosen position must not do?
+m02-pca.9.o0	Put you in the way of a player or a thrown ball
+m02-pca.9.o1	Take you more than a few steps from home plate
+m02-pca.9.o2	Leave you facing away from the pitcher's area
+m02-pca.9.o3	Put you into foul territory
+m02-pca.10.q	Between innings in the One-Umpire System, where does the plate umpire stand?
+m02-pca.10.o0	About a third of the way up a foul line, 30 cm into foul territory
+m02-pca.10.o1	Halfway up a foul line, standing on the line
+m02-pca.10.o2	In front of home plate, facing the pitcher's circle
+m02-pca.10.o3	Near the pitcher's circle, facing home plate
 m02-pca.10.why	The umpire stands facing the diamond with the hands relaxed at the sides, with the mask under the left arm.
 m02-pca.11.q	Between innings in the One-Umpire System, which side does the plate umpire stand on?
-m02-pca.11.o0	Always on the third base side
-m02-pca.11.o1	Always on the first base side
-m02-pca.11.o2	On the side of the team going onto the field
-m02-pca.11.o3	On the side of the team coming off the field
+m02-pca.11.o0	The side of the team taking the field
+m02-pca.11.o1	The side of the team coming off the field
+m02-pca.11.o2	The side of the home team's dugout
+m02-pca.11.o3	The side of the visiting team's dugout
 m02-pca.11.why	The umpire also hustles the teams on and off the field.
 m02-pca.12.q	How many warm-up pitches are allowed at the start of each inning after the first inning?
 m02-pca.12.o0	Five
@@ -267,29 +269,29 @@ m02-pca.15.o1	The lead runner
 m02-pca.15.o2	The fielder with the ball
 m02-pca.15.o3	The batter-runner
 m02-pca.15.why	On every hit the umpire moves out from behind the plate into the infield for the best view of the play that develops.
-m02-pca.16.q	What does the One-Umpire System manual say about making a call other than calling balls and strikes?
-m02-pca.16.o0	Wait for the coach to ask
-m02-pca.16.o1	You should never make a call without moving out from behind the plate unless at home
-m02-pca.16.o2	Make calls from behind the plate to stay out of the way
-m02-pca.16.o3	Make the call before the ball arrives
-m02-pca.16.why	The single umpire has no partner to assist, so must move with purpose to get the best possible position to stop and make the call.
-m02-pca.17.q	Why must the One-Umpire System umpire know where the runners are every time the ball is thrown?
-m02-pca.17.o0	To signal the coaches
-m02-pca.17.o1	To count the number of throws
-m02-pca.17.o2	To know which base to sweep
-m02-pca.17.o3	In case the ball is thrown out of play
+m02-pca.16.q	Apart from balls and strikes, what does the One-Umpire System say about where you make your calls?
+m02-pca.16.o0	Move out from behind the plate before making any call
+m02-pca.16.o1	Call from behind the plate, to stay out of the players' way
+m02-pca.16.o2	Move out only when the play is at second or third base
+m02-pca.16.o3	Move out only when a coach is likely to question the call
+m02-pca.16.why	The manual says you should never make a call without moving out from behind the plate. On every hit ball, move out quickly into the infield for the best view of the play.
+m02-pca.17.q	What reason does the manual give for knowing where the runners are every time the ball is thrown?
+m02-pca.17.o0	To know which base to cover next
+m02-pca.17.o1	To judge whether a runner left a base early
+m02-pca.17.o2	In case the ball is thrown out of play
+m02-pca.17.o3	To know which runner has priority in your positioning
 m02-pca.17.why	The umpire must also take a quick look at the runners as they touch bases, especially when scoring at home.
 m02-pca.18.q	Where does the plate umpire carry the mask between innings in the One-Umpire System?
 m02-pca.18.o0	On the head
 m02-pca.18.o1	Under the right arm
 m02-pca.18.o2	Under the left arm
-m02-pca.18.o3	In the ball bag
+m02-pca.18.o3	Hanging from the right hand
 m02-pca.18.why	During the first half inning and when there is a change of pitchers the umpire may put on the mask to observe the warm-up pitches.
-m02-pca.19.q	In the One-Umpire System, which calls is the plate umpire responsible for?
-m02-pca.19.o0	Every call in the game, including illegal pitches, fair/foul balls, batting infractions, and safes and outs
-m02-pca.19.o1	Only balls and strikes
-m02-pca.19.o2	Only calls at home plate
-m02-pca.19.o3	Only fair/foul balls
+m02-pca.19.q	In the One-Umpire System, which calls is the umpire responsible for?
+m02-pca.19.o0	Every call in the game
+m02-pca.19.o1	Balls, strikes and plays at home plate
+m02-pca.19.o2	Every call except obstruction and interference
+m02-pca.19.o3	Balls and strikes; coaches help with the rest
 m02-pca.19.why	It is obvious that not everything that happens will be seen, so the single umpire must hustle around and inside the diamond for the best position.
 m03-mkc.title	Foundations - Two-Umpire Field Mechanics
 m03-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4

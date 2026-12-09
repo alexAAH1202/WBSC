@@ -330,26 +330,27 @@ var QUIZ_BANK = {
     "nextHref": "presentations.html#pres-01-05",
     "questions": [
       {
-        "q": "According to the One-Umpire System overview, what are the \"Four Essential Elements\" the umpire should always try to keep in view?",
+        "q": "In the One-Umpire System, what are the Four Essential Elements the umpire tries to keep in view?",
         "options": [
-          "The ball, the defensive players, the offensive players, and the base or the area of play",
-          "The ball, the runners, the coaches, and the scoreboard",
-          "The pitcher, the catcher, the batter, and the infield",
-          "The ball, the fielders, the foul lines, and the dugouts"
+          "The ball, the defence, the offence, and the base or area of play",
+          "The ball, the runners, the base coaches and the base",
+          "The ball, the pitcher, the batter-runner and first base",
+          "The ball, the fielders, the foul lines and home plate"
         ],
         "correct": 0,
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3"
       },
       {
-        "q": "In the One-Umpire System, what must the umpire do on every hit ball, before making any call?",
+        "q": "In the One-Umpire System, a ball is hit close to the foul line. What does the plate umpire do to make the fair/foul call?",
         "options": [
-          "Remain behind the plate until the ball is fielded",
-          "Quickly move out from behind the plate and into the infield for the best view of the play",
-          "Call \"Time\" immediately to reset the defense",
-          "Move directly to first base regardless of where the ball is hit"
+          "Move to the line and straddle it",
+          "Stay behind the catcher and sight down the line",
+          "Move in front of the plate toward the pitcher's area",
+          "Wait for a fielder to touch it, then judge from there"
         ],
-        "correct": 1,
-        "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3"
+        "correct": 0,
+        "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Plate Umpire Starting Position\", page 4",
+        "why": "If the ball is close to the foul line, the plate umpire moves to the line and straddles it to make the fair/foul call."
       },
       {
         "q": "Per the Conventions section, how is the plate umpire referred to throughout this manual?",
@@ -374,15 +375,16 @@ var QUIZ_BANK = {
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5"
       },
       {
-        "q": "On every hit ball, which side does the manual instruct the plate umpire to exit from behind the catcher?",
+        "q": "In the One-Umpire System, what does the plate umpire do first, before taking a position behind the catcher?",
         "options": [
-          "The right side, unless the batter is left-handed",
-          "Whichever side is closer to where the ball was hit",
-          "Directly up the middle, between catcher and batter",
-          "The left side, even on a left-handed batter"
+          "Sweep the plate and check the field is clear and ready",
+          "Check the line-up cards with both coaches",
+          "Inspect the pitcher's glove and the game balls",
+          "Agree the number of warm-up pitches with the catcher"
         ],
-        "correct": 3,
-        "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Plate Umpire Starting Position\", page 4"
+        "correct": 0,
+        "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Plate Umpire Starting Position\", page 4",
+        "why": "In all cases the plate umpire sweeps home plate and checks that the field is clear and ready for play, then takes a position behind the catcher."
       }
     ]
   },
@@ -425,12 +427,12 @@ var QUIZ_BANK = {
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Bases Loaded\", Ball hit to the outfield, page 13"
       },
       {
-        "q": "The plate umpire has moved into position for a potential play at first base on a ground ball. What sequence does the manual prescribe for making the call?",
+        "q": "The plate umpire has moved into position for a possible play at first base on a ground ball. What sequence does the manual give for making the call?",
         "options": [
-          "Call immediately upon seeing the throw, then confirm with a signal",
-          "Signal first, then verbally call",
+          "Call as the ball arrives, then stop and signal",
+          "Signal first, then give the verbal call",
           "Stop… Wait… Call and Signal",
-          "Move continuously while calling to keep angle on the play"
+          "Call while still moving, to keep pace with the play"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"No Runners on Base\", Ball hit to the infield, page 6"
       },
@@ -438,19 +440,19 @@ var QUIZ_BANK = {
         "q": "A fly ball is hit to the outfield with no runners on base. Before moving toward the base where the play will be made, what must the umpire judge?",
         "options": [
           "Whether the ball is fair or foul only",
-          "The runner's lead-off distance",
-          "Whether the fielder is left- or right-handed",
+          "Whether the batter-runner has touched first base",
+          "Whether the fielder can make a throw in time",
           "Catch or no catch"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"No Runners on Base\", Ball hit to the outfield, page 6"
       },
       {
-        "q": "The ball has returned to the infield after a play in the outfield, and all play has ceased. What should the plate umpire do, per the manual?",
+        "q": "The ball has come back to the infield after a play in the outfield, and all play has ceased. What does the manual say the plate umpire may do?",
         "options": [
-          "May call and signal \"Time\"",
-          "Continue actively pursuing the play in case a runner attempts another advance",
-          "Immediately return to the dugout area",
-          "Call an automatic conference with the coaches"
+          "Call and signal \"Time\", and return behind the plate",
+          "Keep moving with the runners until the pitcher is on the plate",
+          "Return behind the plate without calling \"Time\"",
+          "Call \"Time\" only once the catcher is back behind the plate"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"No Runners on Base\", Ball hit to the outfield, page 6"
       },
@@ -465,12 +467,12 @@ var QUIZ_BANK = {
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3"
       },
       {
-        "q": "A ground ball is hit with a runner on first base. The throw to first base for the batter-runner appears to be a routine, uncontested play, but the runner from first may try to advance on the throw. What does the manual instruct the umpire to do?",
+        "q": "With a runner on first base, the first play is a routine throw to first, but the runner from first may try to advance. What does the manual tell the umpire to do?",
         "options": [
-          "Stay fixed on the play at first base until it is fully completed",
-          "Shift towards where the next play may occur, especially since it is a possible tag play",
-          "Call \"Time\" immediately once the throw to first is released",
-          "Move to the outfield to prepare for the next batter"
+          "Stay on the play at first until it is completed",
+          "Shift toward the next possible play, especially a tag play",
+          "Call \"Time\" as soon as the throw is released",
+          "Watch the ball until it is returned to the pitcher"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3"
       },
@@ -485,22 +487,22 @@ var QUIZ_BANK = {
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Runner at Third Base\", Ball hit in the infield, page 9"
       },
       {
-        "q": "While moving with purpose to get into position for a developing play, what positioning principle must the umpire observe, according to the One-Umpire System overview?",
+        "q": "While moving with purpose into position for a developing play, what does the One-Umpire overview say your chosen position must not do?",
         "options": [
-          "Always stand exactly halfway between the two bases involved in the play",
-          "Ensure the chosen position does not put the umpire in the way of a player or a thrown ball",
-          "Always face the pitcher regardless of where the play is developing",
-          "Remain a fixed distance from the base at all times"
+          "Put you in the way of a player or a thrown ball",
+          "Take you more than a few steps from home plate",
+          "Leave you facing away from the pitcher's area",
+          "Put you into foul territory"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3"
       },
       {
-        "q": "Where does the plate umpire stand between innings in the One-Umpire System?",
+        "q": "Between innings in the One-Umpire System, where does the plate umpire stand?",
         "options": [
-          "At the pitcher's plate, facing home",
-          "Behind the catcher at all times",
-          "About one third of the way from home plate toward first base in one half inning and toward third base in the other, about 30 cm (12 inches) off the line in foul territory",
-          "At second base, facing home plate"
+          "About a third of the way up a foul line, 30 cm into foul territory",
+          "Halfway up a foul line, standing on the line",
+          "In front of home plate, facing the pitcher's circle",
+          "Near the pitcher's circle, facing home plate"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5",
         "why": "The umpire stands facing the diamond with the hands relaxed at the sides, with the mask under the left arm."
@@ -508,10 +510,10 @@ var QUIZ_BANK = {
       {
         "q": "Between innings in the One-Umpire System, which side does the plate umpire stand on?",
         "options": [
-          "Always on the third base side",
-          "Always on the first base side",
-          "On the side of the team going onto the field",
-          "On the side of the team coming off the field"
+          "The side of the team taking the field",
+          "The side of the team coming off the field",
+          "The side of the home team's dugout",
+          "The side of the visiting team's dugout"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5",
         "why": "The umpire also hustles the teams on and off the field."
@@ -561,23 +563,23 @@ var QUIZ_BANK = {
         "why": "On every hit the umpire moves out from behind the plate into the infield for the best view of the play that develops."
       },
       {
-        "q": "What does the One-Umpire System manual say about making a call other than calling balls and strikes?",
+        "q": "Apart from balls and strikes, what does the One-Umpire System say about where you make your calls?",
         "options": [
-          "Wait for the coach to ask",
-          "You should never make a call without moving out from behind the plate unless at home",
-          "Make calls from behind the plate to stay out of the way",
-          "Make the call before the ball arrives"
+          "Move out from behind the plate before making any call",
+          "Call from behind the plate, to stay out of the players' way",
+          "Move out only when the play is at second or third base",
+          "Move out only when a coach is likely to question the call"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3",
-        "why": "The single umpire has no partner to assist, so must move with purpose to get the best possible position to stop and make the call."
+        "why": "The manual says you should never make a call without moving out from behind the plate. On every hit ball, move out quickly into the infield for the best view of the play."
       },
       {
-        "q": "Why must the One-Umpire System umpire know where the runners are every time the ball is thrown?",
+        "q": "What reason does the manual give for knowing where the runners are every time the ball is thrown?",
         "options": [
-          "To signal the coaches",
-          "To count the number of throws",
-          "To know which base to sweep",
-          "In case the ball is thrown out of play"
+          "To know which base to cover next",
+          "To judge whether a runner left a base early",
+          "In case the ball is thrown out of play",
+          "To know which runner has priority in your positioning"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3",
         "why": "The umpire must also take a quick look at the runners as they touch bases, especially when scoring at home."
@@ -588,18 +590,18 @@ var QUIZ_BANK = {
           "On the head",
           "Under the right arm",
           "Under the left arm",
-          "In the ball bag"
+          "Hanging from the right hand"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5",
         "why": "During the first half inning and when there is a change of pitchers the umpire may put on the mask to observe the warm-up pitches."
       },
       {
-        "q": "In the One-Umpire System, which calls is the plate umpire responsible for?",
+        "q": "In the One-Umpire System, which calls is the umpire responsible for?",
         "options": [
-          "Every call in the game, including illegal pitches, fair/foul balls, batting infractions, and safes and outs",
-          "Only balls and strikes",
-          "Only calls at home plate",
-          "Only fair/foul balls"
+          "Every call in the game",
+          "Balls, strikes and plays at home plate",
+          "Every call except obstruction and interference",
+          "Balls and strikes; coaches help with the rest"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Plate Umpire Starting Position\", page 4",
         "why": "It is obvious that not everything that happens will be seen, so the single umpire must hustle around and inside the diamond for the best position."
