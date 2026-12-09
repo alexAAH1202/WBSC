@@ -27,65 +27,65 @@ var QUIZ_BANK = {
     "nextHref": "presentations.html#pres-01-05",
     "questions": [
       {
-        "q": "Which statements describe the plate setup taught in the January 2026 Foundations Learning Guide?",
+        "q": "Using Good Pelvic Alignment (GPA), where should the Plate Umpire's navel point?",
         "options": [
-          "Position the eyes just inside the inside edge of the plate, rather than using the inside ear as the alignment reference.",
-          "Use Good Pelvic Alignment (GPA), with the navel pointing between the centre of the front of home plate and no farther than the outside front corner.",
-          "Use a balanced stance with the feet about shoulder-width apart or more, adjusting the width to suit the umpire to see the strike zone from the batters sternum, knee, inside and outside edge.",
-          "All of the above."
+          "Between the centre of the front of the plate and the outside front corner",
+          "At the inside front corner of the plate, toward the batter",
+          "Straight at the pitcher, square to the pitcher's plate",
+          "At the catcher's glove, turning to follow each pitch"
         ],
-        "correct": 3,
-        "ref": "Foundations Learning Guide, sections 9.6.4–9.6.8 (Working the Slot Position to Footwork), pages 79–82",
-        "why": "The guide changes the slot alignment reference from the inside ear to the eyes just inside the plate edge, explicitly teaches GPA, and revises the stance-width recommendation. Pelvic alignment itself was already described in the earlier manual; the GPA label and fuller instruction are additions.",
+        "correct": 0,
+        "ref": "Foundations Learning Guide, section 9.6.5 Good Pelvic Alignment (GPA), page 80",
+        "why": "With hips and shoulders at about 15 degrees to the pitcher, the navel points between the centre of the front of home plate and no further than the outside front corner. The feet then fall naturally into a heel-and-toe stance.",
         "shuffle": false
       },
       {
-        "q": "You are working from a close runner-on-base starting position when a force play develops. Which first movement best follows the added guidance in the January 2026 Foundations Learning Guide?",
+        "q": "Your tag-play start becomes a force play. Why does the guide warn against moving diagonally toward the base?",
         "options": [
-          "Move diagonally toward the base to retain the same close working distance.",
-          "Move at right angles or more to the baseline to create working distance and open the viewing angle as necessary keeping all four essential elements in view.",
-          "Stay in the starting position because a force play should be judged from the same distance as a tag play.",
-          "Move closer until the base fills your field of vision."
+          "You keep about the same distance, so the angle barely improves",
+          "You end up too far from the base to judge the touch",
+          "You move into the path of the throw from the fielder",
+          "You turn your back on the batter-runner"
         ],
-        "correct": 1,
+        "correct": 0,
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Moving from Runner on base starting positions to force play positioning\", page 93",
-        "why": "The added instruction focuses on the movement path. A first movement at right angles or more to the baseline creates distance and improves visual separation. Moving diagonally toward the base largely preserves the close tag-play distance."
+        "why": "Moving diagonally toward the base largely keeps the same working distance, which limits the angle and the visual separation. Moving at right angles or more to the baseline creates both."
       },
       {
-        "q": "A wild throw draws the first baseman toward home plate for a possible swipe tag. You are the responsible Base Umpire, but your view of the tag is blocked. Which procedure follows the January 2026 Foundations Learning Guide?",
+        "q": "You have no doubt that a swipe tag was made. Which call does the guide recommend?",
         "options": [
-          "Ask for help before making a call and automatically transfer the decision to the Plate Umpire.",
-          "Call the runner out because the ball reached the fielder before the runner reached the base.",
-          "Move dynamically to keep all four essential elements in view where possible. Make a decision on the play, then consult the entire crew if help is needed; do not pass the call to another umpire unless certain they have all the information needed for the entire call.",
-          "Leave the play uncalled until a coach requests a conference."
+          "A point with a strong \"Tag!\", then a selling out signal",
+          "A routine out signal with no verbal description",
+          "A point with a strong \"No tag!\", then a safe signal",
+          "A quiet \"Out\" while you check the Plate Umpire"
         ],
-        "correct": 2,
+        "correct": 0,
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Swipe Tag\", pages 94–95",
-        "why": "The responsible umpire should make a decision and then consult the crew if needed. A partner may have seen the tag but missed another part of the play, so the call should not simply be transferred. Never guess an out."
+        "why": "Point with the left hand and give a strong one-word description, \"Tag!\", followed by a selling out signal. If you have doubt or think the tag was missed, use \"No tag!\" and a selling safe signal."
       },
       {
-        "q": "A called third strike is not caught. First base is occupied and there is one out. Which communication follows the explicit third-strike guidance in the January 2026 Foundations Learning Guide?",
+        "q": "The catcher does not catch a third strike and first base is empty. What does the guide say the Plate Umpire should do?",
         "options": [
-          "Clearly call \"Strike three... Out!\" and reinforce the out call if the batter starts toward first base.",
-          "Give only the strike signal and leave the players to determine whether the batter is out.",
-          "Call \"No catch\" and direct the batter to first base.",
-          "Wait for the defense to appeal before declaring the batter out."
+          "Signal the strike, drop the arm and call \"Strike three!\" loudly",
+          "Signal and call \"Strike three, out!\"",
+          "Give no signal until the batter reaches first base",
+          "Call \"Strike three\" quietly so as not to alert the batter"
         ],
         "correct": 0,
         "ref": "Foundations Learning Guide, section 9.6.2 At the Plate, \"Strike 3\", page 78",
-        "why": "With first base occupied and fewer than two outs, the batter is automatically out on the third strike even if it is not caught. The guide expressly requires clear communication of the strike and the out, including reinforcement if the batter starts toward first base."
+        "why": "Give the strike signal promptly and drop the arm straight away, to show you have called only a strike, and verbalise \"Strike three!\" loudly. If you are certain the ball was not caught, a brief safe signal may help."
       },
       {
-        "q": "There are two outs. A runner is approaching home plate while another runner faces a tag play at a different base. What preferred additional verbal communication does the January 2026 Foundations Learning Guide recommend for the Base Umpire?",
+        "q": "When should every umpire on the crew be alert for a possible time play?",
         "options": [
-          "Delay all verbal communication until after checking the scoring runner.",
-          "Say \"Tag\" loudly at the exact point of the tag to help the Plate Umpire judge the timing, then complete the ruling after judging control of the ball. The Plate Umpire will point to home plate and signal with one finger if the umpire judges the run scored, or use the arms crossed over the shoulders for no run scores.",
-          "Call \"Out\" as soon as the glove touches the runner, before judging possession.",
-          "Announce whether the run counts from the base where the tag occurs."
+          "With two outs, or a non-force play while a runner may score",
+          "When the bases are loaded and there are fewer than two outs",
+          "When the Plate Umpire signals for help on the play",
+          "On a force out at first base with two outs"
         ],
-        "correct": 1,
-        "ref": "Foundations Learning Guide, section 10.6 Time Play (Run Count), pages 104–105; and sections 7.1.21–7.1.22 Time Play signals, pages 58–59",
-        "why": "The guide recommends an immediate, loud \"Tag\" cue at the point of contact. This helps the Plate Umpire compare the tag with the touch of home plate while the calling umpire judges ball control. The cue does not by itself declare an out; if the runner is safe, use the safe signal and verbal call as required."
+        "correct": 0,
+        "ref": "Foundations Learning Guide, section 10.6 Time Play (Run Count), pages 104–105",
+        "why": "A time play is possible any time there are two outs, or any time a non-forced runner is played on while another runner may score. It is a crew situation, not just the Plate Umpire's."
       }
     ]
   },
@@ -98,222 +98,222 @@ var QUIZ_BANK = {
     "nextHref": "manuals.html#module-02",
     "questions": [
       {
-        "q": "Which statements describe the plate setup taught in the January 2026 Foundations Learning Guide?",
+        "q": "In the slot, what alignment reference does the 2026 Foundations Learning Guide give for the Plate Umpire's head?",
         "options": [
-          "Position the eyes just inside the inside edge of the plate, rather than using the inside ear as the alignment reference.",
-          "Use Good Pelvic Alignment (GPA), with the navel pointing between the center of the front of home plate and no farther than the outside front corner.",
-          "Use a balanced stance with the feet about shoulder-width apart or more, adjusting the width to suit the umpire to see the strike zone from the batters sternum, knee, inside and outside edge.",
-          "All of the above."
+          "The inside ear in line with the inside edge of the plate",
+          "The eyes just inside the inside edge of the plate",
+          "The nose in line with the inside corner of the plate",
+          "The chin directly over the catcher's inside shoulder"
         ],
-        "ref": "Foundations Learning Guide, sections 9.6.4–9.6.8 (Working the Slot Position to Footwork), pages 79–82",
-        "why": "The guide changes the slot alignment reference from the inside ear to the eyes just inside the plate edge, explicitly teaches GPA, and revises the stance-width recommendation. Pelvic alignment itself was already described in the earlier manual; the GPA label and fuller instruction are additions.",
+        "ref": "Foundations Learning Guide, section 9.6.4 Working the Slot Position, page 79",
+        "why": "The guide moves the reference from the inside ear to the eyes, just inside the inside edge of the plate. Any further inside and the batter's hands and arms can block the view.",
         "shuffle": false
       },
       {
-        "q": "You are working from a close runner-on-base starting position when a force play develops. Which first movement best follows the added guidance in the January 2026 Foundations Learning Guide?",
+        "q": "You start in a close runner-on-base position, about 3.5–4 m from the base, and the play becomes a force play. Which first movement does the guide recommend?",
         "options": [
-          "Move diagonally toward the base to retain the same close working distance.",
-          "Move at right angles or more to the baseline to create working distance and open the viewing angle as necessary keeping all four essential elements in view.",
-          "Stay in the starting position because a force play should be judged from the same distance as a tag play.",
-          "Move closer until the base fills your field of vision."
+          "Diagonally toward the base, keeping the same distance",
+          "At right angles or more to the baseline",
+          "No movement: hold the position, as for a tag play",
+          "Along the baseline toward the next base"
         ],
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Moving from Runner on base starting positions to force play positioning\", page 93",
         "why": "The added instruction focuses on the movement path. A first movement at right angles or more to the baseline creates distance and improves visual separation. Moving diagonally toward the base largely preserves the close tag-play distance."
       },
       {
-        "q": "A wild throw draws the first baseman toward home plate for a possible swipe tag. You are the responsible Base Umpire, but your view of the tag is blocked. Which procedure follows the January 2026 Foundations Learning Guide?",
+        "q": "A wild throw pulls the first baseman up the line and they swipe-tag the runner. You are the responsible Base Umpire and the tag was hard to see. What does the guide say you should do?",
         "options": [
-          "Ask for help before making a call and automatically transfer the decision to the Plate Umpire.",
-          "Call the runner out because the ball reached the fielder before the runner reached the base.",
-          "Move dynamically to keep all four essential elements in view where possible. Make a decision on the play, then consult the entire crew if help is needed; do not pass the call to another umpire unless certain they have all the information needed for the entire call.",
-          "Leave the play uncalled until a coach requests a conference."
+          "Pass the call to the Plate Umpire, who had a better look at the tag",
+          "Make a decision, then consult the whole crew afterwards if you need help",
+          "Call the runner out, since the ball beat the runner to the base",
+          "Hold the call until a coach asks for a crew conference"
         ],
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Swipe Tag\", pages 94–95",
         "why": "The responsible umpire should make a decision and then consult the crew if needed. A partner may have seen the tag but missed another part of the play, so the call should not simply be transferred. Never guess an out."
       },
       {
-        "q": "A called third strike is not caught. First base is occupied and there is one out. Which communication follows the explicit third-strike guidance in the January 2026 Foundations Learning Guide?",
+        "q": "A third strike is not caught. First base is occupied and there is one out. What communication does the guide require from the Plate Umpire?",
         "options": [
-          "Clearly call \"Strike three... Out!\" and reinforce the out call if the batter starts toward first base.",
-          "Give only the strike signal and leave the players to determine whether the batter is out.",
-          "Call \"No catch\" and direct the batter to first base.",
-          "Wait for the defense to appeal before declaring the batter out."
+          "Call \"Strike three... Out!\" and repeat the out if the batter runs",
+          "Signal the strike only, and let the catcher make the play",
+          "Call \"No catch\" and point the batter toward first base",
+          "Call \"Strike three\" and wait for the defence to appeal"
         ],
         "ref": "Foundations Learning Guide, section 9.6.2 At the Plate, \"Strike 3\", page 78",
         "why": "With first base occupied and fewer than two outs, the batter is automatically out on the third strike even if it is not caught. The guide expressly requires clear communication of the strike and the out, including reinforcement if the batter starts toward first base."
       },
       {
-        "q": "There are two outs. A runner is approaching home plate while another runner faces a tag play at a different base. What preferred additional verbal communication does the January 2026 Foundations Learning Guide recommend for the Base Umpire?",
+        "q": "There are two outs. A runner is about to cross home plate while another runner is tagged at second base. What does the guide say the Base Umpire should preferably do?",
         "options": [
-          "Delay all verbal communication until after checking the scoring runner.",
-          "Say \"Tag\" loudly at the exact point of the tag to help the Plate Umpire judge the timing, then complete the ruling after judging control of the ball. The Plate Umpire will point to home plate and signal with one finger if the umpire judges the run scored, or use the arms crossed over the shoulders for no run scores.",
-          "Call \"Out\" as soon as the glove touches the runner, before judging possession.",
-          "Announce whether the run counts from the base where the tag occurs."
+          "Say \"Tag\" loudly at the exact moment of the tag",
+          "Wait for the Plate Umpire to rule on the run first",
+          "Point to home plate to show the run counts",
+          "Signal the out only after the runner touches home"
         ],
         "ref": "Foundations Learning Guide, section 10.6 Time Play (Run Count), pages 104–105; and sections 7.1.21–7.1.22 Time Play signals, pages 58–59",
         "why": "The guide recommends an immediate, loud \"Tag\" cue at the point of contact. This helps the Plate Umpire compare the tag with the touch of home plate while the calling umpire judges ball control. The cue does not by itself declare an out; if the runner is safe, use the safe signal and verbal call as required."
       },
       {
-        "q": "A runner is advancing from first to second on a tag play. Your view is nearly directly over second base, causing the ball, fielder, runner and base to appear lined up. What adjustment follows the guide?",
+        "q": "On a tag play at second base you are almost directly over the base, so the ball, fielder, runner and base line up. Which adjustment does the guide recommend?",
         "options": [
-          "Move closer until the base is directly below your eyes.",
-          "Work just short of the leading edge, with a slight angle and enough depth to keep the Four Essential Elements visually separated.",
-          "Move directly into line with the throw and remain there.",
-          "Keep the same position and judge the play mainly from the sound of the catch."
+          "Move closer, so the base is directly below your eyes",
+          "Move just short of the leading edge, with a slight angle",
+          "Step into line with the throw to see the ball arrive",
+          "Hold your position and listen for the tag"
         ],
         "ref": "Foundations Learning Guide, sections 3.2.1 Leading Edge and 3.2.2 90-Degree Angle, pages 17–18",
         "why": "Working just short of the leading edge, with an appropriate angle and depth, keeps the elements visually separated and helps you judge the timing of the tag and the touch of the base."
       },
       {
-        "q": "On a developing tag play, you reach a good observation position but the fielder then moves across your sightline. How should you use the observation and calling positions described in the guide?",
+        "q": "You reach a good observation position on a tag play, but the fielder then moves into your line of sight. What does the guide say you should do?",
         "options": [
-          "Treat the observation position as a fixed spot and make the call from there.",
-          "Move to the holding zone and call from there.",
-          "Remain at the original spot and assume the tag was applied.",
-          "Use the observation position to read the developing play, then adjust to a calling position that gives an unobstructed view before signaling."
+          "Call it from the observation position, since that is your set spot",
+          "Return to the holding zone and call it from there",
+          "Adjust to a calling position with a clear view, then signal",
+          "Stay put and rule on what the fielder's movement suggests"
         ],
         "ref": "Foundations Learning Guide, sections 3.1.8 Observation Position and 3.1.9 Calling Position (page 17), and 9.1 General Mechanics, pages 70–71",
         "why": "The observation position is an area from which to read the play, not necessarily the final calling position. Adjust as the play develops so you can see the complete action before signaling."
       },
       {
-        "q": "On a tag play, the nominal 90-degree position leaves the fielder between you and the tag. Which approach follows the guide's treatment of the 90-degree angle?",
+        "q": "On a tag play, the 90-degree position leaves the fielder between you and the tag. How does the guide treat the 90-degree angle?",
         "options": [
-          "Use 90 degrees as a reference, then adjust to obtain an unobstructed view of the Four Essential Elements.",
-          "Keep the exact 90-degree angle even though the tag is hidden.",
-          "Move directly over the base to remove the need for an angle.",
-          "Keep the angle and call the runner out if the throw arrives first."
+          "As a guide: adjust to get a clear view of all four elements",
+          "As a fixed rule: hold it even if the tag is hidden",
+          "As unnecessary: move directly over the base instead",
+          "As a guide for force plays only, not tag plays"
         ],
         "ref": "Foundations Learning Guide, section 3.2.2 90-Degree Angle (page 18) and 9.1.5 Angle is always more desirable than distance, page 73",
         "why": "The 90-degree angle is a guideline, not an absolute requirement. Seeing the play clearly takes priority over reaching an exact angle. The earlier manual already required angle adjustments; the 2026 guide makes this reference concept explicit."
       },
       {
-        "q": "As a runner slides away from a tag and the fielder reaches across, what focus and movement best follow the guide's tag-play instruction?",
+        "q": "A runner slides away from a tag and the fielder reaches across. What does the guide say you should focus on?",
         "options": [
-          "Watch only the runner's foot and infer the tag from the fielder's reaction.",
-          "Stay fixed even if the fielder hides the glove.",
-          "Follow the ball or ball-glove combination into the tag, adjusting in sync with the developing play while keeping the head as still as possible and the other elements in view.",
-          "Watch only the glove and ignore the runner's position relative to the base."
+          "The runner's foot, judging the tag from the fielder's reaction",
+          "The glove alone, since the tag decides the play",
+          "The ball and glove into the tag, with the other elements in view",
+          "The base, waiting for the runner's hand or foot to arrive"
         ],
         "ref": "Foundations Learning Guide, section 9.1.3 Tag Plays, page 72",
         "why": "The guide explicitly links movement to the ball-glove combination and tag application. Keep the Four Essential Elements in view, adjust when required, and maintain head and eye focus throughout."
       },
       {
-        "q": "During pre-pitch preparation, you assess the outfielders' depth and ability. A fly ball is then hit into your coverage area with no real likelihood of being caught. What does the added outfield-coverage guidance emphasize?",
+        "q": "A fly ball is hit into your coverage area. From your pre-pitch read of the outfielders' depth, there is no real chance of a catch. What does the guide say you should do?",
         "options": [
-          "Go out on every ball hit to the outfield, regardless of catch potential.",
-          "Use the pre-pitch assessment and crew communication to avoid unnecessary going out and preserve effective base coverage, noting on any fly ball that could be caught, trapped or close to the fair foul line or pole umpires must go out.",
-          "Call \"No catch\" immediately, before the ball lands.",
-          "Go out first, then return through another umpire's area while a base play develops."
+          "Stay in for base coverage and communicate with the crew",
+          "Go out, since the ball is in your coverage area",
+          "Go out partway, then return once the ball lands",
+          "Signal \"No catch\" straight away so the crew can rotate"
         ],
         "ref": "Foundations Learning Guide, section 9.2.1 Pre-Pitch Preparation and Outfield Coverage (page 74); see also 3.3.4 Going Out (page 19) and 9.9.1 Decisions on Bases, page 90",
-        "why": "Section 9.2.1 specifically cautions against going out on balls with no real likelihood of being caught. Read the play, consider designated coverage, and communicate so the crew retains effective outfield and base coverage."
+        "why": "The guide cautions against going out on balls with no real likelihood of being caught, so that bases stay covered. Any fly ball that could be caught, trapped, or is close to the foul line or pole still needs an umpire to go out."
       },
       {
-        "q": "A fly ball near the foul line is first touched by an outfielder while the ball is over fair territory. The fielder juggles it, moves into foul territory and drops it. What timing and status follow the guide's first-touch instruction?",
+        "q": "An outfielder first touches a fly ball over fair territory, juggles it into foul territory and drops it there. Under the first-touch principle, what is the ruling and when do you signal?",
         "options": [
-          "Wait for a completed catch before giving any fair or foul indication.",
-          "Declare it foul because it was dropped in foul territory.",
-          "Use the fielder's feet at the moment the ball is dropped to determine fair or foul.",
-          "Track the ball and observe the ball's position at first touch and indicate fair then; the later drop in foul territory does not change that status."
+          "Foul: signal once the ball is dropped in foul territory",
+          "Fair: signal at first touch, without waiting for the drop",
+          "Fair: but wait until the play is complete before signalling",
+          "Foul: the fielder was standing in foul territory at the drop"
         ],
         "ref": "Foundations Learning Guide, section 9.1.6 Fair/Foul Signal (First Touch Principle), pages 73–74",
         "why": "The added section separates fair/foul timing from catch/no-catch timing. For this fly ball, fair/foul status is determined by the ball's position at first touch, and the indication should not wait for a completed catch."
       },
       {
-        "q": "At first base, the fielder is clearly off the base well before the throw arrives. The runner reaches first without being tagged. How should you apply the guide's revised emphasis on pulled-foot calls?",
+        "q": "At first base, the fielder is clearly off the base well before the throw arrives, and the runner is not tagged. How does the guide say you should signal?",
         "options": [
-          "Make the safe ruling with appropriate routine emphasis; reserve the descriptive point and strong \"Off\" sell for a play that needs that emphasis and explanation.",
-          "Always make a vigorous point and loud \"Off\" call, no matter how obvious the play is.",
-          "Call the runner out because the ball arrived before the runner.",
-          "Avoid making any ruling because the pulled foot was obvious."
+          "A routine safe signal, without a selling \"Off\" point",
+          "A point and a loud \"Off\" call, to sell the ruling",
+          "An out signal, since the throw beat the runner",
+          "No signal, since everyone saw the foot come off"
         ],
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Pulled Foot\" (page 93), and 9.10 Helpful Hints for Base Umpires, page 98",
         "why": "The 2026 guide says not to sell an obvious pulled foot unnecessarily. The stronger descriptive mechanic is for a late or close pulled foot where the reason for the safe ruling needs to be clear. Saving this type of mechanic for the best impact, only when required."
       },
       {
-        "q": "During an inning, the Plate Umpire is occupied with substitutions. The ball is dead and extra offensive players gather near home plate with the on-deck batter. What should the Base Umpires do?",
+        "q": "The ball is dead and the Plate Umpire is busy with substitutions. Extra offensive players gather near home plate with the on-deck batter. Who does the guide say should normally deal with this?",
         "options": [
-          "Wait for the Plate Umpire to finish before addressing the players.",
-          "Allow extra players near the plate because the ball is dead.",
-          "Manage the on-deck area and keep the plate area safe, normally with the Base Umpire nearest the offensive dugout taking responsibility and partners adjusting as needed.",
-          "Restart play so the extra players will return to the dugout."
+          "The Plate Umpire, once the substitutions are finished",
+          "The Base Umpire nearest the offensive dugout",
+          "The Base Umpire at second base, who has the widest view",
+          "The offensive coach, since the ball is dead"
         ],
         "ref": "Foundations Learning Guide, section 11.5.1 Base Umpire Responsibilities During Dead Balls – On-Deck Batter Management, page 113",
         "why": "The added dead-ball section gives Base Umpires specific responsibilities while the Plate Umpire handles notifications. Use preventive officiating, manage unauthorized players and maintain a safe working area around home plate."
       },
       {
-        "q": "Play has been suspended for lightning. Twenty minutes after the last lightning sighting, thunder is heard again. Under the guide, when may play resume?",
+        "q": "Play is suspended for lightning. Twenty minutes after the last lightning, thunder is heard. Subject to the competition's procedures, when may play resume at the earliest?",
         "options": [
-          "Ten minutes later, because the original 30-minute period is nearly complete.",
-          "No sooner than 30 minutes after that thunder, provided there is no later lightning or thunder and resumption is approved under the competition procedures.",
-          "Immediately, because thunder without visible lightning does not affect resumption.",
-          "As soon as both head coaches agree to restart."
+          "Ten minutes later, completing the original 30 minutes",
+          "30 minutes after that thunder",
+          "Straight away, if no lightning has been seen since",
+          "As soon as both head coaches agree to restart"
         ],
         "ref": "Foundations Learning Guide, section 6.8.2 Lightning safety protocol, page 38",
         "why": "The 2026 protocol measures the waiting period from the last lightning sighting or thunder heard. Later thunder starts a fresh 30-minute wait. Consult the UIC or tournament officials and apply the competition procedures."
       },
       {
-        "q": "In the changing area after the game, you want to question a partner's decision on a difficult play. Which approach follows the guide's crew-debrief guidance?",
+        "q": "In the changing area after the game, you want to question a partner's call on a difficult play. What does the guide recommend?",
         "options": [
-          "Raise it publicly with the teams so everyone hears the explanation.",
-          "Tell the partner what they did wrong before allowing them to describe the play.",
-          "Avoid discussing difficult decisions because a debrief should cover only successful plays.",
-          "Allow the partner to share their observations, ask permission before questioning their decision, and discuss the play honestly, respectfully and confidentially with a focus on learning."
+          "Tell them what went wrong first, then hear their view",
+          "Let them share their view first, and ask before questioning it",
+          "Leave difficult calls out of the debrief to protect morale",
+          "Raise it near the teams, so everyone hears the reason"
         ],
         "ref": "Foundations Learning Guide, section 6.9.2 Crew debriefs, pages 38–39",
         "why": "The expanded debrief guidance asks umpires to let partners share their observations and seek permission before questioning them. Keep the discussion confidential and constructive, and listen to all perspectives."
       },
       {
-        "q": "A player is removed for a rule violation rather than ejected for misconduct. Which distinction does the Foundations Learning Guide require the crew to recognize?",
+        "q": "What does the guide say is the difference between a player removed for a rule violation and a person ejected for misconduct?",
         "options": [
-          "A player removed for a rule violation may remain in the dugout and may coach, an ejected person must leave the game and go to the change room or leave the venue entirely.",
-          "Both the removed player and an ejected person must remain in the dugout.",
-          "A removed player may continue playing if the coach agrees.",
-          "An ejection applies only to coaches, while removal applies only to players."
+          "Removed: may stay in the dugout and coach. Ejected: must leave the venue.",
+          "Removed: must leave the venue. Ejected: may stay in the dugout.",
+          "Both may stay in the dugout, but neither may coach.",
+          "Both must leave the venue for the rest of the game."
         ],
         "ref": "Foundations Learning Guide, section 6.7 Ejections, \"Important Distinction\", pages 36–37; Rule 3.5.1 c)",
         "why": "The guide distinguishes ejection from removal. Its stated instruction is that an ejected person leaves the venue; a player removed for a rule violation may remain in the dugout and coach. This does not make the removed player eligible to continue playing."
       },
       {
-        "q": "You have credible additional information from a partner and, after crew consultation, decide to change your call. What communication sequence does the guide specify?",
+        "q": "After a crew consultation based on credible new information, you decide to change your call. In what order does the guide say you should communicate?",
         "options": [
-          "Announce the new ruling to the spectators first and leave the coaches to ask for details.",
-          "Ask both coaches to join the crew discussion before reaching a decision.",
-          "Inform the team affected first, give a simple explanation, then clearly communicate the final ruling.",
-          "Change the signal without explaining it so play can resume faster."
+          "Inform both coaches together, then give the final ruling",
+          "Inform the team affected first, explain simply, then rule",
+          "Give the final ruling, then explain to whichever team asks",
+          "Signal the new ruling and restart; explain at the next break"
         ],
         "ref": "Foundations Learning Guide, section 10.1.4 Getting the Call Right, page 101",
         "why": "Crew consultation occurs away from players and coaches. If the call changes, inform the affected team first, explain simply and communicate the final ruling clearly. The consultation must be based on information, not pressure alone."
       },
       {
-        "q": "The DP takes the FLEX player's defensive position and the FLEX leaves the game. What specific confirmation does the guide add to the lineup-management process?",
+        "q": "The DP takes over the FLEX's defensive position and the FLEX leaves the game. What extra step does the guide add to lineup management?",
         "options": [
-          "Tell the scorer the team still has ten players because the DP remains in the batting order.",
-          "When the DP plays defence for the FLEX, this is treated like a substitution for the FLEX or the FLEX’s substitute and must be reported to the Umpire. Confirm with the coach and scorer that the team is now playing with nine, as well as recording and reporting the adjustment.",
-          "Allow the coach to report the change directly to the scorer without involving the Plate Umpire.",
-          "Wait until the end of the inning to record whether the FLEX left the game."
+          "Confirm with the coach and scorer that the team is now playing with nine",
+          "Tell the scorer the team still has ten, since the DP is still batting",
+          "Let the coach report the change straight to the scorer",
+          "Record the change at the end of the inning"
         ],
         "ref": "Foundations Learning Guide, section 12.1 Lineup Card Management, pages 116–118",
         "why": "For an adjustment involving the DP or FLEX leaving or resuming the game, the guide explicitly directs the umpire to confirm with the coach and scorer whether the team is playing with nine or ten. Here the FLEX has left, so the team has nine."
       },
       {
-        "q": "After several demanding pitches, you notice your concentration fading. Which between-pitch routine does the guide recommend to help maintain focus?",
+        "q": "After several demanding pitches, your concentration starts to fade. Which between-pitch routine does the guide recommend?",
         "options": [
-          "Stay locked in the set position throughout the entire at-bat.",
-          "Change your call timing on the next pitch to force yourself to concentrate.",
-          "Review the previous pitch mentally while the next pitch is being delivered.",
-          "After completing the call and checking for continuing action, step back, relax, breathe and briefly notice your surroundings, then refocus before the next pitch."
+          "Stay down in the set position for the whole at-bat",
+          "After the call, step back and relax, then refocus",
+          "Replay the last pitch in your mind as the next is delivered",
+          "Speed up your timing to force yourself to concentrate"
         ],
         "ref": "Foundations Learning Guide, section 9.6.2 At the Plate (page 78) and 9.6.10 Timing and Rhythm, page 82",
         "why": "The guide adds a deliberate cycle of focusing for each pitch and briefly resetting between pitches. The reset follows the completed pitch and call and must not distract from continuing plays by the catcher or runners."
       },
       {
-        "q": "At a tournament, a coach says a clear violation should be ignored because it is routinely tolerated in the team's domestic competition. What approach follows the guide's WBSC framework?",
+        "q": "At a tournament, a coach asks you to ignore a clear violation because it is normally tolerated in their domestic competition. What does the guide's WBSC framework say?",
         "options": [
-          "Apply the WBSC standard consistently and impartially, addressing clear violations that affect fairness without searching for marginal or trivial technicalities.",
-          "Apply the domestic standard used by whichever team is batting.",
-          "Relax enforcement for teams unfamiliar with international competition.",
-          "Change the standard late in the game to avoid influencing a close result."
+          "Apply the WBSC standard to both teams, as from the first pitch",
+          "Apply the batting team's domestic standard for that play",
+          "Relax enforcement for teams new to international play",
+          "Let it go late in a close game to avoid deciding the result"
         ],
         "ref": "Foundations Learning Guide, section 6.1 Managing the Game Within the WBSC Framework, pages 33–34",
         "why": "The added framework states that championship play does not vary with domestic enforcement customs. Apply a consistent WBSC standard from the first pitch to the final out, balancing clear enforcement with avoiding over-officiating trivial technicalities."
