@@ -1220,34 +1220,34 @@ var QUIZ_BANK = {
     "nextHref": "presentations.html#pres-01-05",
     "questions": [
       {
-        "q": "According to Appendix 4's Key Concepts and Glossary, what are the 'Four Essential Elements' an umpire must observe together to make an accurate decision?",
+        "q": "In Appendix 4's Key Concepts and Glossary, what are the Four Essential Elements an umpire must observe together to make an accurate decision?",
         "options": [
-          "The umpire's position, the runner's speed, the crowd noise, and the scoreboard",
-          "The pitcher, the catcher, the batter, and the plate",
-          "The ball, the defensive player, the offensive player(s), and the base or area of play",
-          "The starting position, the calling position, the focal point, and the leading edge"
+          "The umpire's position, the angle, the distance and the base",
+          "The pitcher, the catcher, the batter and the plate",
+          "The ball, the defence, the offence, and the base or area of play",
+          "The starting position, calling position, focal point and leading edge"
         ],
         "correct": 2,
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Four Essential Elements\", page 4"
       },
       {
-        "q": "In Appendix 4's Key Concepts and Glossary, how is 'Parallax Error' defined?",
+        "q": "How does Appendix 4 define parallax error?",
         "options": [
-          "A visual distortion that occurs when the umpire views a play from a poor angle that prevents clear separation and timing of the elements of the play",
-          "A rule violation that occurs when a pitcher's stepping foot lands outside the pitching lane",
-          "The delay between an umpire seeing a play and signalling a decision",
-          "A mechanical error caused by starting too far from the base"
+          "Distortion from viewing a play at an angle, not in line with it",
+          "Misjudging timing by signalling before the play ends",
+          "Losing sight of the ball as you move into position",
+          "Starting too far from the base to see the tag"
         ],
         "correct": 0,
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Parallax Error\", page 5; see also section 8 Parallax Error in Softball Umpiring, pages 12–13"
       },
       {
-        "q": "Where is the Point of Plate (POP) Position generally located?",
+        "q": "Where is the Point of Plate (POP) position generally located?",
         "options": [
-          "Directly on the foul line, level with first base",
-          "Approximately 3-4 metres (10-12 feet) directly behind home plate, aligned with the centre axis of the plate",
-          "Inside the diamond, halfway between home plate and the pitcher's plate",
-          "At the Second Base Diagonal Angle, 3-4 metres behind second base"
+          "On the foul line, level with first base",
+          "3–4 m (10–12 ft) directly behind home plate",
+          "Halfway between home plate and the pitcher's plate",
+          "3–4 m behind second base, on the diagonal"
         ],
         "correct": 1,
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Point of Plate (POP) Position\", page 5"
@@ -1286,112 +1286,113 @@ var QUIZ_BANK = {
     "watchFirst": "presentations.html#pres-01-05",
     "questions": [
       {
-        "q": "During a bang-bang tag play at third base, the umpire clearly sees the fielder's glove make contact with the runner's leg but does not clearly track whether the runner's hand had already reached the base. The umpire calls the runner out based on the glove contact alone. Which principle from Appendix 4 best explains the risk in this decision-making process?",
+        "q": "On a bang-bang tag at third, the umpire clearly sees the glove touch the runner's leg but does not track whether the runner's hand was already on the base, and calls the runner out. Which risk from Appendix 4 does this show?",
         "options": [
-          "Anticipatory signalling, because the umpire prepared the signal before the play began",
-          "Affirmation bias, because fixating on the tag action can cause the brain to prematurely confirm an out and override the actual relationship between the ball, runner, and base",
-          "Parallax error, because the umpire was positioned too far from the play",
-          "A breach of primary responsibilities, because the umpire failed to rotate to the correct base"
+          "Anticipatory signalling: the signal was prepared before the play",
+          "Affirmation bias: the glove contact \"confirmed\" an out too early",
+          "Parallax error: the umpire was too far from the play",
+          "Primary responsibilities: the umpire was at the wrong base"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Affirmation Bias: Focusing Only on the Tag\", page 15"
       },
       {
-        "q": "A sharp line drive travels near the third-base bag. The Plate Umpire, positioned behind the catcher, is the only umpire with a view of the play. Based on Appendix 4's explanation of parallax error, why is this positioning a concern, and what does correct mechanics require?",
+        "q": "A sharp line drive passes over third base and only the Plate Umpire, behind the catcher, sees it. What does Appendix 4 say about judging fair/foul from there?",
         "options": [
-          "It is not a concern, because the Plate Umpire's slot position is aligned with every part of the field",
-          "The Plate Umpire should call the play from memory of the pitch location rather than the batted ball",
-          "It is only a concern for home run judgments, not for line drives near a base",
-          "Parallax may make the ball appear fair or foul incorrectly from behind the plate; mechanics require an umpire to be on the foul line to accurately judge the call"
+          "It is reliable: the slot lines up with the whole field",
+          "It is reliable for line drives, though not for home runs",
+          "Parallax can mislead; the true view is from on the line",
+          "It is reliable once the umpire moves out in front of the plate"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Fair/Foul on Line Drives\", page 12"
       },
       {
-        "q": "A runner attempting to avoid a swipe tag at second base slides to the back corner of the bag, away from the umpire's position on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do in this situation?",
+        "q": "To avoid a swipe tag at second base, a runner slides to the back corner of the bag, away from the umpire on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do?",
         "options": [
-          "Remain fixed on the Second Base Diagonal Angle regardless of how the play develops, since it is the designated starting reference",
-          "Immediately move to the Point of Plate position to gain a better angle",
-          "Adjust position along the diagonal or move off it as needed, since the priority is always maintaining an unobstructed view of the key elements",
-          "Call time and reposition only after the play has concluded"
+          "Stay on the Diagonal Angle, the set reference for the play",
+          "Move to the Point of Plate for a better angle",
+          "Adjust along or off the diagonal to keep a clear view",
+          "Hold position, then reposition after the play ends"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Second Base Diagonal Angle\", page 5"
       },
       {
-        "q": "On a potential tag play, a runner runs directly at the umpire, forcing the umpire to move suddenly to avoid a collision. What does Appendix 4 say this situation indicates?",
+        "q": "On a potential tag play, a runner runs straight at the umpire, who must move suddenly to avoid a collision. What does Appendix 4 say this indicates?",
         "options": [
-          "The umpire was in the wrong position or did not wait for the play to develop properly",
-          "The runner committed interference and should be called out automatically",
-          "The umpire correctly anticipated the play and should hold their ground next time",
-          "This is a normal and unavoidable part of elite mechanics requiring no adjustment"
+          "The umpire was in the wrong place or did not let the play develop",
+          "The runner interfered and should be called out",
+          "The umpire read the play well and should hold their ground",
+          "Nothing: it is a normal part of elite mechanics"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 4 Observation and calling positions, pages 7–8"
       },
       {
-        "q": "During a game, the umpire positioned near second base has a clear, obvious view that the pitcher's stepping foot landed completely outside the pitching lane, while the Plate Umpire's angle does not allow a clear view of the violation. According to Appendix 4, what should the umpire near second base do?",
+        "q": "The umpire near second base clearly sees the pitcher's stepping foot land completely outside the pitching lane. The Plate Umpire's angle does not allow a clear view. What does Appendix 4 say the umpire near second base may do?",
         "options": [
-          "Say nothing, because only the Plate Umpire has authority to call an illegal pitch",
-          "Wait until the next inning to raise the issue with the Plate Umpire privately",
-          "If certain, call the illegal pitch, since WBSC mechanics permit the umpire near second base to manage the stepping foot when it is completely outside the pitching lane",
-          "Signal the Plate Umpire discreetly but never call the violation directly"
+          "Say nothing: illegal pitches belong to the Plate Umpire",
+          "Tell the Plate Umpire privately at the next break",
+          "Call the illegal pitch, if certain",
+          "Signal the Plate Umpire, but leave the call to them"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 6 Managing Pitching Philosophy, \"Responsibility and the Pitching Lane\", pages 9–10"
       },
       {
-        "q": "An umpire begins forming their 'out' signal mentally while the fielder is still completing the tag attempt, before the play has fully concluded. According to Appendix 4, what is the likely consequence of this habit?",
+        "q": "An umpire starts forming an \"out\" signal in their mind while the fielder is still completing the tag. What does Appendix 4 say this habit is likely to do?",
         "options": [
-          "It disrupts timing and encourages early calling, because the brain shifts focus away from processing the final elements of the action",
-          "It has no effect on accuracy, since experienced umpires can multitask effectively",
-          "It improves reaction time and is a recommended technique for bang-bang plays",
-          "It only affects balls and strikes calls, not tag plays"
+          "Disrupt timing and encourage calling early",
+          "Make no difference for an experienced umpire",
+          "Speed up the reaction on bang-bang plays",
+          "Matter on balls and strikes more than on tags"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Anticipatory Signalling\", page 15"
       },
       {
-        "q": "In a Four-Umpire system, a fly ball is hit into the gap where both U1 and U2's coverage areas overlap, with U1 also converging on the ball. Which umpire should go out first, per Appendix 4?",
+        "q": "In a Four-Umpire system, a fly ball goes into the gap where U1's and U2's areas overlap, and two outfielders converge on it. Which umpire should go out first, according to Appendix 4?",
         "options": [
-          "U2 should go out first because U2 has the more central starting position",
-          "Both umpires should go out simultaneously to double-cover the play",
-          "Neither umpire should go out; the Plate Umpire must cover all converging fly balls",
-          "U1 should have the first opportunity to go out, since U2 should allow U1 or U3 the first opportunity and only go out if neither does"
+          "U2, who has the more central position",
+          "U1 and U2 together, to double-cover the ball",
+          "The Plate Umpire, on converging fly balls",
+          "U1; U2 goes only if U1 or U3 does not"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, \"In a Four-Umpire system\", page 11"
       },
       {
-        "q": "An umpire's initial angle on a developing tag play is poor, but the umpire moves purposefully to a better angle as the throw arrives. Which technique described in Appendix 4 does this reflect, and what is its purpose?",
+        "q": "Why does Appendix 4 say umpires must identify where on the runner's body the tag is applied?",
         "options": [
-          "Active feet, used solely to maintain balance while standing still",
-          "The mental snapshot technique, in which the umpire takes a mental photograph from the initial angle, then a second from the improved angle, combining them into a clearer 3D picture of the play",
-          "Parallax correction, which eliminates the need to change position",
-          "The leading edge principle, which requires the umpire to remain at 90 degrees to the runner's path at all times"
+          "It decides the true race between the tag and the base",
+          "It shows whether the tag was made with the bare hand",
+          "It tells the crew which umpire has the call",
+          "It decides whether the runner interfered with the fielder"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Mental Snapshots: A Technique to Improve Judgment\", page 12"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Tag Location and Distance to the Base\", page 15",
+        "why": "The point of contact on the runner's body determines the true race between the tag and the runner reaching the base. Misreading the tag location can lead to the wrong sequence of events."
       },
       {
-        "q": "A Base Umpire in a 3- or 4-umpire system must decide whether to go out on a fly ball. One available position is closer to the play but offers a compromised sightline; another is farther away but offers a clean, unobstructed angle. Which choice reflects Appendix 4's stated principle for outfield coverage decisions?",
+        "q": "A Base Umpire deciding how to go out on a fly ball has two choices: one closer to the play with a partly blocked view, one farther away with a clean angle. Which reflects Appendix 4's principle?",
         "options": [
-          "The farther position with the clean angle, because in all cases angles take priority over distance",
-          "The closer position, because proximity always produces the most accurate judgment",
-          "Neither position; the umpire should request a video review",
-          "The closer position, because distance takes priority over angle in outfield coverage"
+          "The farther one with a clean angle: angles take priority over distance",
+          "The closer one: proximity gives the most accurate judgment",
+          "Whichever the Plate Umpire signals for",
+          "The closer one: distance matters more in the outfield"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11"
       },
       {
-        "q": "A developing umpire treats their textbook starting position at second base as the position from which every call must be made, even as a throw and tag pull the play toward the leading edge. Which key principle from Appendix 4 does this approach fail to reflect?",
+        "q": "A developing umpire treats their textbook starting position at second base as the place every call must be made from, even as the throw and tag pull the play toward the leading edge. Which principle in Appendix 4 does this miss?",
         "options": [
-          "Primary Responsibilities, because the umpire must always rotate to another base first",
-          "Dynamic Positioning and Adjustments, because there is no 'X marks the spot' position - starting and observation positions must never be assumed to be the final calling position",
-          "Pre-Pitch Preparation and Outfield Coverage, because the umpire failed to anticipate outfielder depth",
-          "Parallax Error, because the umpire was aligned with the wrong plane"
+          "Primary responsibilities: rotate to another base first",
+          "Dynamic positioning: there is no \"X marks the spot\"",
+          "Pre-pitch preparation: anticipate the outfielders' depth",
+          "Parallax error: line up with the correct plane"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 2.1 Dynamic Positioning and Adjustments, page 6"
       },
       {
-        "q": "What is the 'mental snapshot' technique described in Appendix 4?",
+        "q": "In the mental snapshot technique, why does the umpire take two \"photographs\" of a play?",
         "options": [
-          "Count the pitches in each at-bat",
-          "Memorise the batter's stance before each pitch",
-          "Take a photograph with a phone after the play",
-          "Take a mental photograph of the play from the initial angle, move quickly to a better angle, take a second photograph, and combine them into a clearer 3D picture"
+          "To compare the call with a replay later",
+          "To combine two angles into a clearer 3D picture",
+          "To confirm the call against a partner's view",
+          "To remember the play for the post-game debrief"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Mental Snapshots\", page 12",
         "why": "Good judgement comes from gathering as much visual information as possible; obtaining the correct angle often matters more than physical proximity."
@@ -1408,23 +1409,23 @@ var QUIZ_BANK = {
         "why": "Preparing the signal before the play is complete shifts the brain's focus away from the final elements of the action and encourages early calling."
       },
       {
-        "q": "According to Appendix 4, what is the risk of focusing only on the tag action?",
+        "q": "According to Appendix 4, what does the brain tend to do when the eyes are not lined up with the play?",
         "options": [
-          "The umpire will move too early to the leading edge",
-          "The umpire will lose track of the count",
-          "The brain may prematurely 'affirm' an out because it sees the glove contact the runner, overriding the relationship between the ball, runner and base, such as the runner already touching the base",
-          "The umpire will see the ball too well"
+          "Fill in the missing information, often incorrectly",
+          "Slow the play down, so the call becomes easier",
+          "Rely on the sound of the play, which is usually accurate",
+          "Set the missing part aside and judge the rest"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Affirmation Bias\", page 15",
         "why": "Poor angle or parallax combined with affirmation bias increases the likelihood of an incorrect call; when the eyes are not aligned with the play, the brain fills in missing information, often incorrectly."
       },
       {
-        "q": "Under Appendix 4, when can the umpire near second base call an illegal pitch for the pitcher's stepping foot?",
+        "q": "Under WBSC rules, what standard must be met before the umpire near second base calls an illegal pitch for the stepping foot?",
         "options": [
-          "Only when the plate umpire asks",
-          "Whenever the foot touches the edge of the lane",
-          "Only in the first inning",
-          "When the stepping foot lands wholly outside the pitching lane and the violation is clear and obvious"
+          "Any part of the foot touching a line of the lane",
+          "The foot landing partly outside the lane",
+          "The foot landing wholly outside the lane",
+          "The pivot foot leaving the lane before the release"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 6 Managing Pitching Philosophy, \"Responsibility and the Pitching Lane\", pages 9–10",
         "why": "Only the stepping foot must land within the pitching lane. The standard for enforcement is clear and obvious; the adjustment to see it is temporary and must not compromise primary responsibilities."
@@ -1432,10 +1433,10 @@ var QUIZ_BANK = {
       {
         "q": "According to Appendix 4, who can accurately judge whether a deep fly ball passes inside or outside the foul pole?",
         "options": [
-          "The plate umpire from behind the catcher",
-          "An umpire on the foul line with an unobstructed view of the foul pole",
-          "Any umpire inside the diamond",
-          "The umpire near second base"
+          "The plate umpire, from behind the catcher",
+          "An umpire on the foul line, with a clear view of the pole",
+          "The umpire inside the diamond nearest the ball",
+          "The umpire near second base, in line with centre field"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Home Run Judgments\", page 12",
         "why": "Adding distance, or viewing from inside the diamond, increases parallax error; an umpire near second base is at an angle that distorts the judgement."
@@ -1443,54 +1444,54 @@ var QUIZ_BANK = {
       {
         "q": "From the slot, which parts of the strike zone does Appendix 4 say the plate umpire sees most clearly?",
         "options": [
-          "The inside and the top; the outside corner and the bottom are harder to judge",
-          "The outside and the bottom; the inside and the top are harder to judge",
-          "Only the middle of the plate",
-          "All parts equally"
+          "The inside and the top; the outside and bottom are harder",
+          "The outside and the bottom; the inside and top are harder",
+          "The middle of the plate; the edges are all harder",
+          "The top and the bottom; the inside and outside are harder"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Balls & Strikes\", page 12",
         "why": "The plate umpire's eyes are aligned with the inside and top planes; for the outside and low pitches the pitcher's release point and the catcher's glove movement give additional inputs."
       },
       {
-        "q": "How far behind second base is the standard starting position for U2 or U3 at second base, according to Appendix 4?",
+        "q": "According to Appendix 4, how far behind second base is the standard starting position for U2 or U3?",
         "options": [
-          "On the base itself",
-          "Approximately 3-4 m (10-12 ft), within the area formed by the Second Base Diagonal Angle and the extension of the third base line",
-          "Approximately 8-10 m (26-33 ft) directly behind the base",
-          "About 1 m (3 ft), beside the base"
+          "About 1 m (3 ft), on the diagonal",
+          "About 3–4 m (10–12 ft)",
+          "About 8–10 m (26–33 ft), directly behind",
+          "About 6 m (20 ft), on the outfield grass"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 5 Starting position at second base: U2 or U3, page 8",
         "why": "This position establishes a proactive observation point and lets the umpire move efficiently around the base; starting further away increases the movement arc."
       },
       {
-        "q": "According to Appendix 4, on which hits must a base umpire in a 3- or 4-umpire system go out?",
+        "q": "According to Appendix 4, which hits must a base umpire in a 3- or 4-umpire system go out on?",
         "options": [
-          "Only hits that go over the fence",
-          "Only when the plate umpire asks",
-          "Any hit that could be caught by an outfielder in their coverage area, requires a fair/foul decision in the outfield, or could be a home run",
-          "Only hits that are caught"
+          "Balls hit over or near the fence",
+          "Balls the Plate Umpire points out to them",
+          "Possible catches, outfield fair/foul calls and home runs",
+          "Balls that will land in front of an outfielder"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11",
         "why": "In all cases angles take priority over distance."
       },
       {
-        "q": "In a Four-Umpire system, what does U2 do when U1 goes out on a fly ball toward the right-field area?",
+        "q": "In a Four-Umpire system, what does U2 do when U1 goes out on a fly ball toward right field?",
         "options": [
-          "Moves inside to cover both first and second base, which reduces the need for a full crew rotation",
-          "Goes out as well",
-          "Stays at second base",
-          "Rotates to home plate"
+          "Moves inside to cover first and second",
+          "Goes out as well, to back up U1",
+          "Stays at second base for a play there",
+          "Rotates toward home plate"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11",
         "why": "U1 going out on hits to right field improves coverage of the bases closer to home plate."
       },
       {
-        "q": "In a Three-Umpire system with U1 at first base and U3 at third base, how is the outfield divided for going out?",
+        "q": "In a Three-Umpire system with U1 at first and U3 at third, how is the outfield divided for going out?",
         "options": [
-          "U3 takes the whole outfield",
-          "U1 takes the whole outfield",
-          "The plate umpire takes all fly balls",
-          "It is split down the middle: U1 goes out from centre field to the right-field foul line and U3 from centre field to the left-field foul line"
+          "U1 takes right and centre; U3 takes left",
+          "Whichever of U1 and U3 is nearer the ball",
+          "The plate umpire, unless a line call is needed",
+          "Down the middle: U1 centre to right, U3 centre to left"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11",
         "why": "If an umpire starts at second base the split changes: the plate umpire covers fly balls from the left fielder (or right fielder) to the foul line."

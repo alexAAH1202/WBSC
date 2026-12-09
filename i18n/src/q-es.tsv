@@ -91,21 +91,21 @@ m04-pca.title	Fundamentos - Mecánica de campo de tres árbitros
 m04-pca.nextLabel	Continúa con el Módulo 05 - Apéndice 4: Filosofías de posicionamiento de élite
 m05-mkc.title	Apéndice 4: Filosofías de posicionamiento de élite
 m05-mkc.nextLabel	Continúa con las presentaciones - De los Fundamentos al Apéndice 4
-m05-mkc.0.q	Según los Conceptos Clave y el Glosario del Apéndice 4, ¿cuáles son los «Cuatro Elementos Esenciales» que un árbitro debe observar juntos para tomar una decisión precisa?
-m05-mkc.0.o0	La posición del árbitro, la velocidad del corredor, el ruido del público y el marcador
+m05-mkc.0.q	Según los Conceptos Clave y el Glosario del Apéndice 4, ¿cuáles son los Cuatro Elementos Esenciales que un árbitro debe observar juntos para tomar una decisión precisa?
+m05-mkc.0.o0	La posición del árbitro, el ángulo, la distancia y la base
 m05-mkc.0.o1	El lanzador, el receptor, el bateador y el plato
-m05-mkc.0.o2	La pelota, el jugador defensivo, los jugadores ofensivos y la base o la zona de la jugada
-m05-mkc.0.o3	La posición inicial, la posición de decisión, el punto focal y el borde de entrada
-m05-mkc.1.q	En los Conceptos Clave y el Glosario del Apéndice 4, ¿cómo se define el «Error de Paralaje»?
-m05-mkc.1.o0	Una distorsión visual que se produce cuando el árbitro ve una jugada desde un mal ángulo que impide separar con claridad los elementos de la jugada y su momento
-m05-mkc.1.o1	Una infracción que se produce cuando el pie de apoyo del lanzador cae fuera del carril de lanzamiento
-m05-mkc.1.o2	El retraso entre que un árbitro ve una jugada y señala una decisión
-m05-mkc.1.o3	Un error de mecánica causado por empezar demasiado lejos de la base
-m05-mkc.2.q	¿Dónde se encuentra por lo general la Posición del Punto del Plato (POP)?
-m05-mkc.2.o0	Directamente sobre la línea de foul, a la altura de primera base
-m05-mkc.2.o1	A unos 3-4 metros (10-12 pies) directamente detrás de home, alineado con el eje central del plato
-m05-mkc.2.o2	Dentro del diamante, a mitad de camino entre home y la placa del lanzador
-m05-mkc.2.o3	En el Ángulo Diagonal de Segunda Base, a 3-4 metros detrás de segunda base
+m05-mkc.0.o2	La pelota, la defensa, la ofensiva y la base o la zona de la jugada
+m05-mkc.0.o3	La posición inicial, la de decisión, el punto focal y el borde de entrada
+m05-mkc.1.q	¿Cómo define el Apéndice 4 el error de paralaje?
+m05-mkc.1.o0	Una distorsión al ver una jugada en ángulo, no en línea con ella
+m05-mkc.1.o1	Un error de ritmo por señalar antes de que termine la jugada
+m05-mkc.1.o2	Perder de vista la pelota al moverse hacia la posición
+m05-mkc.1.o3	Empezar demasiado lejos de la base para ver el tag
+m05-mkc.2.q	¿Dónde se sitúa en general la posición del Punto del Plato (POP)?
+m05-mkc.2.o0	En la línea de foul, a la altura de primera base
+m05-mkc.2.o1	3–4 m (10–12 pies) justo detrás del plato de home
+m05-mkc.2.o2	A mitad de camino entre el plato de home y la placa del lanzador
+m05-mkc.2.o3	3–4 m detrás de segunda base, sobre la diagonal
 m05-mkc.3.q	¿Qué secuencia disciplinada identifica el Apéndice 4 como la técnica que usan los árbitros para evitar la anticipación y el sesgo cognitivo antes de tomar y comunicar una decisión?
 m05-mkc.3.o0	Ver - Moverse - Reaccionar - Dictaminar
 m05-mkc.3.o1	Posicionarse - Seguir - Juzgar - Señalar
@@ -118,56 +118,56 @@ m05-mkc.4.o2	El Apéndice 4 aporta el porqué; el Apéndice 5 aportará el cómo
 m05-mkc.4.o3	El Apéndice 4 es solo para entrenadores, mientras que el Apéndice 5 es solo para árbitros
 m05-pca.title	Apéndice 4: Filosofías de posicionamiento de élite
 m05-pca.nextLabel	Continúa con el Módulo 06 - Apéndice 5: Mecánica de campo de élite
-m05-pca.0.q	Durante una jugada de tag muy ajustada en tercera base, el árbitro ve claramente que el guante del fildeador toca la pierna del corredor, pero no sigue con claridad si la mano del corredor ya había llegado a la base. El árbitro declara out al corredor solo por el contacto del guante. ¿Qué principio del Apéndice 4 explica mejor el riesgo de este proceso de decisión?
-m05-pca.0.o0	La señalización anticipada, porque el árbitro preparó la señal antes de que empezara la jugada
-m05-pca.0.o1	El sesgo de confirmación, porque fijarse en la acción del tag puede hacer que el cerebro confirme prematuramente un out y anule la relación real entre la pelota, el corredor y la base
-m05-pca.0.o2	El error de paralaje, porque el árbitro estaba colocado demasiado lejos de la jugada
-m05-pca.0.o3	Un incumplimiento de las responsabilidades primarias, porque el árbitro no rotó a la base correcta
-m05-pca.1.q	Una línea dura pasa cerca de la base de tercera. El árbitro de home, colocado detrás del receptor, es el único árbitro con vista de la jugada. Según la explicación del error de paralaje del Apéndice 4, ¿por qué preocupa esta posición y qué exige la mecánica correcta?
-m05-pca.1.o0	No preocupa, porque la posición de slot del árbitro de home está alineada con todas las partes del campo
-m05-pca.1.o1	El árbitro de home debería dictaminar la jugada recordando la ubicación del lanzamiento y no la bola bateada
-m05-pca.1.o2	Solo preocupa para los juicios de jonrón, no para las líneas duras cerca de una base
-m05-pca.1.o3	El paralaje puede hacer que la pelota parezca fair o foul de forma errónea desde detrás del plato; la mecánica exige que el árbitro esté en la línea de foul para juzgar la jugada con precisión
-m05-pca.2.q	Un corredor que intenta evitar un tag de barrido en segunda base se desliza hacia la esquina trasera de la base, lejos de la posición del árbitro en el Ángulo Diagonal de Segunda Base. ¿Qué indica el Apéndice 4 que debe hacer el árbitro en esta situación?
-m05-pca.2.o0	Permanecer fijo en el Ángulo Diagonal de Segunda Base sin importar cómo se desarrolle la jugada, ya que es la referencia inicial designada
-m05-pca.2.o1	Moverse de inmediato a la posición del Punto del Plato para obtener un mejor ángulo
-m05-pca.2.o2	Ajustar su posición a lo largo de la diagonal o salirse de ella según sea necesario, ya que la prioridad es siempre mantener una vista sin obstrucciones de los elementos clave
-m05-pca.2.o3	Pedir tiempo y reposicionarse solo después de que termine la jugada
-m05-pca.3.q	En una posible jugada de tag, un corredor corre directamente hacia el árbitro, obligándolo a moverse de repente para evitar una colisión. ¿Qué dice el Apéndice 4 que indica esta situación?
-m05-pca.3.o0	El árbitro estaba en la posición equivocada o no esperó a que la jugada se desarrollara correctamente
-m05-pca.3.o1	El corredor cometió interferencia y debe ser declarado out automáticamente
-m05-pca.3.o2	El árbitro anticipó correctamente la jugada y debería mantenerse firme la próxima vez
-m05-pca.3.o3	Es una parte normal e inevitable de la mecánica de élite que no requiere ningún ajuste
-m05-pca.4.q	Durante un partido, el árbitro situado cerca de segunda base ve con claridad y sin dudas que el pie de apoyo del lanzador cayó completamente fuera del carril de lanzamiento, mientras que el ángulo del árbitro de home no le permite ver con claridad la infracción. Según el Apéndice 4, ¿qué debe hacer el árbitro cercano a segunda base?
-m05-pca.4.o0	No decir nada, porque solo el árbitro de home tiene autoridad para dictaminar un lanzamiento ilegal
-m05-pca.4.o1	Esperar a la siguiente entrada para plantear el asunto al árbitro de home en privado
-m05-pca.4.o2	Si está seguro, dictaminar el lanzamiento ilegal, ya que la mecánica de la WBSC permite al árbitro cercano a segunda base controlar el pie de apoyo cuando está completamente fuera del carril de lanzamiento
-m05-pca.4.o3	Avisar discretamente al árbitro de home, pero nunca dictaminar la infracción directamente
-m05-pca.5.q	Un árbitro empieza a formar mentalmente su señal de «out» mientras el fildeador aún está completando el intento de tag, antes de que la jugada haya terminado del todo. Según el Apéndice 4, ¿cuál es la consecuencia probable de este hábito?
-m05-pca.5.o0	Altera el momento de decisión y favorece las decisiones prematuras, porque el cerebro deja de procesar los elementos finales de la acción
-m05-pca.5.o1	No afecta a la precisión, ya que los árbitros con experiencia pueden hacer varias cosas a la vez con eficacia
-m05-pca.5.o2	Mejora el tiempo de reacción y es una técnica recomendada para las jugadas muy ajustadas
-m05-pca.5.o3	Solo afecta a las decisiones de bolas y strikes, no a las jugadas de tag
-m05-pca.6.q	En un sistema de cuatro árbitros, se batea un fly al hueco donde se superponen las zonas de cobertura de U1 y U2, y U1 también converge sobre la pelota. Según el Apéndice 4, ¿qué árbitro debe salir primero?
-m05-pca.6.o0	U2 debe salir primero porque U2 tiene la posición inicial más central
-m05-pca.6.o1	Ambos árbitros deben salir a la vez para cubrir doblemente la jugada
-m05-pca.6.o2	Ningún árbitro debe salir; el árbitro de home debe cubrir todos los fly convergentes
-m05-pca.6.o3	U1 debe tener la primera oportunidad de salir, ya que U2 debe dar a U1 o a U3 la primera oportunidad y solo salir si ninguno lo hace
-m05-pca.7.q	El ángulo inicial de un árbitro en una jugada de tag que se desarrolla es malo, pero el árbitro se mueve con decisión hacia un mejor ángulo cuando llega el tiro. ¿Qué técnica descrita en el Apéndice 4 refleja esto y cuál es su finalidad?
-m05-pca.7.o0	Los pies activos, que se usan únicamente para mantener el equilibrio mientras se está quieto
-m05-pca.7.o1	La técnica de la instantánea mental, en la que el árbitro toma una «fotografía mental» desde el ángulo inicial y otra desde el ángulo mejorado, y las combina en una imagen 3D más clara de la jugada
-m05-pca.7.o2	La corrección de paralaje, que elimina la necesidad de cambiar de posición
-m05-pca.7.o3	El principio del borde de entrada, que exige que el árbitro permanezca en todo momento a 90 grados de la trayectoria del corredor
-m05-pca.8.q	Un árbitro de base en un sistema de 3 o 4 árbitros debe decidir si sale a un fly. Una posición disponible está más cerca de la jugada, pero ofrece una línea de visión comprometida; otra está más lejos, pero ofrece un ángulo limpio y sin obstrucciones. ¿Qué elección refleja el principio del Apéndice 4 para las decisiones de cobertura del outfield?
-m05-pca.8.o0	La posición más lejana con el ángulo limpio, porque en todos los casos los ángulos tienen prioridad sobre la distancia
-m05-pca.8.o1	La posición más cercana, porque la proximidad siempre produce el juicio más preciso
-m05-pca.8.o2	Ninguna; el árbitro debe pedir una revisión por video
-m05-pca.8.o3	La posición más cercana, porque la distancia tiene prioridad sobre el ángulo en la cobertura del outfield
-m05-pca.9.q	Un árbitro en formación trata su posición inicial de manual en segunda base como la posición desde la que debe hacerse cada decisión, incluso cuando un tiro y un tag llevan la jugada hacia el borde de entrada. ¿Qué principio clave del Apéndice 4 no refleja este enfoque?
-m05-pca.9.o0	Las Responsabilidades Primarias, porque el árbitro siempre debe rotar primero a otra base
-m05-pca.9.o1	El Posicionamiento y los Ajustes Dinámicos, porque no existe una posición «X marca el lugar»: las posiciones inicial y de observación nunca deben darse por la posición final de decisión
-m05-pca.9.o2	La Preparación Previa al Lanzamiento y la Cobertura del Outfield, porque el árbitro no anticipó la profundidad de los jardineros
-m05-pca.9.o3	El Error de Paralaje, porque el árbitro estaba alineado con el plano equivocado
+m05-pca.0.q	En un tag muy ajustado en tercera, el árbitro ve con claridad el guante tocar la pierna del corredor, pero no sigue si la mano del corredor ya estaba en la base, y canta out. ¿Qué riesgo del Apéndice 4 muestra esto?
+m05-pca.0.o0	Señalización anticipada: la señal se preparó antes de la jugada
+m05-pca.0.o1	Sesgo de afirmación: el contacto del guante "confirmó" un out demasiado pronto
+m05-pca.0.o2	Error de paralaje: el árbitro estaba demasiado lejos de la jugada
+m05-pca.0.o3	Responsabilidades principales: el árbitro estaba en la base equivocada
+m05-pca.1.q	Una línea fuerte pasa sobre tercera base y solo la ve el árbitro de home, detrás del receptor. ¿Qué dice el Apéndice 4 sobre juzgar fair o foul desde ahí?
+m05-pca.1.o0	Es fiable: el slot está alineado con todo el campo
+m05-pca.1.o1	Es fiable en líneas, aunque no en home runs
+m05-pca.1.o2	El paralaje puede engañar; la visión real es desde la línea
+m05-pca.1.o3	Es fiable si el árbitro sale por delante del plato
+m05-pca.2.q	Para evitar un tag de barrido en segunda base, un corredor se desliza hacia la esquina trasera de la base, lejos del árbitro situado en el Ángulo Diagonal de Segunda Base. ¿Qué indica el Apéndice 4 que haga el árbitro?
+m05-pca.2.o0	Quedarse en el Ángulo Diagonal, la referencia fijada para la jugada
+m05-pca.2.o1	Ir al Punto del Plato para tener un mejor ángulo
+m05-pca.2.o2	Ajustarse a lo largo de la diagonal o fuera de ella para ver con claridad
+m05-pca.2.o3	Mantener la posición y recolocarse cuando termine la jugada
+m05-pca.3.q	En una posible jugada de tag, un corredor corre directo hacia el árbitro, que debe moverse de golpe para evitar el choque. ¿Qué dice el Apéndice 4 que indica esto?
+m05-pca.3.o0	El árbitro estaba mal colocado o no dejó que la jugada se desarrollara
+m05-pca.3.o1	El corredor interfirió y debe ser cantado out
+m05-pca.3.o2	El árbitro leyó bien la jugada y debe mantener su posición
+m05-pca.3.o3	Nada: es parte normal de la mecánica de élite
+m05-pca.4.q	El árbitro cercano a segunda base ve con claridad que el pie de avance del lanzador cae completamente fuera del carril de lanzamiento. El ángulo del árbitro de home no le permite verlo bien. ¿Qué dice el Apéndice 4 que puede hacer el árbitro cercano a segunda?
+m05-pca.4.o0	No decir nada: los lanzamientos ilegales son del árbitro de home
+m05-pca.4.o1	Decírselo en privado al árbitro de home en la siguiente pausa
+m05-pca.4.o2	Cantar el lanzamiento ilegal, si está seguro
+m05-pca.4.o3	Hacer una seña al árbitro de home, pero dejarle la decisión
+m05-pca.5.q	Un árbitro empieza a formar mentalmente la señal de "out" mientras el fildeador aún está completando el tag. ¿Qué dice el Apéndice 4 que suele provocar este hábito?
+m05-pca.5.o0	Altera el ritmo y favorece decidir antes de tiempo
+m05-pca.5.o1	No cambia nada en un árbitro con experiencia
+m05-pca.5.o2	Acelera la reacción en jugadas muy ajustadas
+m05-pca.5.o3	Afecta más a bolas y strikes que a los tags
+m05-pca.6.q	En un sistema de Cuatro Árbitros, un fly va al hueco donde se solapan las zonas de U1 y U2, y dos jardineros convergen sobre él. Según el Apéndice 4, ¿qué árbitro debe salir primero?
+m05-pca.6.o0	U2, que tiene la posición más central
+m05-pca.6.o1	U1 y U2 juntos, para cubrir la pelota por partida doble
+m05-pca.6.o2	El árbitro de home, en los flies convergentes
+m05-pca.6.o3	U1; U2 sale solo si U1 o U3 no lo hacen
+m05-pca.7.q	¿Por qué dice el Apéndice 4 que el árbitro debe identificar en qué parte del cuerpo del corredor se aplica el tag?
+m05-pca.7.o0	Decide la verdadera carrera entre el tag y la base
+m05-pca.7.o1	Muestra si el tag se hizo con la mano desnuda
+m05-pca.7.o2	Indica al equipo arbitral qué árbitro tiene la decisión
+m05-pca.7.o3	Decide si el corredor interfirió con el fildeador
+m05-pca.8.q	Un árbitro de base que decide cómo salir a por un fly tiene dos opciones: una más cerca de la jugada con la visión en parte tapada, y otra más lejos con un ángulo limpio. ¿Cuál refleja el principio del Apéndice 4?
+m05-pca.8.o0	La más lejana con ángulo limpio: el ángulo tiene prioridad sobre la distancia
+m05-pca.8.o1	La más cercana: la proximidad da el juicio más preciso
+m05-pca.8.o2	La que señale el árbitro de home
+m05-pca.8.o3	La más cercana: en los jardines importa más la distancia
+m05-pca.9.q	Un árbitro en formación trata su posición inicial de manual en segunda base como el lugar desde el que debe tomar toda decisión, aunque el tiro y el tag lleven la jugada hacia el borde de entrada. ¿Qué principio del Apéndice 4 no tiene en cuenta?
+m05-pca.9.o0	Responsabilidades principales: rotar primero a otra base
+m05-pca.9.o1	Posicionamiento dinámico: no existe un "X marca el lugar"
+m05-pca.9.o2	Preparación previa: anticipar la profundidad de los jardineros
+m05-pca.9.o3	Error de paralaje: alinearse con el plano correcto
 m06-mkc.title	Apéndice 5: Mecánica de campo de élite
 m06-mkc.nextLabel	Continúa con las presentaciones - Apéndice 5, Parte A: Conceptos clave
 m06-pca.title	Apéndice 5a: Conceptos clave
@@ -236,11 +236,11 @@ m02-pca.19.o1	De bolas, strikes y jugadas en el plato de home
 m02-pca.19.o2	De todas, salvo obstrucción e interferencia
 m02-pca.19.o3	De bolas y strikes; los entrenadores ayudan con el resto
 m02-pca.19.why	Es evidente que no se verá todo lo que ocurra, por lo que el árbitro único debe moverse con determinación por el cuadro y dentro de él para obtener la mejor posición.
-m05-pca.10.q	¿Qué es la técnica de la «fotografía mental» que describe el Apéndice 4?
-m05-pca.10.o0	Contar los lanzamientos de cada turno al bate
-m05-pca.10.o1	Memorizar la postura del bateador antes de cada lanzamiento
-m05-pca.10.o2	Tomar una foto con el teléfono después de la jugada
-m05-pca.10.o3	Tomar una fotografía mental de la jugada desde el ángulo inicial, moverse rápido a un mejor ángulo, tomar una segunda fotografía y combinarlas en una imagen 3D más clara
+m05-pca.10.q	En la técnica de la instantánea mental, ¿por qué toma el árbitro dos "fotografías" de una jugada?
+m05-pca.10.o0	Para comparar la decisión con una repetición después
+m05-pca.10.o1	Para combinar dos ángulos en una imagen 3D más clara
+m05-pca.10.o2	Para confirmar la decisión con la visión de un compañero
+m05-pca.10.o3	Para recordar la jugada en la reunión posterior al partido
 m05-pca.10.why	El buen criterio nace de reunir la mayor cantidad posible de información visual; obtener el ángulo correcto suele importar más que la proximidad física.
 m05-pca.11.q	¿Qué secuencia da el Apéndice 4 para el buen momento de decisión en una jugada?
 m05-pca.11.o0	Señalar, ver la jugada, decidir, detenerse
@@ -248,53 +248,53 @@ m05-pca.11.o1	Ver la jugada, señalar, decidir, procesar la jugada
 m05-pca.11.o2	Detenerse, ver la jugada, procesar la jugada, decidir, señalar
 m05-pca.11.o3	Decidir, detenerse, señalar, ver la jugada
 m05-pca.11.why	Preparar la señal antes de que termine la jugada desvía la atención del cerebro de los elementos finales de la acción y fomenta cantar demasiado pronto.
-m05-pca.12.q	Según el Apéndice 4, ¿cuál es el riesgo de fijarse solo en la acción del tag?
-m05-pca.12.o0	Que el árbitro se mueva demasiado pronto al borde de entrada
-m05-pca.12.o1	Que el árbitro pierda la cuenta
-m05-pca.12.o2	Que el cerebro «afirme» prematuramente un out porque ve el contacto del guante con el corredor, anulando la relación entre la pelota, el corredor y la base, por ejemplo que el corredor ya está tocando la base
-m05-pca.12.o3	Que el árbitro vea la pelota demasiado bien
+m05-pca.12.q	Según el Apéndice 4, ¿qué tiende a hacer el cerebro cuando los ojos no están alineados con la jugada?
+m05-pca.12.o0	Rellenar la información que falta, a menudo de forma incorrecta
+m05-pca.12.o1	Ralentizar la jugada, para que la decisión sea más fácil
+m05-pca.12.o2	Basarse en el sonido de la jugada, que suele ser preciso
+m05-pca.12.o3	Dejar de lado la parte que falta y juzgar el resto
 m05-pca.12.why	Un mal ángulo o el paralaje combinados con el sesgo de afirmación aumentan la probabilidad de una decisión incorrecta; cuando los ojos no están alineados con la jugada, el cerebro rellena la información que falta, a menudo de forma errónea.
-m05-pca.13.q	Según el Apéndice 4, ¿cuándo puede el árbitro cercano a segunda base cantar un lanzamiento ilegal por el pie de avance del lanzador?
-m05-pca.13.o0	Solo cuando el árbitro de home se lo pide
-m05-pca.13.o1	Siempre que el pie toque el borde del carril
-m05-pca.13.o2	Solo en la primera entrada
-m05-pca.13.o3	Cuando el pie de avance cae totalmente fuera del carril de lanzamiento y la infracción es clara y evidente
+m05-pca.13.q	Según las reglas WBSC, ¿qué criterio debe cumplirse para que el árbitro cercano a segunda base cante lanzamiento ilegal por el pie de avance?
+m05-pca.13.o0	Que cualquier parte del pie toque una línea del carril
+m05-pca.13.o1	Que el pie caiga en parte fuera del carril
+m05-pca.13.o2	Que el pie caiga totalmente fuera del carril
+m05-pca.13.o3	Que el pie de apoyo salga del carril antes de soltar la pelota
 m05-pca.13.why	Solo el pie de avance debe caer dentro del carril de lanzamiento. El criterio para sancionar es que sea claro y evidente; el ajuste para verlo es temporal y no debe comprometer las responsabilidades principales.
 m05-pca.14.q	Según el Apéndice 4, ¿quién puede juzgar con precisión si un fly profundo pasa por dentro o por fuera del poste de foul?
-m05-pca.14.o0	El árbitro de home desde detrás del receptor
-m05-pca.14.o1	Un árbitro situado en la línea de foul con una vista sin obstáculos del poste de foul
-m05-pca.14.o2	Cualquier árbitro dentro del cuadro
-m05-pca.14.o3	El árbitro cercano a segunda base
+m05-pca.14.o0	El árbitro de home, desde detrás del receptor
+m05-pca.14.o1	Un árbitro en la línea de foul, con visión clara del poste
+m05-pca.14.o2	El árbitro dentro del diamante más cercano a la pelota
+m05-pca.14.o3	El árbitro cercano a segunda base, en línea con el jardín central
 m05-pca.14.why	Añadir distancia, o mirar desde dentro del cuadro, aumenta el error de paralaje; un árbitro cercano a segunda base está en un ángulo que distorsiona el juicio.
 m05-pca.15.q	Desde el slot, ¿qué partes de la zona de strike dice el Apéndice 4 que el árbitro de home ve con más claridad?
-m05-pca.15.o0	La parte interior y la superior; la esquina exterior y la parte inferior son más difíciles de juzgar
-m05-pca.15.o1	La parte exterior y la inferior; la interior y la superior son más difíciles de juzgar
-m05-pca.15.o2	Solo el centro del plato
-m05-pca.15.o3	Todas las partes por igual
+m05-pca.15.o0	El interior y la parte alta; el exterior y la parte baja cuestan más
+m05-pca.15.o1	El exterior y la parte baja; el interior y la parte alta cuestan más
+m05-pca.15.o2	El centro del plato; todos los bordes cuestan más
+m05-pca.15.o3	La parte alta y la baja; el interior y el exterior cuestan más
 m05-pca.15.why	Los ojos del árbitro de home están alineados con los planos interior y superior; para los lanzamientos exteriores y bajos, el punto de suelta del lanzador y el movimiento del guante del receptor aportan información adicional.
-m05-pca.16.q	Según el Apéndice 4, ¿a qué distancia detrás de segunda base está la posición inicial estándar de U2 o U3 en segunda base?
-m05-pca.16.o0	Sobre la propia base
-m05-pca.16.o1	A aproximadamente 3-4 m (10-12 pies), dentro de la zona formada por el Ángulo Diagonal de Segunda Base y la extensión de la línea de tercera base
-m05-pca.16.o2	A aproximadamente 8-10 m (26-33 pies) directamente detrás de la base
-m05-pca.16.o3	A aproximadamente 1 m (3 pies), junto a la base
+m05-pca.16.q	Según el Apéndice 4, ¿a qué distancia detrás de segunda base está la posición inicial estándar de U2 o U3?
+m05-pca.16.o0	Alrededor de 1 m (3 pies), sobre la diagonal
+m05-pca.16.o1	Alrededor de 3–4 m (10–12 pies)
+m05-pca.16.o2	Alrededor de 8–10 m (26–33 pies), justo detrás
+m05-pca.16.o3	Alrededor de 6 m (20 pies), sobre el césped de los jardines
 m05-pca.16.why	Esta posición establece un punto de observación proactivo y permite al árbitro moverse con eficiencia alrededor de la base; empezar más lejos aumenta el arco de movimiento.
 m05-pca.17.q	Según el Apéndice 4, ¿en qué batazos debe salir un árbitro de base en un sistema de 3 o 4 árbitros?
-m05-pca.17.o0	Solo en los batazos que pasan la cerca
-m05-pca.17.o1	Solo cuando se lo pide el árbitro de home
-m05-pca.17.o2	En cualquier batazo que pueda ser atrapado por un jardinero de su zona de cobertura, que exija una decisión fair/foul en el jardín o que pueda ser jonrón
-m05-pca.17.o3	Solo en los batazos que son atrapados
+m05-pca.17.o0	Pelotas bateadas por encima o cerca de la valla
+m05-pca.17.o1	Pelotas que le señale el árbitro de home
+m05-pca.17.o2	Posibles atrapadas, decisiones de fair/foul en los jardines y home runs
+m05-pca.17.o3	Pelotas que caerán delante de un jardinero
 m05-pca.17.why	En todos los casos, los ángulos tienen prioridad sobre la distancia.
-m05-pca.18.q	En un sistema de Cuatro Árbitros, ¿qué hace U2 cuando U1 sale a un fly hacia la zona del jardín derecho?
-m05-pca.18.o0	Se mueve hacia el interior para cubrir primera y segunda base, lo que reduce la necesidad de una rotación completa del equipo
-m05-pca.18.o1	Sale también
-m05-pca.18.o2	Se queda en segunda base
-m05-pca.18.o3	Rota a home
+m05-pca.18.q	En un sistema de Cuatro Árbitros, ¿qué hace U2 cuando U1 sale a por un fly hacia el jardín derecho?
+m05-pca.18.o0	Entra al cuadro para cubrir primera y segunda
+m05-pca.18.o1	Sale también, para respaldar a U1
+m05-pca.18.o2	Se queda en segunda base por si hay jugada allí
+m05-pca.18.o3	Rota hacia el plato de home
 m05-pca.18.why	Que U1 salga en los batazos al jardín derecho mejora la cobertura de las bases más cercanas a home.
-m05-pca.19.q	En un sistema de Tres Árbitros con U1 en primera base y U3 en tercera base, ¿cómo se divide el jardín para salir?
-m05-pca.19.o0	U3 se encarga de todo el jardín
-m05-pca.19.o1	U1 se encarga de todo el jardín
-m05-pca.19.o2	El árbitro de home se encarga de todos los fly
-m05-pca.19.o3	Se divide por la mitad: U1 sale del jardín central a la línea de foul del jardín derecho y U3, del jardín central a la línea de foul del jardín izquierdo
+m05-pca.19.q	En un sistema de Tres Árbitros con U1 en primera y U3 en tercera, ¿cómo se reparte el jardín para salir?
+m05-pca.19.o0	U1 toma el derecho y el central; U3 el izquierdo
+m05-pca.19.o1	El que esté más cerca de la pelota, U1 o U3
+m05-pca.19.o2	El árbitro de home, salvo que haga falta decidir en la línea
+m05-pca.19.o3	Por la mitad: U1 del centro al derecho, U3 del centro al izquierdo
 m05-pca.19.why	Si un árbitro empieza en segunda base, la división cambia: el árbitro de home cubre los fly desde el jardinero izquierdo (o el derecho) hasta la línea de foul.
 m07-mkc.title	Apéndice 5b: Sistema de Tres Árbitros
 m07-mkc.nextLabel	Continúa con la presentación - Apéndice 5b: Sistema de Tres Árbitros
@@ -1230,3 +1230,4 @@ m08-pca.21.o3	Las cuatro afirmaciones.
 m08-pca.21.why	Las afirmaciones 1, 2 y 4 son correctas. Los árbitros de outfield dedicados mantienen a los árbitros de base en sus funciones asignadas del infield. La posición inicial en el outfield protege la visión del bateador y el ángulo para las pelotas atrapadas a ras de suelo; reclama con claridad la decisión y usa la línea y una profundidad adecuada para las decisiones sobre la línea o el poste. Una señal de salida para los árbitros de base no forma parte de este reparto con seis árbitros.
 m02-mkc.1.why	Si la pelota está cerca de la línea de foul, el árbitro de home va a la línea y se coloca a horcajadas sobre ella para decidir fair o foul.
 m02-mkc.4.why	En todos los casos, el árbitro de home barre el plato y comprueba que el campo está despejado y listo para jugar; después se coloca detrás del receptor.
+m05-pca.7.why	El punto de contacto en el cuerpo del corredor determina la verdadera carrera entre el tag y la llegada del corredor a la base. Leer mal dónde se aplica el tag puede llevar a un orden equivocado de los hechos.

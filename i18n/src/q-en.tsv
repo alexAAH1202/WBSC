@@ -603,21 +603,21 @@ m04-pca.19.o3	Watch only the glove, not the leading edge
 m04-pca.19.why	The first-base playback is often a swipe tag. The guide permits a foul-territory position when needed to keep the Four Essential Elements in front, but U1 must still see the leading edge. Adjust as the play develops.
 m05-mkc.title	Appendix 4: Elite Positioning Philosophies
 m05-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4
-m05-mkc.0.q	According to Appendix 4's Key Concepts and Glossary, what are the 'Four Essential Elements' an umpire must observe together to make an accurate decision?
-m05-mkc.0.o0	The umpire's position, the runner's speed, the crowd noise, and the scoreboard
-m05-mkc.0.o1	The pitcher, the catcher, the batter, and the plate
-m05-mkc.0.o2	The ball, the defensive player, the offensive player(s), and the base or area of play
-m05-mkc.0.o3	The starting position, the calling position, the focal point, and the leading edge
-m05-mkc.1.q	In Appendix 4's Key Concepts and Glossary, how is 'Parallax Error' defined?
-m05-mkc.1.o0	A visual distortion that occurs when the umpire views a play from a poor angle that prevents clear separation and timing of the elements of the play
-m05-mkc.1.o1	A rule violation that occurs when a pitcher's stepping foot lands outside the pitching lane
-m05-mkc.1.o2	The delay between an umpire seeing a play and signalling a decision
-m05-mkc.1.o3	A mechanical error caused by starting too far from the base
-m05-mkc.2.q	Where is the Point of Plate (POP) Position generally located?
-m05-mkc.2.o0	Directly on the foul line, level with first base
-m05-mkc.2.o1	Approximately 3-4 metres (10-12 feet) directly behind home plate, aligned with the centre axis of the plate
-m05-mkc.2.o2	Inside the diamond, halfway between home plate and the pitcher's plate
-m05-mkc.2.o3	At the Second Base Diagonal Angle, 3-4 metres behind second base
+m05-mkc.0.q	In Appendix 4's Key Concepts and Glossary, what are the Four Essential Elements an umpire must observe together to make an accurate decision?
+m05-mkc.0.o0	The umpire's position, the angle, the distance and the base
+m05-mkc.0.o1	The pitcher, the catcher, the batter and the plate
+m05-mkc.0.o2	The ball, the defence, the offence, and the base or area of play
+m05-mkc.0.o3	The starting position, calling position, focal point and leading edge
+m05-mkc.1.q	How does Appendix 4 define parallax error?
+m05-mkc.1.o0	Distortion from viewing a play at an angle, not in line with it
+m05-mkc.1.o1	Misjudging timing by signalling before the play ends
+m05-mkc.1.o2	Losing sight of the ball as you move into position
+m05-mkc.1.o3	Starting too far from the base to see the tag
+m05-mkc.2.q	Where is the Point of Plate (POP) position generally located?
+m05-mkc.2.o0	On the foul line, level with first base
+m05-mkc.2.o1	3–4 m (10–12 ft) directly behind home plate
+m05-mkc.2.o2	Halfway between home plate and the pitcher's plate
+m05-mkc.2.o3	3–4 m behind second base, on the diagonal
 m05-mkc.3.q	What disciplined sequence does Appendix 4 identify as the technique umpires use to avoid anticipation and cognitive bias before making and communicating a decision?
 m05-mkc.3.o0	See - Move - React - Call
 m05-mkc.3.o1	Position - Track - Judge - Signal
@@ -630,61 +630,62 @@ m05-mkc.4.o2	Appendix 4 provides the why; Appendix 5 will provide the how
 m05-mkc.4.o3	Appendix 4 is only for trainers, while Appendix 5 is only for umpires
 m05-pca.title	Appendix 4: Elite Positioning Philosophies
 m05-pca.nextLabel	Continue to Module 06 - Appendix 5: Elite Field Mechanics
-m05-pca.0.q	During a bang-bang tag play at third base, the umpire clearly sees the fielder's glove make contact with the runner's leg but does not clearly track whether the runner's hand had already reached the base. The umpire calls the runner out based on the glove contact alone. Which principle from Appendix 4 best explains the risk in this decision-making process?
-m05-pca.0.o0	Anticipatory signalling, because the umpire prepared the signal before the play began
-m05-pca.0.o1	Affirmation bias, because fixating on the tag action can cause the brain to prematurely confirm an out and override the actual relationship between the ball, runner, and base
-m05-pca.0.o2	Parallax error, because the umpire was positioned too far from the play
-m05-pca.0.o3	A breach of primary responsibilities, because the umpire failed to rotate to the correct base
-m05-pca.1.q	A sharp line drive travels near the third-base bag. The Plate Umpire, positioned behind the catcher, is the only umpire with a view of the play. Based on Appendix 4's explanation of parallax error, why is this positioning a concern, and what does correct mechanics require?
-m05-pca.1.o0	It is not a concern, because the Plate Umpire's slot position is aligned with every part of the field
-m05-pca.1.o1	The Plate Umpire should call the play from memory of the pitch location rather than the batted ball
-m05-pca.1.o2	It is only a concern for home run judgments, not for line drives near a base
-m05-pca.1.o3	Parallax may make the ball appear fair or foul incorrectly from behind the plate; mechanics require an umpire to be on the foul line to accurately judge the call
-m05-pca.2.q	A runner attempting to avoid a swipe tag at second base slides to the back corner of the bag, away from the umpire's position on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do in this situation?
-m05-pca.2.o0	Remain fixed on the Second Base Diagonal Angle regardless of how the play develops, since it is the designated starting reference
-m05-pca.2.o1	Immediately move to the Point of Plate position to gain a better angle
-m05-pca.2.o2	Adjust position along the diagonal or move off it as needed, since the priority is always maintaining an unobstructed view of the key elements
-m05-pca.2.o3	Call time and reposition only after the play has concluded
-m05-pca.3.q	On a potential tag play, a runner runs directly at the umpire, forcing the umpire to move suddenly to avoid a collision. What does Appendix 4 say this situation indicates?
-m05-pca.3.o0	The umpire was in the wrong position or did not wait for the play to develop properly
-m05-pca.3.o1	The runner committed interference and should be called out automatically
-m05-pca.3.o2	The umpire correctly anticipated the play and should hold their ground next time
-m05-pca.3.o3	This is a normal and unavoidable part of elite mechanics requiring no adjustment
-m05-pca.4.q	During a game, the umpire positioned near second base has a clear, obvious view that the pitcher's stepping foot landed completely outside the pitching lane, while the Plate Umpire's angle does not allow a clear view of the violation. According to Appendix 4, what should the umpire near second base do?
-m05-pca.4.o0	Say nothing, because only the Plate Umpire has authority to call an illegal pitch
-m05-pca.4.o1	Wait until the next inning to raise the issue with the Plate Umpire privately
-m05-pca.4.o2	If certain, call the illegal pitch, since WBSC mechanics permit the umpire near second base to manage the stepping foot when it is completely outside the pitching lane
-m05-pca.4.o3	Signal the Plate Umpire discreetly but never call the violation directly
-m05-pca.5.q	An umpire begins forming their 'out' signal mentally while the fielder is still completing the tag attempt, before the play has fully concluded. According to Appendix 4, what is the likely consequence of this habit?
-m05-pca.5.o0	It disrupts timing and encourages early calling, because the brain shifts focus away from processing the final elements of the action
-m05-pca.5.o1	It has no effect on accuracy, since experienced umpires can multitask effectively
-m05-pca.5.o2	It improves reaction time and is a recommended technique for bang-bang plays
-m05-pca.5.o3	It only affects balls and strikes calls, not tag plays
-m05-pca.6.q	In a Four-Umpire system, a fly ball is hit into the gap where both U1 and U2's coverage areas overlap, with U1 also converging on the ball. Which umpire should go out first, per Appendix 4?
-m05-pca.6.o0	U2 should go out first because U2 has the more central starting position
-m05-pca.6.o1	Both umpires should go out simultaneously to double-cover the play
-m05-pca.6.o2	Neither umpire should go out; the Plate Umpire must cover all converging fly balls
-m05-pca.6.o3	U1 should have the first opportunity to go out, since U2 should allow U1 or U3 the first opportunity and only go out if neither does
-m05-pca.7.q	An umpire's initial angle on a developing tag play is poor, but the umpire moves purposefully to a better angle as the throw arrives. Which technique described in Appendix 4 does this reflect, and what is its purpose?
-m05-pca.7.o0	Active feet, used solely to maintain balance while standing still
-m05-pca.7.o1	The mental snapshot technique, in which the umpire takes a mental photograph from the initial angle, then a second from the improved angle, combining them into a clearer 3D picture of the play
-m05-pca.7.o2	Parallax correction, which eliminates the need to change position
-m05-pca.7.o3	The leading edge principle, which requires the umpire to remain at 90 degrees to the runner's path at all times
-m05-pca.8.q	A Base Umpire in a 3- or 4-umpire system must decide whether to go out on a fly ball. One available position is closer to the play but offers a compromised sightline; another is farther away but offers a clean, unobstructed angle. Which choice reflects Appendix 4's stated principle for outfield coverage decisions?
-m05-pca.8.o0	The farther position with the clean angle, because in all cases angles take priority over distance
-m05-pca.8.o1	The closer position, because proximity always produces the most accurate judgment
-m05-pca.8.o2	Neither position; the umpire should request a video review
-m05-pca.8.o3	The closer position, because distance takes priority over angle in outfield coverage
-m05-pca.9.q	A developing umpire treats their textbook starting position at second base as the position from which every call must be made, even as a throw and tag pull the play toward the leading edge. Which key principle from Appendix 4 does this approach fail to reflect?
-m05-pca.9.o0	Primary Responsibilities, because the umpire must always rotate to another base first
-m05-pca.9.o1	Dynamic Positioning and Adjustments, because there is no 'X marks the spot' position - starting and observation positions must never be assumed to be the final calling position
-m05-pca.9.o2	Pre-Pitch Preparation and Outfield Coverage, because the umpire failed to anticipate outfielder depth
-m05-pca.9.o3	Parallax Error, because the umpire was aligned with the wrong plane
-m05-pca.10.q	What is the 'mental snapshot' technique described in Appendix 4?
-m05-pca.10.o0	Count the pitches in each at-bat
-m05-pca.10.o1	Memorise the batter's stance before each pitch
-m05-pca.10.o2	Take a photograph with a phone after the play
-m05-pca.10.o3	Take a mental photograph of the play from the initial angle, move quickly to a better angle, take a second photograph, and combine them into a clearer 3D picture
+m05-pca.0.q	On a bang-bang tag at third, the umpire clearly sees the glove touch the runner's leg but does not track whether the runner's hand was already on the base, and calls the runner out. Which risk from Appendix 4 does this show?
+m05-pca.0.o0	Anticipatory signalling: the signal was prepared before the play
+m05-pca.0.o1	Affirmation bias: the glove contact "confirmed" an out too early
+m05-pca.0.o2	Parallax error: the umpire was too far from the play
+m05-pca.0.o3	Primary responsibilities: the umpire was at the wrong base
+m05-pca.1.q	A sharp line drive passes over third base and only the Plate Umpire, behind the catcher, sees it. What does Appendix 4 say about judging fair/foul from there?
+m05-pca.1.o0	It is reliable: the slot lines up with the whole field
+m05-pca.1.o1	It is reliable for line drives, though not for home runs
+m05-pca.1.o2	Parallax can mislead; the true view is from on the line
+m05-pca.1.o3	It is reliable once the umpire moves out in front of the plate
+m05-pca.2.q	To avoid a swipe tag at second base, a runner slides to the back corner of the bag, away from the umpire on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do?
+m05-pca.2.o0	Stay on the Diagonal Angle, the set reference for the play
+m05-pca.2.o1	Move to the Point of Plate for a better angle
+m05-pca.2.o2	Adjust along or off the diagonal to keep a clear view
+m05-pca.2.o3	Hold position, then reposition after the play ends
+m05-pca.3.q	On a potential tag play, a runner runs straight at the umpire, who must move suddenly to avoid a collision. What does Appendix 4 say this indicates?
+m05-pca.3.o0	The umpire was in the wrong place or did not let the play develop
+m05-pca.3.o1	The runner interfered and should be called out
+m05-pca.3.o2	The umpire read the play well and should hold their ground
+m05-pca.3.o3	Nothing: it is a normal part of elite mechanics
+m05-pca.4.q	The umpire near second base clearly sees the pitcher's stepping foot land completely outside the pitching lane. The Plate Umpire's angle does not allow a clear view. What does Appendix 4 say the umpire near second base may do?
+m05-pca.4.o0	Say nothing: illegal pitches belong to the Plate Umpire
+m05-pca.4.o1	Tell the Plate Umpire privately at the next break
+m05-pca.4.o2	Call the illegal pitch, if certain
+m05-pca.4.o3	Signal the Plate Umpire, but leave the call to them
+m05-pca.5.q	An umpire starts forming an "out" signal in their mind while the fielder is still completing the tag. What does Appendix 4 say this habit is likely to do?
+m05-pca.5.o0	Disrupt timing and encourage calling early
+m05-pca.5.o1	Make no difference for an experienced umpire
+m05-pca.5.o2	Speed up the reaction on bang-bang plays
+m05-pca.5.o3	Matter on balls and strikes more than on tags
+m05-pca.6.q	In a Four-Umpire system, a fly ball goes into the gap where U1's and U2's areas overlap, and two outfielders converge on it. Which umpire should go out first, according to Appendix 4?
+m05-pca.6.o0	U2, who has the more central position
+m05-pca.6.o1	U1 and U2 together, to double-cover the ball
+m05-pca.6.o2	The Plate Umpire, on converging fly balls
+m05-pca.6.o3	U1; U2 goes only if U1 or U3 does not
+m05-pca.7.q	Why does Appendix 4 say umpires must identify where on the runner's body the tag is applied?
+m05-pca.7.o0	It decides the true race between the tag and the base
+m05-pca.7.o1	It shows whether the tag was made with the bare hand
+m05-pca.7.o2	It tells the crew which umpire has the call
+m05-pca.7.o3	It decides whether the runner interfered with the fielder
+m05-pca.7.why	The point of contact on the runner's body determines the true race between the tag and the runner reaching the base. Misreading the tag location can lead to the wrong sequence of events.
+m05-pca.8.q	A Base Umpire deciding how to go out on a fly ball has two choices: one closer to the play with a partly blocked view, one farther away with a clean angle. Which reflects Appendix 4's principle?
+m05-pca.8.o0	The farther one with a clean angle: angles take priority over distance
+m05-pca.8.o1	The closer one: proximity gives the most accurate judgment
+m05-pca.8.o2	Whichever the Plate Umpire signals for
+m05-pca.8.o3	The closer one: distance matters more in the outfield
+m05-pca.9.q	A developing umpire treats their textbook starting position at second base as the place every call must be made from, even as the throw and tag pull the play toward the leading edge. Which principle in Appendix 4 does this miss?
+m05-pca.9.o0	Primary responsibilities: rotate to another base first
+m05-pca.9.o1	Dynamic positioning: there is no "X marks the spot"
+m05-pca.9.o2	Pre-pitch preparation: anticipate the outfielders' depth
+m05-pca.9.o3	Parallax error: line up with the correct plane
+m05-pca.10.q	In the mental snapshot technique, why does the umpire take two "photographs" of a play?
+m05-pca.10.o0	To compare the call with a replay later
+m05-pca.10.o1	To combine two angles into a clearer 3D picture
+m05-pca.10.o2	To confirm the call against a partner's view
+m05-pca.10.o3	To remember the play for the post-game debrief
 m05-pca.10.why	Good judgement comes from gathering as much visual information as possible; obtaining the correct angle often matters more than physical proximity.
 m05-pca.11.q	Which sequence does Appendix 4 give for good timing on a play?
 m05-pca.11.o0	Signal, see the play, decide, stop
@@ -692,53 +693,53 @@ m05-pca.11.o1	See the play, signal, decide, process the play
 m05-pca.11.o2	Stop, see the play, process the play, decide, signal
 m05-pca.11.o3	Decide, stop, signal, see the play
 m05-pca.11.why	Preparing the signal before the play is complete shifts the brain's focus away from the final elements of the action and encourages early calling.
-m05-pca.12.q	According to Appendix 4, what is the risk of focusing only on the tag action?
-m05-pca.12.o0	The umpire will move too early to the leading edge
-m05-pca.12.o1	The umpire will lose track of the count
-m05-pca.12.o2	The brain may prematurely 'affirm' an out because it sees the glove contact the runner, overriding the relationship between the ball, runner and base, such as the runner already touching the base
-m05-pca.12.o3	The umpire will see the ball too well
+m05-pca.12.q	According to Appendix 4, what does the brain tend to do when the eyes are not lined up with the play?
+m05-pca.12.o0	Fill in the missing information, often incorrectly
+m05-pca.12.o1	Slow the play down, so the call becomes easier
+m05-pca.12.o2	Rely on the sound of the play, which is usually accurate
+m05-pca.12.o3	Set the missing part aside and judge the rest
 m05-pca.12.why	Poor angle or parallax combined with affirmation bias increases the likelihood of an incorrect call; when the eyes are not aligned with the play, the brain fills in missing information, often incorrectly.
-m05-pca.13.q	Under Appendix 4, when can the umpire near second base call an illegal pitch for the pitcher's stepping foot?
-m05-pca.13.o0	Only when the plate umpire asks
-m05-pca.13.o1	Whenever the foot touches the edge of the lane
-m05-pca.13.o2	Only in the first inning
-m05-pca.13.o3	When the stepping foot lands wholly outside the pitching lane and the violation is clear and obvious
+m05-pca.13.q	Under WBSC rules, what standard must be met before the umpire near second base calls an illegal pitch for the stepping foot?
+m05-pca.13.o0	Any part of the foot touching a line of the lane
+m05-pca.13.o1	The foot landing partly outside the lane
+m05-pca.13.o2	The foot landing wholly outside the lane
+m05-pca.13.o3	The pivot foot leaving the lane before the release
 m05-pca.13.why	Only the stepping foot must land within the pitching lane. The standard for enforcement is clear and obvious; the adjustment to see it is temporary and must not compromise primary responsibilities.
 m05-pca.14.q	According to Appendix 4, who can accurately judge whether a deep fly ball passes inside or outside the foul pole?
-m05-pca.14.o0	The plate umpire from behind the catcher
-m05-pca.14.o1	An umpire on the foul line with an unobstructed view of the foul pole
-m05-pca.14.o2	Any umpire inside the diamond
-m05-pca.14.o3	The umpire near second base
+m05-pca.14.o0	The plate umpire, from behind the catcher
+m05-pca.14.o1	An umpire on the foul line, with a clear view of the pole
+m05-pca.14.o2	The umpire inside the diamond nearest the ball
+m05-pca.14.o3	The umpire near second base, in line with centre field
 m05-pca.14.why	Adding distance, or viewing from inside the diamond, increases parallax error; an umpire near second base is at an angle that distorts the judgement.
 m05-pca.15.q	From the slot, which parts of the strike zone does Appendix 4 say the plate umpire sees most clearly?
-m05-pca.15.o0	The inside and the top; the outside corner and the bottom are harder to judge
-m05-pca.15.o1	The outside and the bottom; the inside and the top are harder to judge
-m05-pca.15.o2	Only the middle of the plate
-m05-pca.15.o3	All parts equally
+m05-pca.15.o0	The inside and the top; the outside and bottom are harder
+m05-pca.15.o1	The outside and the bottom; the inside and top are harder
+m05-pca.15.o2	The middle of the plate; the edges are all harder
+m05-pca.15.o3	The top and the bottom; the inside and outside are harder
 m05-pca.15.why	The plate umpire's eyes are aligned with the inside and top planes; for the outside and low pitches the pitcher's release point and the catcher's glove movement give additional inputs.
-m05-pca.16.q	How far behind second base is the standard starting position for U2 or U3 at second base, according to Appendix 4?
-m05-pca.16.o0	On the base itself
-m05-pca.16.o1	Approximately 3-4 m (10-12 ft), within the area formed by the Second Base Diagonal Angle and the extension of the third base line
-m05-pca.16.o2	Approximately 8-10 m (26-33 ft) directly behind the base
-m05-pca.16.o3	About 1 m (3 ft), beside the base
+m05-pca.16.q	According to Appendix 4, how far behind second base is the standard starting position for U2 or U3?
+m05-pca.16.o0	About 1 m (3 ft), on the diagonal
+m05-pca.16.o1	About 3–4 m (10–12 ft)
+m05-pca.16.o2	About 8–10 m (26–33 ft), directly behind
+m05-pca.16.o3	About 6 m (20 ft), on the outfield grass
 m05-pca.16.why	This position establishes a proactive observation point and lets the umpire move efficiently around the base; starting further away increases the movement arc.
-m05-pca.17.q	According to Appendix 4, on which hits must a base umpire in a 3- or 4-umpire system go out?
-m05-pca.17.o0	Only hits that go over the fence
-m05-pca.17.o1	Only when the plate umpire asks
-m05-pca.17.o2	Any hit that could be caught by an outfielder in their coverage area, requires a fair/foul decision in the outfield, or could be a home run
-m05-pca.17.o3	Only hits that are caught
+m05-pca.17.q	According to Appendix 4, which hits must a base umpire in a 3- or 4-umpire system go out on?
+m05-pca.17.o0	Balls hit over or near the fence
+m05-pca.17.o1	Balls the Plate Umpire points out to them
+m05-pca.17.o2	Possible catches, outfield fair/foul calls and home runs
+m05-pca.17.o3	Balls that will land in front of an outfielder
 m05-pca.17.why	In all cases angles take priority over distance.
-m05-pca.18.q	In a Four-Umpire system, what does U2 do when U1 goes out on a fly ball toward the right-field area?
-m05-pca.18.o0	Moves inside to cover both first and second base, which reduces the need for a full crew rotation
-m05-pca.18.o1	Goes out as well
-m05-pca.18.o2	Stays at second base
-m05-pca.18.o3	Rotates to home plate
+m05-pca.18.q	In a Four-Umpire system, what does U2 do when U1 goes out on a fly ball toward right field?
+m05-pca.18.o0	Moves inside to cover first and second
+m05-pca.18.o1	Goes out as well, to back up U1
+m05-pca.18.o2	Stays at second base for a play there
+m05-pca.18.o3	Rotates toward home plate
 m05-pca.18.why	U1 going out on hits to right field improves coverage of the bases closer to home plate.
-m05-pca.19.q	In a Three-Umpire system with U1 at first base and U3 at third base, how is the outfield divided for going out?
-m05-pca.19.o0	U3 takes the whole outfield
-m05-pca.19.o1	U1 takes the whole outfield
-m05-pca.19.o2	The plate umpire takes all fly balls
-m05-pca.19.o3	It is split down the middle: U1 goes out from centre field to the right-field foul line and U3 from centre field to the left-field foul line
+m05-pca.19.q	In a Three-Umpire system with U1 at first and U3 at third, how is the outfield divided for going out?
+m05-pca.19.o0	U1 takes right and centre; U3 takes left
+m05-pca.19.o1	Whichever of U1 and U3 is nearer the ball
+m05-pca.19.o2	The plate umpire, unless a line call is needed
+m05-pca.19.o3	Down the middle: U1 centre to right, U3 centre to left
 m05-pca.19.why	If an umpire starts at second base the split changes: the plate umpire covers fly balls from the left fielder (or right fielder) to the foul line.
 m06-mkc.title	Appendix 5: Elite Field Mechanics
 m06-mkc.nextLabel	Continue to Presentations - Appendix 5, Part A: Key Concepts
