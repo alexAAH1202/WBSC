@@ -750,11 +750,11 @@ m04-pca.19.o1	Ajustarse, incluso a territorio foul, sin perder de vista el borde
 m04-pca.19.o2	Colocarse justo detrás del fildeador para verlo de cerca
 m04-pca.19.o3	Mirar solo el guante, no el borde de entrada
 m04-pca.19.why	El tiro de vuelta a primera suele acabar en un tag de barrido. La guía permite una posición en territorio foul cuando hace falta para mantener delante los Cuatro Elementos Esenciales, pero U1 debe seguir viendo el borde de entrada. Ajústate a medida que se desarrolla la jugada.
-m06-mkc.0.q	En la Teoría de los Cuatro Elementos Esenciales (FEET) del Apéndice 5a, ¿cuáles son los cuatro elementos que los árbitros deben observar a la vez para tomar una decisión correcta?
+m06-mkc.0.q	En la Teoría de los Cuatro Elementos Esenciales (FEET) del Apéndice 5a, ¿cuáles son los cuatro elementos que los árbitros observan juntos para tomar una decisión correcta?
 m06-mkc.0.o0	El lanzador, el receptor, el bateador y el árbitro de base
-m06-mkc.0.o1	La pelota, el jugador defensivo, los jugadores ofensivos y la base o la zona de la jugada
-m06-mkc.0.o2	La zona de strike, el despegue del corredor, el tag y el guante del fildeador
-m06-mkc.0.o3	La posición inicial, la posición de observación, la posición de decisión y la base
+m06-mkc.0.o1	La pelota, la defensa, la ofensiva y la base o la zona de la jugada
+m06-mkc.0.o2	La zona de strike, la salida del corredor, el tag y el guante
+m06-mkc.0.o3	Las posiciones inicial, de observación y de decisión, y la base
 m06-mkc.0.why	La pelota, el jugador defensivo, los jugadores ofensivos y la base o la zona de la jugada deben verse a la vez, incluido el control de la pelota y la relación entre el tag y la base.
 m06-mkc.1.q	Según el Apéndice 5a, ¿aproximadamente a qué distancia detrás de home se encuentra la posición Point of Plate (POP)?
 m06-mkc.1.o0	1-2 metros (3-6 pies)
@@ -762,47 +762,47 @@ m06-mkc.1.o1	6-12 metros (20-40 pies)
 m06-mkc.1.o2	3-5 metros (9-15 pies)
 m06-mkc.1.o3	2-4 metros (6-12 pies)
 m06-mkc.1.why	El POP es una zona situada aproximadamente a 2-4 metros detrás de home, no un punto fijo de decisión. Úsalo cuando tus funciones principales lo permitan y ajústate a medida que se desarrolla la jugada.
-m06-mkc.2.q	Según el Apéndice 5a, ¿a qué se refiere el «Backfilling»?
-m06-mkc.2.o0	A un árbitro que despeja al receptor para tener una visión sin obstáculos del campo
-m06-mkc.2.o1	A un árbitro que se mueve al borde de entrada de una base para juzgar una jugada de tag
-m06-mkc.2.o2	A un árbitro que contrarrota para cubrir una posición que no ocupa otro árbitro, porque este debe cubrir una jugada en otro lugar
-m06-mkc.2.o3	A un árbitro que vuelve a su posición entre entradas cuando termina una jugada
+m06-mkc.2.q	Según el Apéndice 5a, ¿qué significa "backfilling"?
+m06-mkc.2.o0	Despejar al receptor para tener una visión clara del campo
+m06-mkc.2.o1	Ir al borde de entrada de una base para un tag
+m06-mkc.2.o2	Contrarrotar para cubrir una base que otro árbitro ha dejado
+m06-mkc.2.o3	Volver a la posición inicial cuando termina la jugada
 m06-mkc.2.why	En el backfilling un árbitro contrarrota hacia una cobertura que ha quedado libre porque otro árbitro debe cubrir una jugada en otro lugar. Lee la jugada y comunícate.
-m06-mkc.3.q	¿Qué finalidad atribuye el Apéndice 5a al uso de los Sistemas de Cinco y Seis Árbitros?
-m06-mkc.3.o0	Permitir que dos árbitros de outfield dedicados cubran los fly, de modo que los demás árbitros puedan quedarse en el infield y cubrir las bases en todo momento
-m06-mkc.3.o1	Sustituir al árbitro de home por dos árbitros de outfield adicionales
-m06-mkc.3.o2	Eliminar la necesidad de rotaciones entre bases
-m06-mkc.3.o3	Permitir que todos los árbitros trabajen exclusivamente desde territorio foul
+m06-mkc.3.q	¿Qué finalidad da el Apéndice 5a a los Sistemas de Cinco y Seis Árbitros?
+m06-mkc.3.o0	Dos árbitros de jardín toman los flies; el resto se queda en las bases
+m06-mkc.3.o1	Dos árbitros más asumen las tareas de base del árbitro de home
+m06-mkc.3.o2	Ya no hacen falta rotaciones entre las bases
+m06-mkc.3.o3	Todos los árbitros pueden trabajar desde territorio foul
 m06-mkc.3.why	La cobertura dedicada del outfield permite a los demás árbitros mantener la cobertura del infield y de las bases, sobre todo en tercera y en home. Esta finalidad se indica en el propio Apéndice 5a; aquí no se evalúa la mecánica detallada de estos sistemas.
 m06-mkc.4.q	¿Cuál es la finalidad de la posición de espera que describe el Apéndice 5a?
-m06-mkc.4.o0	Ofrecer una zona de observación flexible en territorio foul desde la que el árbitro lee qué base, 3B o HP, necesita cobertura y puede moverse hacia ella.
-m06-mkc.4.o1	Sustituir todas las responsabilidades de rotación por un punto fijo de decisión.
-m06-mkc.4.o2	Hacer que U1 espere cerca de primera en lugar de completar una rotación obligatoria a home.
-m06-mkc.4.o3	Mantener al árbitro de home en una posición desde la que pueda decidir en ambas bases a distancia.
+m06-mkc.4.o0	Leer si tercera o home necesita cobertura y luego ir allí
+m06-mkc.4.o1	Dar un punto fijo desde el que tomar todas las decisiones
+m06-mkc.4.o2	Mantener a U1 cerca de primera en lugar de rotar a home
+m06-mkc.4.o3	Permitir al árbitro de home decidir en dos bases desde lejos
 m06-mkc.4.why	La posición de espera es una zona ovalada que permite observar activamente y ajustarse. Puede estar más cerca de la jugada probable sin dejar de permitir el movimiento hacia la otra base si hace falta.
-m06-pca.0.q	Estás preparado para juzgar una jugada forzada cuando el fildeador deja la base para atrapar un tiro desviado e intenta un tag de barrido. ¿Qué debes hacer?
-m06-pca.0.o0	Mantener la visión original y juzgar solo si el tiro llegó primero.
-m06-pca.0.o1	Mirar solo al corredor, porque la pelota y la posesión del fildeador pueden suponerse con la visión periférica.
-m06-pca.0.o2	Leer el cambio en la jugada, ajustarte de forma controlada para ver la relación entre pelota-guante, tag, corredor y base, y juzgar la jugada completa cuando todos los elementos confluyen antes de señalar.
-m06-pca.0.o3	Colocarte directamente sobre la base para acortar la visión, ya que se prefiere el ángulo a la distancia.
+m06-pca.0.q	Estás colocado para una jugada forzada cuando el fildeador deja la base para atrapar un tiro desviado e intenta un tag de barrido. ¿Qué debes hacer?
+m06-pca.0.o0	Mantener tu visión y juzgar solo si el tiro llegó antes que el corredor
+m06-pca.0.o1	Mirar al corredor y dar por hecha la atrapada con el rabillo del ojo
+m06-pca.0.o2	Ajustarte para ver pelota, guante, tag, corredor y base, y juzgarlo todo
+m06-pca.0.o3	Colocarte justo encima de la base para verlo lo más cerca posible
 m06-pca.0.why	Un tag que se desarrolla puede requerir un ángulo distinto del de la visión inicial de la jugada forzada. Mantén a la vista los cuatro elementos, incluido el control y el toque de la base, en lugar de suponer que la posición de decisión original sigue siendo suficiente.
 m06-pca.1.q	Según el Apéndice 5a, ¿cuándo se produce con más frecuencia el error de paralaje?
-m06-pca.1.o0	El error de paralaje se debe sobre todo a la distancia. Acercarse mejora el juicio sea cual sea el ángulo, siempre que el árbitro vea al corredor y al fildeador.
-m06-pca.1.o1	Un ángulo de visión inadecuado puede distorsionar la relación entre el corredor, la base y el punto del tag. Una mayor distancia puede agravarlo, y la alineación de todos los elementos en línea recta es lo que causa la mayor pérdida de separación visual.
-m06-pca.1.o2	El error de paralaje solo se produce cuando los elementos están completamente alineados. Hasta entonces, el árbitro puede juzgar la secuencia con precisión sin ajustar su posición.
-m06-pca.1.o3	Permanecer quieto en la posición de observación original evita el error de paralaje. Moverse durante la jugada cambia la perspectiva y hace menos fiable la secuencia, incluso cuando la visión original queda parcialmente bloqueada.
+m06-pca.1.o0	Cuando el árbitro está demasiado lejos, sea cual sea el ángulo
+m06-pca.1.o1	Cuando el árbitro queda en línea con corredor, fildeador, pelota y base
+m06-pca.1.o2	Cuando el árbitro se mueve durante la jugada y cambia la visión
+m06-pca.1.o3	Cuando el árbitro está en el plano de la decisión, como una línea de foul
 m06-pca.1.why	El error de paralaje puede afectar al juicio antes de que el árbitro quede completamente alineado. Un ángulo inadecuado puede distorsionar la relación aparente entre el corredor, la base y el punto del tag, y una mayor distancia puede agravar el problema. La alineación en línea recta es especialmente peligrosa porque los elementos se superponen, lo que reduce la percepción de profundidad y puede ocultar si el corredor tocó la base antes del tag. Usa el borde de entrada cuando te dé la visión necesaria y ajústate de forma deliberada para mantener un ángulo sin obstáculos y la separación visual.
 m06-pca.2.q	Un árbitro quiere eliminar el error de paralaje en una decisión de fair/foul. ¿Qué dice el Apéndice 5a que debe hacer?
-m06-pca.2.o0	Situarse lo más atrás posible para ver todo el campo
-m06-pca.2.o1	Confiar en que el árbitro de base tome la decisión
+m06-pca.2.o0	Colocarse bien atrás, para ver todo el campo
+m06-pca.2.o1	Dejar la decisión a un árbitro de base
 m06-pca.2.o2	Esperar a que la pelota se detenga antes de decidir
-m06-pca.2.o3	Colocarse en el plano de la decisión, por ejemplo sobre la línea de fair/foul
+m06-pca.2.o3	Ponerse en el plano de la decisión, como la línea de foul
 m06-pca.2.why	En una decisión de fair/foul, colócate sobre la línea de fair/foul correspondiente para juzgar la pelota directamente respecto a ese plano. Puede que sigan siendo necesarios ajustes de momento y de ángulo para otros elementos de la jugada.
-m06-pca.3.q	Con un corredor en segunda, el árbitro que trabaja en la 2BDA puede tener que cubrir primera si U1 sale. ¿Qué posición inicial prefiere el Apéndice 5a?
-m06-pca.3.o0	Empezar en el lado de 1B o estar preparado para moverse hacia el lado de primera de la 2BDA, manteniendo una visión sin obstáculos de home y del bateador, para poder entrar rápidamente en el diamante y cubrir una posible jugada en primera.
-m06-pca.3.o1	Usar la posición alternativa del lado de tercera para tener el mejor ángulo sobre un posible pickoff en segunda y cruzar luego el diamante si hace falta cubrir primera.
-m06-pca.3.o2	Empezar más atrás de segunda en la 2BDA para tener una visión más amplia del outfield, aceptando el movimiento adicional necesario para establecer una posición de decisión en primera.
-m06-pca.3.o3	Empezar hacia la prolongación de la línea de tercera para dar prioridad al corredor que avanza a tercera, dejando primera a cargo de U1 hasta que termine la jugada del outfield.
+m06-pca.3.q	Con un corredor en segunda, el árbitro que trabaja la 2BDA puede tener que cubrir primera si U1 sale. ¿Qué posición inicial prefiere el Apéndice 5a?
+m06-pca.3.o0	Ligeramente hacia el lado de primera de la 2BDA
+m06-pca.3.o1	Ligeramente hacia el lado de tercera de la 2BDA
+m06-pca.3.o2	Más atrás sobre la 2BDA, para una visión más amplia
+m06-pca.3.o3	En la prolongación de la línea de primera a segunda
 m06-pca.3.why	Con un corredor en segunda, empezar en el lado de 1B, el lado preferido o ligeramente hacia el lado de primera de la 2BDA, ayuda al árbitro a entrar en el diamante y cubrir primera si U1 sale. La posición debe seguir dando una visión sin obstáculos de home y del bateador y permitir al árbitro establecer el ángulo y la distancia necesarios para la jugada en desarrollo. Así U2 no tiene que preocuparse por el despegue del corredor desde 2B.
 m06-pca.4.q	En una jugada, ¿qué distancia a la base indica el Apéndice 5a para una jugada forzada y para una jugada de tag?
 m06-pca.4.o0	Unos 3 m (10 pies) para una jugada forzada y 5 m (16 pies) para una jugada de tag
@@ -810,95 +810,95 @@ m06-pca.4.o1	Unos 5 m (16 pies) para una jugada forzada y 3 m (10 pies) para una
 m06-pca.4.o2	Unos 5 m (16 pies) para ambas
 m06-pca.4.o3	Unos 3 m (10 pies) para ambas
 m06-pca.4.why	El Apéndice 5a indica aproximadamente 5 metros para una jugada forzada y 3 metros para una jugada de tag. Son distancias de trabajo, no las distancias iniciales previas al lanzamiento. El ángulo tiene prioridad cuando ángulo y distancia no pueden ser ideales a la vez; conserva margen para ajustarte y llegar al borde de entrada.
-m06-pca.5.q	U1 necesita entrar en el diamante para cubrir varias bases y seguir pudiendo adaptarse a una decisión tardía de salir o a un backfill. ¿Qué técnica sigue el Apéndice 5a?
-m06-pca.5.o0	Entrar en el diamante y hacer el button-hook girando sobre el hombro izquierdo, conservando la visión y la flexibilidad para la cobertura necesaria.
-m06-pca.5.o1	Mantener el pie derecho fijo en primera y girar solo la parte superior del cuerpo.
-m06-pca.5.o2	Seguir la pelota hacia el outfield sin comprobar al corredor ni al equipo arbitral.
-m06-pca.5.o3	Quedarse en territorio foul aunque eso impida cubrir la base necesaria.
+m06-pca.5.q	U1 tiene que entrar para cubrir más de una base y seguir pudiendo adaptarse a una decisión tardía de salir o a un backfill. ¿Qué técnica describe el Apéndice 5a?
+m06-pca.5.o0	Un button-hook, girando sobre el hombro izquierdo
+m06-pca.5.o1	Un pivote, con el pie derecho fijo en primera
+m06-pca.5.o2	Un paso atrás hacia la valla y luego cruzar
+m06-pca.5.o3	Un button-hook, girando sobre el hombro derecho
 m06-pca.5.why	El button-hook gira sobre el hombro izquierdo después de entrar en el diamante. Facilita cubrir varias bases y adaptarse a un cambio de rotación, a un backfill o a la decisión tardía de un compañero. U2 también lo usa en el ejemplo de cuatro árbitros cuando U1 sale.
-m06-pca.6.q	¿Por qué dice el Apéndice 5a que el árbitro nunca debe colocarse directamente sobre una base al decidir?
-m06-pca.6.o0	Porque coloca al árbitro demasiado cerca para seguir el tiro hasta el guante, así que la posición de decisión debe mantenerse a la distancia de una jugada forzada aunque se desarrolle un tag.
-m06-pca.6.o1	Porque impide al árbitro mantener un ángulo de 90 grados respecto al tiro, que debe mantenerse en todas las jugadas forzadas y de tag.
-m06-pca.6.o2	Porque limita la visión del árbitro sobre las jugadas secundarias, así que la posición de decisión debe dar prioridad al siguiente tiro posible antes que al tag y al toque de la base.
-m06-pca.6.o3	Porque alinea verticalmente los ojos del árbitro con la base, lo que hace que la pelota, el tag y el borde de entrada se superpongan, reduce la percepción de profundidad y hace más difícil juzgar el momento.
+m06-pca.6.q	¿Por qué dice el Apéndice 5a que un árbitro nunca debe estar justo encima de una base al tomar una decisión?
+m06-pca.6.o0	Está demasiado cerca para seguir el tiro hasta el guante
+m06-pca.6.o1	Rompe el ángulo de 90 grados respecto al tiro
+m06-pca.6.o2	Tapa la visión de cualquier jugada secundaria
+m06-pca.6.o3	La pelota, el tag y el borde de entrada se alinean y se pierde profundidad
 m06-pca.6.why	Decidir directamente sobre la base puede reducir los elementos a una visión alineada en línea recta. Esto reduce la separación visual y puede distorsionar si el corredor tocó la base antes del tag. Una posición justo antes del borde de entrada, con el ángulo, la profundidad y el ajuste adecuados, ayuda al árbitro a ver con claridad cómo confluyen los elementos.
-m06-pca.7.q	Se batea una pelota al outfield y ningún árbitro sale. U2 puede mantener delante los Cuatro Elementos Esenciales desde fuera. ¿Qué afirmación aplica correctamente el Apéndice 5a?
-m06-pca.7.o0	Todos los árbitros de base deben quedarse fuera siempre que nadie salga.
-m06-pca.7.o1	U2 debe pedir tiempo antes de elegir una posición.
-m06-pca.7.o2	U2 puede quedarse fuera en ese caso; si un árbitro sale, los demás árbitros de base deben entrar en el diamante para la cobertura y el backfill.
-m06-pca.7.o3	U2 puede quedarse fuera incluso cuando un compañero sale y se necesita cobertura interior.
+m06-pca.7.q	Batean una pelota a los jardines y ningún árbitro sale. U2 puede mantener los Cuatro Elementos Esenciales delante desde fuera del diamante. ¿Qué permite el Apéndice 5a?
+m06-pca.7.o0	Todos los árbitros de base se quedan fuera hasta que vuelva la pelota
+m06-pca.7.o1	U2 debe entrar igualmente, como los demás árbitros de base
+m06-pca.7.o2	U2 puede quedarse fuera, pero todos entran si alguien sale
+m06-pca.7.o3	U2 puede quedarse fuera, aunque un compañero salga
 m06-pca.7.why	Entrar en el diamante es la respuesta habitual cuando la pelota está en el outfield. La sección 5a permite expresamente a U2 quedarse fuera si los cuatro elementos siguen delante y nadie sale. Cualquier situación en la que un árbitro sale obliga a los demás árbitros de base a entrar para la cobertura y, en particular, para el backfill.
-m06-pca.8.q	En el ejemplo de backfill de cuatro árbitros, U2 o U3 sale y el árbitro de home comunica que se queda en home para una jugada. ¿Qué deben hacer los demás árbitros de base?
-m06-pca.8.o0	El árbitro que queda, U2 o U3, cubre tercera; U1 entra en el diamante para cubrir primera y segunda si es posible, con una posición alternativa y un ajuste del equipo arbitral si entrar interfiriera en el juego.
-m06-pca.8.o1	Los dos árbitros de base que quedan permanecen en segunda hasta que termina la jugada en home.
-m06-pca.8.o2	Ordenar al árbitro de home que deje home y vaya a tercera aunque la jugada sea en home.
-m06-pca.8.o3	Exigir que U1 entre en el diamante aunque al hacerlo interfiera con un corredor o un tiro.
+m06-pca.8.q	En el ejemplo de backfill con cuatro árbitros, U2 o U3 sale y el árbitro de home dice que se queda en home. ¿Qué hacen los demás árbitros de base?
+m06-pca.8.o0	U2/U3 cubre tercera; U1 entra para primera y segunda
+m06-pca.8.o1	Ambos se quedan en segunda hasta que termine la jugada en home
+m06-pca.8.o2	U1 cubre tercera; U2/U3 cubre primera y segunda
+m06-pca.8.o3	U2/U3 cubre home; el árbitro de home va a tercera
 m06-pca.8.why	La comunicación del árbitro de home sobre la cobertura de home activa este ejemplo. El U2/U3 que queda hace el backfill a tercera. Si U1 no puede entrar sin interferir, U1 se desplaza hacia la cerca cerca del dugout de primera y el compañero tiene en cuenta una posible cobertura de segunda.
-m06-pca.9.q	En una jugada forzada ajustada en la que el corredor llega a la base y después el fildeador recibe el tiro, ¿qué error es más probable que cometa un árbitro que mira el tiro o se precipita en la decisión, según el Apéndice 5a?
-m06-pca.9.o0	Cantar safe al corredor
-m06-pca.9.o1	Cantar out al corredor, porque aún está procesando la recepción del tiro
-m06-pca.9.o2	Cantar interferencia
-m06-pca.9.o3	No ver la base
+m06-pca.9.q	En una jugada forzada ajustada, el corredor llega a la base y después el fildeador atrapa el tiro. ¿Qué error dice el Apéndice 5a que probablemente cometa un árbitro que se precipita?
+m06-pca.9.o0	Cantar safe al corredor, porque el tiro llegó tarde
+m06-pca.9.o1	Cantar out al corredor, aún procesando la atrapada
+m06-pca.9.o2	Cantar obstrucción al fildeador
+m06-pca.9.o3	No cantar nada y esperar una apelación
 m06-pca.9.why	En la secuencia indicada el corredor es safe, pero un árbitro que se precipita puede reaccionar a la recepción posterior y cantar out. Una breve pausa permite procesar todos los datos en orden antes de decidir y comunicar.
-m06-pca.10.q	U1 debe rotar a home mientras avanza el corredor adelantado. ¿Qué enfoque sigue la prioridad de cobertura de home del Apéndice 5a?
-m06-pca.10.o0	Esperar en la antigua zona de espera de primera hasta que el corredor llegue a primera.
-m06-pca.10.o1	Detenerse en la prolongación de la línea de tercera en cada posible tag de barrido.
-m06-pca.10.o2	Soltar primera sin observar el tag-up o el toque de base necesarios y dejar que el equipo arbitral adivine la rotación.
-m06-pca.10.o3	Completar la observación necesaria en primera, aunque sea mirando por encima del hombro, soltar rápidamente, comunicar para empujar al árbitro de home hacia tercera y moverse hacia el POP sin una demora innecesaria en la zona de espera.
+m06-pca.10.q	U1 debe rotar a home mientras avanza el corredor adelantado. ¿Qué exige la prioridad de cobertura de home del Apéndice 5a?
+m06-pca.10.o0	Esperar en la antigua zona de espera de primera hasta que el corredor llegue a primera
+m06-pca.10.o1	Detenerse en la prolongación de la línea de tercera por un posible tag de barrido
+m06-pca.10.o2	Soltar primera pronto, sin vigilar el pisa y sale ni el toque de la base
+m06-pca.10.o3	Terminar la comprobación en primera, soltar, empujar al PU a tercera e ir al POP
 m06-pca.10.why	El corredor adelantado y la cobertura de home tienen prioridad. Observa los tag-ups necesarios y el toque de primera del bateador-corredor, también por encima del hombro derecho cuando corresponda, y después rota rápidamente. La antigua zona de espera de U1 en primera se omite y queda solo como punto de referencia porque retrasa la cobertura de home. El POP es una referencia de observación flexible, no una decisión final fija.
-m06-pca.11.q	¿Qué quiere decir el Apéndice 5a con «pies activos»?
-m06-pca.11.o0	Que el árbitro trota en el sitio entre lanzamientos para no enfriarse
-m06-pca.11.o1	Que el árbitro da pasos cortos y rápidos mientras la pelota está en el aire
-m06-pca.11.o2	Que el árbitro mueve ambos pies al ajustar su posición para mantenerse equilibrado sobre la parte delantera de los pies y preparado para moverse
-m06-pca.11.o3	Que el árbitro mantiene un pie fijo hasta tomar la decisión
+m06-pca.11.q	¿Qué quiere decir el Apéndice 5a con "pies activos"?
+m06-pca.11.o0	Trotar en el sitio entre lanzamientos para estar preparado
+m06-pca.11.o1	Dar pasos cortos y rápidos mientras la pelota está en el aire
+m06-pca.11.o2	Mover ambos pies al ajustarse, sobre la parte delantera de los pies
+m06-pca.11.o3	Mantener un pie fijo hasta tomar la decisión
 m06-pca.11.why	Mueve ambos pies siempre que puedas para mantenerte equilibrado sobre la parte delantera de los pies y preparado para ajustarte. Esto no significa moverse sin necesidad: quédate quieto si la visión es estable y clara; ajústate cuando la visión del tag se estreche o quede bloqueada, controlando la cabeza y la vista.
-m06-pca.12.q	Un árbitro se plantea usar la posición inicial alternativa en segunda en lugar del lado preferido, el de 1B, de la 2BDA. Debe tener en cuenta si el bateador es diestro o zurdo y la trayectoria de salida del lanzador, que puede tapar la visión del bateador y de la zona de home. ¿Qué descripción identifica correctamente cuándo y dónde puede usarse esta alternativa?
-m06-pca.12.o0	Con un corredor en primera o corredores en primera y tercera, unos 3,5 metros atrás en el lado de primera de la 2BDA, lo que ofrece una ruta directa hacia dentro para cubrir primera.
-m06-pca.12.o1	Con un corredor en segunda o corredores en segunda y tercera, unos 3,5 metros atrás en la zona alternativa del lado de tercera, dando prioridad a ver al corredor que vuelve a segunda.
-m06-pca.12.o2	Con un corredor en primera o corredores en primera y tercera, unos 3,5 metros atrás, justo al lado de la 2BDA en el lado de tercera, siempre que el bateador y home sigan visibles y se conserve el acceso al borde de entrada y a la cobertura interior necesaria.
-m06-pca.12.o3	Con un corredor en primera o corredores en primera y tercera, unos 3,5 metros atrás hacia la prolongación de la línea de primera, usando la base como referencia de alineación para el tag previsto.
+m06-pca.12.q	Con un corredor en primera, o en primera y tercera, ¿dónde puede estar la posición inicial alternativa en segunda base, siempre que el bateador y el plato de home sigan a la vista?
+m06-pca.12.o0	Unos 3,5 m atrás, en el lado de primera de la 2BDA
+m06-pca.12.o1	Unos 3,5 m atrás, en la prolongación de la línea de primera a segunda
+m06-pca.12.o2	Unos 3,5 m atrás, justo al lado de la 2BDA en el lado de tercera
+m06-pca.12.o3	Unos 6 m atrás, justo sobre la 2BDA
 m06-pca.12.why	La alternativa es condicional, no la opción preferida por defecto. Úsala en las configuraciones de corredores indicadas cuando dé una visión sin obstáculos de home y del bateador. Comprueba la línea de visión con bateadores zurdos y diestros, incluido el efecto de la trayectoria de salida del lanzador. El árbitro debe seguir pudiendo ajustarse hacia la 2BDA, llegar al borde de entrada o entrar para cubrir primera si U1 sale. No debe desplazarse más hacia la prolongación de la línea de primera.
-m06-pca.13.q	Desde la posición alternativa del lado de tercera en segunda, ¿por qué debe evitar el árbitro desplazarse más a la derecha, hacia la prolongación de la línea que va de primera a segunda?
-m06-pca.13.o0	Porque puede dejar la base entre el árbitro y la jugada, aumentando el paralaje y ocultando el contacto del corredor con la base. El movimiento debe conservar el acceso hacia la 2BDA y el lado de 1B en el borde de entrada.
-m06-pca.13.o1	Porque aleja al árbitro de un ángulo de 90 grados respecto al tiro del receptor, que debe seguir siendo la alineación principal durante todo el intento de tag.
-m06-pca.13.o2	Porque aumenta la distancia al punto del tag, así que el árbitro debe moverse directamente hacia la base en lugar de ajustar el ángulo de visión a medida que se desarrolla la jugada.
-m06-pca.13.o3	Porque saca al árbitro de la zona inicial estándar, que debe mantenerse hasta completar el tag antes de ajustarse para una jugada secundaria.
+m06-pca.13.q	Desde la posición alternativa del lado de tercera en segunda, ¿por qué no debe moverse el árbitro hacia la prolongación de la línea de primera a segunda?
+m06-pca.13.o0	La base puede quedar entre el árbitro y la jugada, y aumenta el paralaje
+m06-pca.13.o1	Aleja al árbitro de los 90 grados respecto al tiro
+m06-pca.13.o2	Lleva al árbitro demasiado lejos del tag
+m06-pca.13.o3	Deja al árbitro fuera de la zona inicial
 m06-pca.13.why	La alternativa ya sitúa al árbitro en el lado de tercera de la 2BDA. Desplazarse más hacia la 1BLE puede dejar la base entre el árbitro y el tag, reduciendo la separación visual y distorsionando si el corredor sigue en contacto con la base. Lee la jugada y muévete primero hacia la 2BDA, y después ajústate hacia el lado de primera o hacia el borde de entrada según haga falta. La prioridad es una visión sin obstáculos de los elementos, no un ángulo fijo respecto al tiro ni permanecer dentro de una zona inicial.
-m06-pca.14.q	En un passed ball o un wild pitch, el árbitro de home no tiene que rotar hacia tercera y un corredor avanza hacia home. ¿Qué movimiento sigue el Apéndice 5a?
-m06-pca.14.o0	Moverse a la izquierda automáticamente sin leer el movimiento del receptor al recuperar la pelota y quedarse quieto.
-m06-pca.14.o1	Quedarse justo detrás del receptor durante la recuperación y el intento de tag.
-m06-pca.14.o2	Colocarse de inmediato en la prolongación de la línea de tercera en todas las jugadas.
-m06-pca.14.o3	Leer los hombros del receptor, despejar para permitir la recuperación, localizar la pelota, evitar la línea de tiro y establecer una posición de observación y de decisión que conserve los cuatro elementos; el despeje puede ser a la izquierda o a la derecha.
+m06-pca.14.q	En un passed ball o wild pitch, el árbitro de home no tiene que rotar hacia tercera y un corredor va hacia home. ¿Qué dice el Apéndice 5a que debe hacer el PU?
+m06-pca.14.o0	Despejar hacia la izquierda y quedarse quieto para la jugada
+m06-pca.14.o1	Quedarse detrás del receptor durante la recogida y el tag
+m06-pca.14.o2	Ir directamente a la prolongación de la línea de tercera
+m06-pca.14.o3	Despejar a izquierda o derecha según el receptor y buscar una posición de decisión
 m06-pca.14.why	El movimiento inicial habitual a la izquierda tiene excepciones. En un passed ball o un wild pitch sin rotación ni cobertura obligatorias en tercera, despeja según el giro del receptor y luego lee la jugada en home y ajústate. Evita la 3BLE cuando deje el plato entre tú y el corredor.
-m06-pca.15.q	¿Qué enfoque describe mejor la información que el árbitro debe tener en cuenta en la Preparación Previa al Lanzamiento (PPP) según el Apéndice 5a?
-m06-pca.15.o0	Repasar la cuenta, los outs, la posición de los corredores y la cobertura asignada, y aplicar los patrones de rotación estándar sin adaptar la preparación a la velocidad, el alcance o el brazo de cada jugador.
-m06-pca.15.o1	Combinar la cuenta, los outs y el marcador con la velocidad y las posibilidades de avance de los corredores, la profundidad y el brazo de los jardineros y la capacidad de los fildeadores, para anticipar las jugadas probables sin dejar de estar preparado para adaptarse.
-m06-pca.15.o2	Identificar la jugada más probable a partir de la alineación defensiva y comprometerse con su posición de decisión antes del contacto, para llegar antes que el corredor y el tiro.
-m06-pca.15.o3	Dar prioridad a la velocidad del corredor adelantado y a la posición del fildeador más cercano, dejando para cuando se batee la pelota la valoración de los demás corredores, la profundidad del outfield y las posibles jugadas secundarias.
+m06-pca.15.q	¿Qué información dice el Apéndice 5a que deben usar los árbitros en la preparación previa al lanzamiento?
+m06-pca.15.o0	Cuenta, outs y corredores, y después los patrones de rotación estándar
+m06-pca.15.o1	La situación del partido más la velocidad, el alcance y el brazo de los jugadores
+m06-pca.15.o2	La alineación defensiva, para llegar a la posición de decisión antes del contacto
+m06-pca.15.o3	La velocidad del corredor adelantado y el fildeador más cercano; el resto tras el batazo
 m06-pca.15.why	La PPP combina la colocación inicial correcta con el conocimiento de la situación del partido y de las capacidades de los jugadores. Ten en cuenta la cuenta, los outs, el marcador, la velocidad y las intenciones de los corredores, la colocación y el brazo de los jardineros, y el alcance de los fildeadores y su capacidad para ejecutar una jugada. Usa esa información para anticipar posibilidades y adaptarte con rapidez. Anticipar una jugada no significa comprometerse con su resultado ni moverse antes de tiempo a una posición de decisión predeterminada.
 m06-pca.16.q	Según el Apéndice 5a, ¿qué debe hacer un árbitro de base antes de decidir salir a un fly?
-m06-pca.16.o0	Usar las posiciones iniciales de los jardineros para elegir la cobertura en el momento del contacto, y luego confirmar la trayectoria de la pelota y comunicarlo una vez que se mueve hacia el outfield.
-m06-pca.16.o1	Leer la dirección inicial de la pelota y comprometerse si entra en su zona de cobertura, dejando que los compañeros se ajusten al ver su movimiento.
-m06-pca.16.o2	Leer la trayectoria y las reacciones de los jardineros, pero dar la primera opción al árbitro de 2B, porque su posición central ofrece la cobertura más amplia.
-m06-pca.16.o3	Leer la trayectoria de la pelota y la posibilidad de atrapada, comprobar los movimientos y las prioridades de cobertura de los compañeros y comunicar antes de comprometerse a salir.
+m06-pca.16.o0	Elegir la cobertura por la posición de los jardineros al batear
+m06-pca.16.o1	Salir si la pelota va hacia tu zona; los compañeros se adaptarán
+m06-pca.16.o2	Dejar la primera opción al árbitro de segunda base
+m06-pca.16.o3	Leer el vuelo y la posibilidad de atrapada, mirar a los compañeros y comunicar
 m06-pca.16.why	Observa la trayectoria real antes de comprometerte. Conocer antes del lanzamiento la profundidad y la capacidad de los jardineros ayuda a decidir, pero no sustituye leer la pelota. Comprueba a tus compañeros y comunícate. El árbitro de esquina tiene la primera opción sobre el árbitro de segunda; con las dos esquinas ocupadas en el ejemplo de tres árbitros, U1 tiene la primera opción. Sal cuando la jugada lo exija dentro de la cobertura asignada, evitando movimientos innecesarios que debiliten la cobertura de las bases o de home.
-m06-pca.17.q	Un batazo normal ha caído claramente y bota por el outfield, sin que ninguna decisión de atrapada, fair/foul o home run te obligue a salir. Varios corredores avanzan. ¿Qué debes hacer?
-m06-pca.17.o0	Seguir hacia el outfield para confirmar cómo se fildea la pelota, dejando que los demás árbitros amplíen su cobertura de bases hasta que vuelva la pelota.
-m06-pca.17.o1	Moverte hacia el jardinero para tener un mejor ángulo sobre el tiro de vuelta y volver luego hacia las bases cuando la defensa elija su jugada.
-m06-pca.17.o2	Mantener la cobertura de bases necesaria, seguir conectado visualmente con la pelota y los corredores y evitar una salida innecesaria.
-m06-pca.17.o3	Seguir la pelota más allá de las bases hasta que el jardinero la controle y decidir después qué base necesita cobertura según la dirección del tiro.
+m06-pca.17.q	Un batazo rutinario ya ha botado claramente y rueda por los jardines. Ninguna decisión de atrapada, fair/foul ni home run te obliga a salir, y avanzan varios corredores. ¿Qué debes hacer?
+m06-pca.17.o0	Salir a ver cómo se fildea la pelota; los compañeros cubren las bases
+m06-pca.17.o1	Ir hacia el jardinero para tener mejor ángulo del tiro
+m06-pca.17.o2	Mantener tu cobertura de base, mirando la pelota y los corredores
+m06-pca.17.o3	Seguir la pelota hasta que el jardinero la tenga y luego elegir base
 m06-pca.17.why	Una vez que la pelota ha caído claramente y ninguna decisión del outfield exige salir, mantén la cobertura de bases asignada y prepárate para los corredores que avanzan y las jugadas secundarias. Mantén a la vista la pelota y los corredores, lee el tiro que se va formando y ajústate para tener el ángulo y la distancia necesarios. Salir sin necesidad puede debilitar la cobertura, sobre todo en tercera y en home.
-m06-pca.18.q	Tras completar su decisión en el outfield, el árbitro que salió mira hacia atrás y ve que una base cercana ha quedado sin cubrir por una rotación fallida, con una jugada a punto de producirse. ¿Qué puede hacer ese árbitro según el Apéndice 5a?
-m06-pca.18.o0	Volver para cubrir ese lugar vacío si hace falta y comunicar con claridad la responsabilidad al equipo arbitral, o aportar lo que observó si el árbitro responsable le pide información.
-m06-pca.18.o1	Volver automáticamente y hacerse cargo de la base que no cubre otro árbitro.
-m06-pca.18.o2	Tomar una decisión en el infield sin decir al equipo arbitral que la cobertura ha cambiado.
-m06-pca.18.o3	Ignorar la jugada sin cubrir, porque al haber salido el árbitro terminan todas sus funciones de árbitro de base.
+m06-pca.18.q	Tras la decisión en los jardines, el árbitro que salió ve una base cercana sin cubrir por una rotación fallida, con una jugada a punto de producirse. ¿Qué puede hacer según el Apéndice 5a?
+m06-pca.18.o0	Cubrir esa base y decirlo con claridad al equipo arbitral
+m06-pca.18.o1	Dejarlo: el árbitro que salió ya no tiene tareas de base
+m06-pca.18.o2	Decidir la jugada allí y explicar el cambio después
+m06-pca.18.o3	Hacer una seña al compañero más cercano para que deje su base y la cubra
 m06-pca.18.why	Se trata de una corrección de élite concreta para una cobertura que falta, no de volver por rutina a una zona ya ocupada. El árbitro que sale debe mirar hacia atrás y observar las jugadas del infield. Una comunicación clara como «Estoy aquí» y el nombre del árbitro indica a los compañeros que el lugar vacío está cubierto.
-m06-pca.19.q	Han terminado todas las jugadas y U1 está en home. ¿Qué da paso a que el equipo arbitral contrarrote hacia las posiciones del siguiente lanzamiento?
-m06-pca.19.o0	Que el lanzador tenga la pelota bien sujeta en el círculo y todos los corredores vuelvan a sus bases, lo que permite que cada árbitro empiece a moverse por su cuenta.
-m06-pca.19.o1	Que U1, en home, pida tiempo, seguido de una contrarrotación coordinada en la que el árbitro que llega asume el control antes de que el que sale deje la zona.
-m06-pca.19.o2	Que U2 o U3 empiece a volver hacia su posición inicial, lo que lleva a U1 y al árbitro de home a seguirle cuando reconocen el movimiento.
-m06-pca.19.o3	Que el árbitro de home inicie la vuelta hacia home y los árbitros de base se ajusten a medida que ese movimiento deja espacio para la contrarrotación.
+m06-pca.19.q	Toda la acción ha terminado y U1 está en el plato de home. ¿Qué libera al equipo arbitral para contrarrotar antes del siguiente lanzamiento?
+m06-pca.19.o0	El lanzador con la pelota en el círculo y los corredores de vuelta
+m06-pca.19.o1	U1 cantando "Tiempo" en el plato de home
+m06-pca.19.o2	U2 o U3 empezando a volver a su posición
+m06-pca.19.o3	El árbitro de home volviendo hacia home
 m06-pca.19.why	Cuando han terminado todas las jugadas y U1 está en home, U1 pide tiempo para que el equipo arbitral contrarrote. La vuelta es coordinada: un árbitro mantiene su responsabilidad hasta que el árbitro que llega asume el control. La posesión de la pelota en el círculo del lanzador no inicia por sí sola esta secuencia, y marcharse antes de tiempo puede dejar una base sin cubrir.
 m07-mkc.0.q	Sin corredores en base, ¿qué posición inicial de U3 sigue el Apéndice 5b?
 m07-mkc.0.o0	Unos 3,5 metros detrás de tercera, hasta 2 metros fuera de la línea en territorio foul.

@@ -1508,12 +1508,12 @@ var QUIZ_BANK = {
     "nextHref": "presentations.html#pres-5a",
     "questions": [
       {
-        "q": "In Appendix 5a's Four Essential Element Theory (FEET), what are the four elements umpires must observe together to make a correct call?",
+        "q": "In Appendix 5a's Four Essential Element Theory (FEET), what are the four elements umpires observe together to make a correct call?",
         "options": [
-          "The pitcher, the catcher, the batter, and the base umpire",
-          "The ball, the defensive player, the offensive players, and the base or the area of the play",
-          "The strike zone, the runner's lead, the tag, and the fielder's glove",
-          "The starting position, the observation position, the calling position, and the base"
+          "The pitcher, the catcher, the batter and the base umpire",
+          "The ball, the defence, the offence, and the base or area of play",
+          "The strike zone, the runner's lead, the tag and the glove",
+          "The starting, observation and calling positions, and the base"
         ],
         "correct": 1,
         "ref": "Appendix 5a (Elite Key Concepts), Key Concepts Introduction - Four Essential Element Theory (FEET), page 7",
@@ -1532,24 +1532,24 @@ var QUIZ_BANK = {
         "why": "POP is an area approximately 2-4 meters behind home, not a fixed calling spot. Use it when primary duties permit and adjust as the play develops."
       },
       {
-        "q": "According to Appendix 5a, what does 'Backfilling' refer to?",
+        "q": "According to Appendix 5a, what does \"backfilling\" mean?",
         "options": [
-          "An umpire clearing the catcher to obtain an unobstructed view of the field",
-          "An umpire moving to the leading edge of a base to judge a tag play",
-          "An umpire counter-rotating to cover a position not filled by another umpire who is required to cover a play elsewhere",
-          "An umpire returning to their between-innings position after a play concludes"
+          "Clearing the catcher to get a clear view of the field",
+          "Moving to the leading edge of a base for a tag",
+          "Counter-rotating to cover a base another umpire has left",
+          "Returning to the starting position after the play ends"
         ],
         "correct": 2,
         "ref": "Appendix 5a (Elite Key Concepts), Backfilling, pages 17, 18",
         "why": "Backfilling counter-rotates an umpire into coverage left vacant because another umpire must cover a play elsewhere. Read the play and communicate."
       },
       {
-        "q": "What does Appendix 5a give as the purpose for use of the Five and Six-Umpire Systems?",
+        "q": "What does Appendix 5a give as the purpose of the Five- and Six-Umpire Systems?",
         "options": [
-          "To allow two dedicated outfield umpires to cover fly-ball responsibilities so the remaining umpires can stay in the infield and cover bases at all times",
-          "To replace the Plate Umpire with two additional outfield umpires",
-          "To eliminate the need for any rotations between bases",
-          "To allow all umpires to officiate exclusively from foul territory"
+          "Two outfield umpires take fly balls; the rest stay on the bases",
+          "Two extra umpires take over the Plate Umpire's base duties",
+          "Rotations between the bases are no longer needed",
+          "All the umpires can work from foul territory"
         ],
         "correct": 0,
         "ref": "Appendix 5a (Elite Key Concepts), Purpose of the Five and Six-Umpire Systems, page 22",
@@ -1558,10 +1558,10 @@ var QUIZ_BANK = {
       {
         "q": "What is the purpose of the holding position described in Appendix 5a?",
         "options": [
-          "To provide a flexible observation area in foul territory from which the umpire reads which base, 3B or HP, needs coverage and can move to that base.",
-          "To replace all rotation responsibilities with a fixed calling spot.",
-          "To keep U1 waiting near first instead of completing a required rotation home.",
-          "To keep the plate umpire in a position where he can make a call at both bases from a distance."
+          "To read whether third or home needs coverage, then move there",
+          "To give a fixed spot from which to make every call",
+          "To keep U1 near first base instead of rotating home",
+          "To let the Plate Umpire call two bases from a distance"
         ],
         "correct": 0,
         "ref": "Appendix 5a (Elite Key Concepts), Holding Position, page 17",
@@ -1579,23 +1579,23 @@ var QUIZ_BANK = {
     "watchFirst": "presentations.html#pres-5a",
     "questions": [
       {
-        "q": "You are set to judge a force play when the fielder leaves the base to catch an errant throw and attempts a swipe tag. What should you do?",
+        "q": "You are set for a force play when the fielder leaves the base to catch a wild throw and tries a swipe tag. What should you do?",
         "options": [
-          "Keep the original view and judge only whether the throw arrived first.",
-          "Watch only the runner because the ball and fielder's possession can be assumed peripherally.",
-          "Read the change in the play, use controlled adjustment to see the ball-glove, tag, runner and base relationship, and judge the complete play as all elements come together before signaling.",
-          "Move directly over the base to shorten the view as angle is preferred over distance."
+          "Keep your view and judge only whether the throw beat the runner",
+          "Watch the runner, and assume the catch from the corner of your eye",
+          "Adjust to see ball, glove, tag, runner and base, then judge it all",
+          "Move directly over the base for the closest possible look"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Four Essential Element Theory; Dynamic Movement; Force Plays; Making the Call, pages 7, 8, 11, 14",
         "why": "A developing tag can require a different angle from the initial force-play view. Preserve sight of all four elements, including control and the base touch, rather than assuming the original calling position remains sufficient."
       },
       {
-        "q": "According to Appendix 5a, when does parallax error most commonly occur?",
+        "q": "According to Appendix 5a, when does parallax error most commonly happen?",
         "options": [
-          "Parallax error is mainly caused by distance. Moving closer improves judgment regardless of the angle, provided the umpire can see the runner and fielder.",
-          "An unsuitable viewing angle can distort the relationship between the runner, base and tag point. Greater distance can compound this, with straight-lining of all the elements causing the greatest loss of visual separation.",
-          "Parallax error occurs only when the elements are completely straight-lined. Until then, the umpire can accurately judge the sequence without adjusting their position.",
-          "Remaining stationary at the original observation position prevents parallax error. Moving during the play changes the perspective and makes the sequence less reliable, even when the original view becomes partly blocked."
+          "When the umpire is too far from the play, whatever the angle",
+          "When the umpire is straight-lined with runner, fielder, ball and base",
+          "When the umpire moves during the play and the view changes",
+          "When the umpire is on the plane of the call, such as a foul line"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Parallax Error, page 9",
         "why": "Parallax error can affect judgment before the umpire becomes completely straight-lined. An unsuitable angle can distort the apparent relationship between the runner, base and tag point, and greater distance can compound the problem. Straight-lining is particularly dangerous because the elements overlap, reducing depth perception and potentially hiding whether the runner touched the base before the tag. Use the leading edge when it provides the required view, and adjust purposefully to maintain an unobstructed angle and visual separation."
@@ -1603,21 +1603,21 @@ var QUIZ_BANK = {
       {
         "q": "An umpire wants to remove parallax error on a fair/foul call. What does Appendix 5a say they should do?",
         "options": [
-          "Stand as far back as possible to see the whole field",
-          "Rely on the base umpire to make the call",
+          "Stand well back, to see the whole field",
+          "Let a base umpire take the call",
           "Wait for the ball to stop before deciding",
-          "Position themselves on the plane of the call, such as on the fair/foul line"
+          "Get on the plane of the call, such as the foul line"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Parallax Error, page 9",
         "why": "For a fair/foul decision, move onto the relevant fair/foul line so the ball can be judged against that plane directly. Additional timing and angle adjustments may still be needed for other elements of the play."
       },
       {
-        "q": "With a runner on second, the umpire working 2BDA may need to cover first if U1 goes out. Which starting choice does Appendix 5a prefer?",
+        "q": "With a runner on second, the umpire working the 2BDA may need to cover first base if U1 goes out. Which starting position does Appendix 5a prefer?",
         "options": [
-          "Start on the 1B side and/or be ready to move toward the first-base side of 2BDA, maintaining an unobstructed view of home and the batter, so the umpire can move inside promptly for possible first-base coverage.",
-          "Use the third-base-side alternate position to obtain the best angle on a possible pickoff at second, then move across the diamond if first-base coverage becomes necessary.",
-          "Start farther behind second on 2BDA to obtain a wider view of the outfield, accepting the additional movement needed to establish a calling position at first.",
-          "Start toward the third-base-line extension to prioritise the runner advancing to third, leaving U1 responsible for first until the outfield play is completed."
+          "Slightly toward the first-base side of the 2BDA",
+          "Slightly toward the third-base side of the 2BDA",
+          "Farther back on the 2BDA, for a wider view",
+          "On the extension of the line from first through second"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Second Base Diagonal Angle, page 21",
         "why": "With a runner on second, starting on 1B side, the preferred side or slightly toward the first-base side of 2BDA helps the umpire move inside and cover first if U1 goes out. The position must still provide an unobstructed view of home and the batter and allow the umpire to establish the required angle and distance for the developing play. U2 does not then have to worry about the runners lead off from 2B."
@@ -1634,122 +1634,122 @@ var QUIZ_BANK = {
         "why": "Appendix 5a gives approximately 5 meters for a force play and 3 meters for a tag play. These are working distances, not the separate before-pitch starting distances. Angle takes priority when angle and distance cannot both be ideal; retain room to adjust and reach the leading edge."
       },
       {
-        "q": "U1 needs to come inside to cover multiple bases and remain able to adapt to a late going-out decision or backfill. Which technique follows Appendix 5a?",
+        "q": "U1 needs to come inside to cover more than one base, and stay able to adapt to a late going-out decision or a backfill. Which technique does Appendix 5a describe?",
         "options": [
-          "Enter the diamond and button-hook by turning around the left shoulder, retaining the view and flexibility for the required coverage.",
-          "Keep the right foot planted at first and twist only the upper body.",
-          "Follow the ball into the outfield without checking the runner or crew.",
-          "Stay in foul territory even when that prevents covering the required base."
+          "A button hook, turning around the left shoulder",
+          "A pivot, keeping the right foot planted at first",
+          "A drop step back toward the fence, then across",
+          "A button hook, turning around the right shoulder"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Advanced Base Umpire Movements - U1 Using Button Hook, page 16",
         "why": "Button-hooking turns around the left shoulder after entering the diamond. It supports multiple-base coverage and adaptation to a changed rotation, backfill or a partner's late decision. U2 also uses it in the four-umpire example when U1 goes out."
       },
       {
-        "q": "Why does Appendix 5a say an umpire must never position directly over a base when making a call?",
+        "q": "Why does Appendix 5a say an umpire must never be directly over a base when making a call?",
         "options": [
-          "It places the umpire too close to follow the throw into the glove, so the calling position should remain at force-play distance even when a tag develops.",
-          "It prevents the umpire from maintaining a 90-degree angle to the throw, which must be held throughout both force and tag plays.",
-          "It limits the umpire’s view of secondary plays, so the calling position should prioritise the next possible throw rather than the tag and base touch.",
-          "It vertically aligns the umpire’s eyes with the base, causing the ball, tag and leading edge to overlap, reducing depth perception and making their timing harder to judge."
+          "It is too close to follow the throw into the glove",
+          "It breaks the 90-degree angle to the throw",
+          "It blocks the view of any secondary play",
+          "The ball, tag and leading edge line up, so depth is lost"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Starting Position, Observation Position and Calling Position, page 12",
         "why": "Calling directly over the base can collapse the elements into a straight-lined view. This reduces visual separation and may distort whether the runner touched the base before the tag. A position just short of the leading edge, with appropriate angle, depth and adjustment, helps the umpire see the elements come together clearly."
       },
       {
-        "q": "A ball is hit to the outfield and no umpire goes out. U2 can keep all Four Essential Elements in front from outside. Which statement correctly applies Appendix 5a?",
+        "q": "A ball is hit to the outfield and no umpire goes out. U2 can keep all Four Essential Elements in front from outside the diamond. What does Appendix 5a allow?",
         "options": [
-          "Every Base Umpire must remain outside whenever no umpire goes out.",
-          "U2 must call time before choosing a position.",
-          "U2 may stay outside in that circumstance; if an umpire goes out, the remaining Base Umpires must come inside for coverage and backfill.",
-          "U2 may stay outside even when a partner goes out and inside coverage is needed."
+          "All the base umpires stay outside until the ball returns",
+          "U2 must still come inside, like the other base umpires",
+          "U2 may stay outside, but all come inside if anyone goes out",
+          "U2 may stay outside, even if a partner goes out"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Advanced Base Umpire Movements - Inside/Outside Theory, page 16",
         "why": "Coming inside is the usual response to the ball in the outfield. Section 5a expressly allows U2 to remain outside if all four elements stay in front and nobody goes out. Any umpire going-out situation requires the remaining Base Umpires to come inside for coverage and in particular backfilling."
       },
       {
-        "q": "In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire communicates that they are staying at home for a play. What should the remaining Base Umpires do?",
+        "q": "In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire says they are staying at home. What do the other base umpires do?",
         "options": [
-          "The remaining U2 or U3 umpire covers third; U1 works inside to cover first and second if possible, with an alternative position and crew adjustment if moving inside would interfere with play.",
-          "Both remaining Base Umpires stay at second until the play at home ends.",
-          "Order the Plate Umpire to leave home for third even though the play is at home.",
-          "Require U1 to enter the diamond even if doing so interferes with a runner or throw."
+          "U2/U3 covers third; U1 comes inside for first and second",
+          "Both stay at second base until the play at home ends",
+          "U1 covers third; U2/U3 covers first and second",
+          "U2/U3 covers home; the Plate Umpire moves to third"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Advanced Base Umpire Movements - Backfilling, pages 17, 18",
         "why": "The Plate Umpire's home-coverage communication triggers this example. The remaining U2/U3 backfills third. If U1 cannot enter without interference, U1 moves toward the fence near the first-base dugout and the partner stays aware of possible second-base coverage."
       },
       {
-        "q": "On a close force play where the runner reaches the base and then the fielder receives the throw, an umpire who watches the throw or rushes the call is most likely to make what error, per Appendix 5a?",
+        "q": "On a close force play, the runner reaches the base and then the fielder catches the throw. What error does Appendix 5a say an umpire who rushes the call is likely to make?",
         "options": [
-          "Call the runner safe",
-          "Call the runner out, because they are still processing the throw being caught",
-          "Call interference",
-          "Fail to see the base"
+          "Call the runner safe, as the throw was late",
+          "Call the runner out, still processing the catch",
+          "Call obstruction on the fielder",
+          "Make no call, and wait for an appeal"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Errors Due to Timing and Focus, page 21",
         "why": "The runner is safe in the stated sequence, but a rushed umpire may react to the later catch and call out. A slight pause allows all inputs to be processed in order before deciding and communicating."
       },
       {
-        "q": "U1 is required to rotate home while the lead runner advances. Which approach follows Appendix 5a's home-coverage priority?",
+        "q": "U1 must rotate home while the lead runner advances. What does Appendix 5a's home-coverage priority call for?",
         "options": [
-          "Wait in the former first-base holding area until the runner has reached first.",
-          "Stop at the third-base-line extension for every potential swipe tag.",
-          "Release first without observing the required tag-up or base touch and leave the crew to guess the rotation.",
-          "Complete the required first-base observation even if looking over the shoulder, release promptly, communicate to push the Plate Umpire toward third, and move toward POP without an unnecessary holding-area delay."
+          "Wait in the old first-base holding area until the runner reaches first",
+          "Stop on the third-base line extension for a possible swipe tag",
+          "Release first early, without watching the tag-up or base touch",
+          "Finish the first-base check, release, push PU to third, go to POP"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Optimising Coverage at Home Plate; Starting Position, Observation Position and Calling Position; POP, pages 11, 12, 17",
         "why": "Lead-runner and home coverage have priority. Observe required tag-ups and the batter-runner's touch of first, including over the right shoulder when appropriate, then rotate promptly. The old U1 first-base holding area is omitted and only a reference point because it delays home coverage. POP is a flexible observation reference, not a fixed final call."
       },
       {
-        "q": "What does Appendix 5a mean by 'active feet'?",
+        "q": "What does Appendix 5a mean by \"active feet\"?",
         "options": [
-          "The umpire jogs in place between pitches to stay warm",
-          "The umpire takes quick small steps while the ball is in the air",
-          "The umpire moves both feet when adjusting position so they stay balanced on the balls of their feet and ready to move",
-          "The umpire keeps one foot planted until the call is made"
+          "Jogging in place between pitches to stay ready",
+          "Taking small quick steps while the ball is in the air",
+          "Moving both feet when adjusting, on the balls of the feet",
+          "Keeping one foot planted until the call is made"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Dynamic Movement; Making the Call, pages 8, 13, 14",
         "why": "Move both feet when possible to remain balanced on the balls of the feet and ready to adjust. This does not mean moving unnecessarily: remain stationary if the view is stable and clear; adjust when the view into the tag narrows or is blocked, keeping the head and eyes controlled."
       },
       {
-        "q": "An umpire is considering the alternate starting position at second rather than the preferred side of 1B side of the 2BDA. They must account for the batter’s handedness and the pitcher’s exit path, which may block the view of the batter and plate area. Which description correctly identifies when and where this alternate may be used?",
+        "q": "With a runner on first, or on first and third, where may the alternate starting position at second base be, provided the batter and home plate stay in view?",
         "options": [
-          "With a runner on first or runners on first and third, about 3.5 meters back on the first-base side of 2BDA, providing a direct route inside for first-base coverage.",
-          "With a runner on second or runners on second and third, about 3.5 meters back in the third-base-side alternate area, prioritising a view of the runner returning to second.",
-          "With a runner on first or runners on first and third, about 3.5 meters back, just off 2BDA on the third-base side, provided the batter and home remain visible and access to the leading edge and required inside coverage is preserved.",
-          "With a runner on first or runners on first and third, about 3.5 meters back toward the first-base-line extension, using the base as the alignment reference for the anticipated tag."
+          "About 3.5 m back, on the first-base side of the 2BDA",
+          "About 3.5 m back, on the first-to-second line extension",
+          "About 3.5 m back, just off the 2BDA on the third-base side",
+          "About 6 m back, directly on the 2BDA"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Second Base Diagonal Angle - Standard and Alternative Starting Positions, pages 18, 19, 20",
         "why": "The alternate is conditional, not the preferred default. Use it within the stated runner configurations when it provides an unobstructed view of home and the batter. Check the sightline for both left- and right-handed batters, including the effect of the pitcher’s exit path. The umpire must remain able to adjust toward 2BDA, reach the leading edge, or move inside to cover first if U1 goes out. They must not move farther toward the first-base-line extension."
       },
       {
-        "q": "From the third-base-side alternate at second, why must the umpire avoid moving farther right toward the extension of the line from first through second?",
+        "q": "From the third-base-side alternate position at second, why must the umpire not move toward the extension of the line from first through second?",
         "options": [
-          "It can put the base between the umpire and the play, increasing parallax and obscuring the runner’s contact with the base. Movement should preserve access toward 2BDA and 1B side at the leading edge.",
-          "It takes the umpire away from a 90-degree angle to the catcher’s throw, which should remain the primary alignment throughout the tag attempt.",
-          "It increases the distance from the tag point, so the umpire should move directly toward the base rather than adjust the viewing angle as the play develops.",
-          "It moves the umpire outside the standard starting area, which must be maintained until the tag is completed before adjusting for a secondary play."
+          "The base can come between umpire and play, adding parallax",
+          "It moves the umpire away from 90 degrees to the throw",
+          "It takes the umpire too far from the tag",
+          "It leaves the umpire outside the starting area"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Second Base Diagonal Angle - Alternative Starting Position and Further Guidance, pages 20, 21",
         "why": "The alternate already places the umpire on the third-base side of 2BDA. Moving farther toward 1BLE can place the base between the umpire and the tag, reducing visual separation and distorting whether the runner remains in contact with the base. Read the play and move toward 2BDA in the first instance, then adjust toward the first-base side or leading edge as required. The priority is an unobstructed view of the elements, rather than a fixed angle to the throw or remaining within a starting area."
       },
       {
-        "q": "On a passed ball or wild pitch, the Plate Umpire is not required to rotate toward third and a runner advances home. Which movement follows Appendix 5a?",
+        "q": "On a passed ball or wild pitch, the Plate Umpire does not need to rotate toward third, and a runner heads home. What does Appendix 5a say PU should do?",
         "options": [
-          "Move left automatically without reading the catcher's retrieval movement, then remain fixed.",
-          "Stay directly behind the catcher throughout the retrieval and tag attempt.",
-          "Move immediately onto the third-base-line extension for every play.",
-          "Read the catcher's shoulders, clear to allow retrieval, find the ball, avoid the throwing lane, and establish an observation and calling position that preserves all four elements; clearing may be left or right."
+          "Clear to the left, then stay fixed for the play",
+          "Stay behind the catcher during the retrieval and tag",
+          "Move straight onto the third-base line extension",
+          "Clear left or right with the catcher, then find a calling position"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Plate Movement; Making the Call, pages 13, 14",
         "why": "The usual initial left movement has exceptions. On a passed ball or wild pitch without a required third-base rotation or coverage, clear according to the catcher's turn, then read and adjust for the play at home. Avoid 3BLE when it places the plate between you and the runner."
       },
       {
-        "q": "Which approach best describes the information an umpire should consider in Pre-Pitch Preparation (PPP) under Appendix 5a?",
+        "q": "What information does Appendix 5a say umpires should use in pre-pitch preparation?",
         "options": [
-          "Review the count, outs, runner positions and assigned coverage, then use standard rotation patterns without adjusting the preparation for individual players’ speed, range or throwing ability.",
-          "Combine the count, outs and score with runners’ speed and advancement potential, outfielders’ depth and throwing arms, and fielders’ capabilities to anticipate likely plays while remaining ready to adapt.",
-          "Identify the most likely play from the defensive alignment, then commit to its calling position before contact so the umpire arrives ahead of the runner and throw.",
-          "Prioritise the lead runner’s speed and the nearest fielder’s position, leaving assessment of other runners, outfield depth and secondary-play possibilities until the ball is hit."
+          "Count, outs and runners, then the standard rotation patterns",
+          "The game situation plus players' speed, range and throwing arms",
+          "The defensive alignment, to reach the calling position before contact",
+          "The lead runner's speed and the nearest fielder; the rest after the hit"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Pre-Pitch Preparation, pages 14, 15",
         "why": "PPP combines the correct starting setup with knowledge of the game situation and players’ capabilities. Consider the count, outs, score, runners’ speed and intentions, outfield positioning and arms, and fielders’ range and ability to execute a play. Use that information to anticipate possibilities and adapt quickly. Anticipating a play does not mean committing to its outcome or moving early to a predetermined calling position."
@@ -1757,43 +1757,43 @@ var QUIZ_BANK = {
       {
         "q": "What should a base umpire do before deciding to go out on a fly ball, according to Appendix 5a?",
         "options": [
-          "Use the outfielders’ starting positions to select coverage immediately on contact, then confirm the ball’s flight and communicate once moving into the outfield.",
-          "Read the ball’s initial direction and commit if it enters their coverage area, leaving partners to adjust from observing the umpire’s movement.",
-          "Read the flight and the outfielders’ reactions, but give the umpire at 2B the first opportunity because the central position provides the widest coverage.",
-          "Read the ball’s flight and catch potential, check partners’ movements and coverage priorities, then communicate before committing to go out."
+          "Choose coverage from the outfielders' positions as the ball is hit",
+          "Go out if the ball heads into your area; partners will adjust",
+          "Leave the first chance to the umpire at second base",
+          "Read the flight and catch chance, check partners, then communicate"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Pre-Pitch Preparation and Outfield Coverage, page 15",
         "why": "Watch the actual flight before committing. Pre-pitch knowledge of outfielder depth and ability supports the decision but does not replace reading the ball. Check partners and communicate. The corner umpire has the first option over the umpire at second; with both corners occupied in the three-umpire example, U1 has first option. Go out when the play requires it within the assigned coverage, while avoiding unnecessary movement that weakens base or home-plate coverage."
       },
       {
-        "q": "A routine hit has clearly landed and is bounding in the outfield, with no catch, fair/foul or home-run judgment requiring you to go out. Multiple runners are advancing. What should you do?",
+        "q": "A routine hit has clearly landed and is bouncing in the outfield. No catch, fair/foul or home-run call needs you to go out, and several runners are advancing. What should you do?",
         "options": [
-          "Continue into the outfield to confirm how the ball is fielded, leaving the remaining umpires to expand their base coverage until the ball returns.",
-          "Move toward the outfielder to establish a better angle on the return throw, then recover toward the bases once the defense selects its play.",
-          "Keep the required base coverage, remain visually connected with the ball and runners, and avoid an unnecessary going-out movement.",
-          "Follow the ball beyond the bases until the outfielder gains control, then decide which base requires coverage from the direction of the throw."
+          "Go out to see how the ball is fielded; partners cover the bases",
+          "Move toward the outfielder for a better angle on the throw",
+          "Stay with your base coverage, watching the ball and runners",
+          "Follow the ball until the outfielder has it, then pick a base"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Pre-Pitch Preparation and Outfield Coverage, page 15",
         "why": "Once the ball has clearly landed and no outfield judgment requires going out, maintain the assigned base coverage and prepare for advancing runners and secondary plays. Keep the ball and runners in view, read the developing throw, and adjust to obtain the required angle and distance. Unnecessary going out can weaken coverage, particularly at third and home."
       },
       {
-        "q": "After completing the outfield judgment, the umpire who went out looks back and sees a nearby base uncovered because of a missed rotation, with a play about to occur. What may that umpire do under Appendix 5a?",
+        "q": "After the outfield call, the umpire who went out sees a nearby base left uncovered by a missed rotation, with a play about to happen there. What may that umpire do under Appendix 5a?",
         "options": [
-          "Return to cover that empty location if needed and clearly communicate the responsibility to the crew, or provide what was observed if the controlling umpire requests information.",
-          "Return automatically and take over the base not covered by another umpire.",
-          "Make an infield call without telling the crew that the coverage has changed.",
-          "Ignore the uncovered play because the umpire has gone out, this ends all BU duties."
+          "Cover that base, and say so clearly to the crew",
+          "Leave it: an umpire who went out has no more base duties",
+          "Make the call there, and explain the change after the play",
+          "Signal the nearest partner to leave their base and cover it"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Advanced Base Umpire Movements - Umpire Goes Out, Infield Awareness; Backfilling, pages 16, 18",
         "why": "This is a specific elite correction for missing coverage, not routine drift back into an occupied area. The umpire who goes out must look back and observe infield plays. Clear communication such as \"I'm here\" and the umpire's name tells partners the empty location has been covered."
       },
       {
-        "q": "All plays have concluded and U1 is at home. What releases the crew to counter-rotate to the positions for the next pitch?",
+        "q": "All play is over and U1 is at home plate. What releases the crew to counter-rotate for the next pitch?",
         "options": [
-          "The pitcher holding the ball securely in the circle and all runners returning to their bases, allowing each umpire to begin moving independently.",
-          "U1 at home calling time, followed by coordinated counter-rotation so the incoming umpire takes control before the outgoing umpire releases the area.",
-          "U2 or U3 beginning the return toward their starting position, prompting U1 and the Plate Umpire to follow once they recognise the movement.",
-          "The Plate Umpire initiating the return toward home, with the base umpires adjusting as that movement creates space for the counter-rotation."
+          "The pitcher holding the ball in the circle, with runners back",
+          "U1 calling \"Time\" at home plate",
+          "U2 or U3 starting back to their position",
+          "The Plate Umpire moving back toward home"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), End of Play Counter Rotations, page 21",
         "why": "When all plays have concluded and U1 is at home, U1 calls time to release the crew for counter-rotation. The return is coordinated: an umpire retains responsibility until released by the incoming umpire taking control. Possession in the pitcher’s circle alone does not initiate this sequence, and leaving early can create an uncovered base."
