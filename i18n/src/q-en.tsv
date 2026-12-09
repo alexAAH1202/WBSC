@@ -449,11 +449,11 @@ m03-pca.19.o3	The Base Umpire only
 m03-pca.19.why	Both umpires share responsibility for illegal pitches. The Plate Umpire also has the listed fair/foul and batting-infraction responsibilities; specific pitching responsibilities are developed in the Foundations guide.
 m04-mkc.title	Foundations - Three-Umpire Field Mechanics
 m04-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4
-m04-mkc.0.q	According to the Three-Umpire System manual's 'Four Essential Elements', which four things must an umpire maintain an unobstructed view of to keep the play in front of them?
-m04-mkc.0.o0	The ball, the defensive players, the offensive players, and the base or area of play
-m04-mkc.0.o1	The ball, the pitcher, the catcher, and the base
-m04-mkc.0.o2	The ball, the runner, the coach, and the scoreboard
-m04-mkc.0.o3	The ball, the fielder, the dugout, and the foul line
+m04-mkc.0.q	In the Three-Umpire System, what are the Four Essential Elements an umpire keeps in unobstructed view?
+m04-mkc.0.o0	The ball, the defence, the offence, and the base or area of play
+m04-mkc.0.o1	The ball, the pitcher, the catcher and home plate
+m04-mkc.0.o2	The ball, the runners, the base coaches and the base
+m04-mkc.0.o3	The ball, the fielders, the foul lines and the bases
 m04-mkc.0.why	The four elements are the ball, defensive players, offensive players, and the base or area of play.
 m04-mkc.1.q	Under the general Division Principle, subject to the stated exceptions and specific scenario instructions, which umpire normally takes calls at home plate and third base when a Base Umpire goes out on a fly ball?
 m04-mkc.1.o0	The remaining Base Umpire
@@ -461,11 +461,11 @@ m04-mkc.1.o1	The Plate Umpire
 m04-mkc.1.o2	Whichever umpire is closest to third base
 m04-mkc.1.o3	Both umpires jointly
 m04-mkc.1.why	The general division gives home and third to the Plate Umpire and first and second to the remaining Base Umpire. Apply the stated exceptions and the detailed scenario instructions.
-m04-mkc.2.q	What does 'clearing the catcher' mean for the Plate Umpire, as described in the Three-Umpire System manual?
-m04-mkc.2.o0	Sprinting to the backstop to check for interference
-m04-mkc.2.o1	Signalling the catcher to stand up before every pitch
-m04-mkc.2.o2	Taking a small step to the Plate Umpire's left to move out from behind the catcher
-m04-mkc.2.o3	Moving directly behind the catcher for the best angle
+m04-mkc.2.q	What does "clearing the catcher" mean for the Plate Umpire in the Three-Umpire System?
+m04-mkc.2.o0	Moving back toward the backstop to watch for interference
+m04-mkc.2.o1	Asking the catcher to shift over before the pitch
+m04-mkc.2.o2	Taking a small step to the left, out from behind the catcher
+m04-mkc.2.o3	Moving straight behind the catcher for the best angle
 m04-mkc.2.why	Clearing the catcher means a small step to the Plate Umpire's left, creating space and opening the view before the play develops.
 m04-mkc.3.q	In the Base Umpire Ready Position described in this manual, when should the umpire adopt the 'ready' position by unlocking the knees slightly and resting weight on the balls of the feet?
 m04-mkc.3.o0	As soon as the pitcher assumes the set position
@@ -505,29 +505,29 @@ m04-pca.3.o1	The Plate Umpire
 m04-pca.3.o2	Both U1 and U3 share the calls
 m04-pca.3.o3	U1
 m04-pca.3.why	U1 moves toward the initial play and is responsible for first and second. U3 prepares for the runner advancing from second toward third.
-m04-pca.4.q	With a runner on third base only, a ground ball is hit to the infield. If U3 is unable to release R1 at third base (R1 does not proceed home), which umpire may be required to take the batter-runner to second base and make the call?
+m04-pca.4.q	With a runner on third base only, a ground ball is hit to the infield. If U3 cannot release R1 at third (R1 does not go home), which umpire may have to take the batter-runner into second?
 m04-pca.4.o0	U1
 m04-pca.4.o1	U3, after releasing third base
 m04-pca.4.o2	The Plate Umpire, moving up the first base line
-m04-pca.4.o3	No umpire - the play is a dead ball
+m04-pca.4.o3	The Plate Umpire, once R1 has scored
 m04-pca.4.why	If the runner remains at third and U3 cannot release that coverage, U1 may need to take the batter-runner to second. Read the runners and the other umpires' positions.
-m04-pca.5.q	With a runner on third base, U1 goes out on a fly ball. Which umpire moves to the holding zone between home and third base to watch the tag-up of R1, while also preparing for a possible call at home plate?
+m04-pca.5.q	With a runner on third base, U1 goes out on a fly ball. Which umpire moves to the holding zone between home and third to watch R1's tag-up and prepare for a play at home?
 m04-pca.5.o0	U3
 m04-pca.5.o1	The Plate Umpire
 m04-pca.5.o2	U1, before leaving for the outfield
-m04-pca.5.o3	No umpire watches the tag-up in this situation
+m04-pca.5.o3	U3 and the Plate Umpire together
 m04-pca.5.why	The Plate Umpire uses the holding zone between home and third to observe the tag-up at third, then moves as needed for a play at third or home. U3 moves inside to cover the batter-runner.
-m04-pca.6.q	With the bases loaded, U1 goes out on a fly ball within U1's coverage, away from the right-field-line exception. How should the remaining umpires divide tag-up observations?
-m04-pca.6.o0	Plate Umpire watches first and second; U3 watches third.
-m04-pca.6.o1	U3 watches all three tag-ups while the Plate Umpire watches only the catch.
-m04-pca.6.o2	Plate Umpire watches the tag-up at third; U3 moves inside and watches the tag-ups at first and second.
-m04-pca.6.o3	No tag-up observations are needed until the ball is caught.
+m04-pca.6.q	With the bases loaded, U1 goes out on a fly ball in U1's coverage area, away from the right-field-line exception. How do the remaining umpires divide the tag-ups?
+m04-pca.6.o0	PU: first and second. U3: third.
+m04-pca.6.o1	U3: all three. PU: the catch only.
+m04-pca.6.o2	PU: third. U3 moves inside: first and second.
+m04-pca.6.o3	PU: home and third. U3: first only.
 m04-pca.6.why	When U1 goes out in this scenario, the Plate Umpire observes the tag-up at third and prepares for third/home action. U3 moves inside to observe first and second. Observe first touch and the runners' contact with their bases.
-m04-pca.7.q	With runners on second and third base, a ground ball is hit to the infield. If R1 (the runner on third) advances toward home, what does U3 do, per the manual?
-m04-pca.7.o0	Remains at third base regardless of R1's advance
+m04-pca.7.q	With runners on second and third, a ground ball is hit to the infield and R1 (the runner on third) heads home. What does U3 do?
+m04-pca.7.o0	Stays on the line at third, watching R1 run home
 m04-pca.7.o1	Follows R1 toward home plate
-m04-pca.7.o2	Immediately rotates to first base
-m04-pca.7.o3	Moves into fair territory about one step in anticipation of a play on R2 progressing from second base
+m04-pca.7.o2	Rotates toward first base
+m04-pca.7.o3	Steps into fair territory for a play on R2 at third
 m04-pca.7.why	If the lead runner advances home, U3 steps into fair territory to prepare for the runner coming from second. If the lead runner stays at third, U3 retains third-base coverage.
 m04-pca.8.q	With a runner on first base, the ball is hit through the infield to the outfield and no umpire goes out. As R1 progresses toward second base, where does the Plate Umpire rotate to in preparation for a possible call?
 m04-pca.8.o0	First base
@@ -541,53 +541,53 @@ m04-pca.9.o1	Move back out beyond the base line in fair territory
 m04-pca.9.o2	Remain on the foul line even with the base
 m04-pca.9.o3	Rotate inside the diamond
 m04-pca.9.why	On a hit to right or right-center, U3 may read the play from near the line. If a throwback play at third is possible, rotate inside. If the throw is home with no immediate third-base play, the guide allows movement back beyond the baseline in fair territory.
-m04-pca.10.q	A Base Umpire has gone out and the fly ball is caught. The remaining Base Umpire comes inside the diamond in front of the last runner. Under the stated exception, when may that umpire take the runner into third?
-m04-pca.10.o0	Automatically, without communicating with the Plate Umpire.
-m04-pca.10.o1	Only if the outfield umpire returns to cover home.
-m04-pca.10.o2	After communicating that coverage with the Plate Umpire.
-m04-pca.10.o3	Never; the Plate Umpire must take every runner at third without exception.
+m04-pca.10.q	A Base Umpire has gone out and the fly ball is caught. The remaining Base Umpire comes inside the diamond in front of the last runner. Under the stated exception, when may they take that runner into third?
+m04-pca.10.o0	At once, without telling the Plate Umpire
+m04-pca.10.o1	Once the outfield umpire is back to cover home
+m04-pca.10.o2	After communicating it with the Plate Umpire
+m04-pca.10.o3	Not at all: third base is the Plate Umpire's
 m04-pca.10.why	After a caught fly ball, the remaining Base Umpire who comes inside in front of the last runner may take that runner into third, but only after communicating with the Plate Umpire.
 m04-pca.11.q	Before turning their back to go out on a fly ball, what should the umpire do?
-m04-pca.11.o0	Look at their partners, then indicate and verbalise 'going'
-m04-pca.11.o1	Wait for the plate umpire to call the ball
-m04-pca.11.o2	Ask the coach
-m04-pca.11.o3	Run straight out without any signal
+m04-pca.11.o0	Look at partners, then signal and call "Going"
+m04-pca.11.o1	Wait for the Plate Umpire to assign the ball
+m04-pca.11.o2	Point at the ball and call "Mine"
+m04-pca.11.o3	Turn and run, so that no time is lost
 m04-pca.11.why	Watch the flight of the ball, make umpire-to-umpire eye contact, then indicate and verbalize "Going" before turning your back to take the fly ball.
 m04-pca.12.q	In which direction do umpires signal an out on a caught fly ball in the outfield?
-m04-pca.12.o0	Towards the scorer
-m04-pca.12.o1	Towards home plate
-m04-pca.12.o2	Towards the ball, after stopping, deciding and communicating
-m04-pca.12.o3	Towards the dugout
+m04-pca.12.o0	Towards home plate, so the crew can see it
+m04-pca.12.o1	Towards the infield, where play continues
+m04-pca.12.o2	Towards the ball, after stopping and deciding
+m04-pca.12.o3	Towards the Plate Umpire, to confirm the catch
 m04-pca.12.why	Stop, decide and communicate. Signal the out toward the ball. Give a no-catch signal for a trapped ball when needed; an obvious no-catch does not require a routine safe signal.
 m04-pca.13.q	Once an umpire has gone out to the outfield, what must they do?
-m04-pca.13.o0	Remain in the outfield until all play has ceased, but keep observing infield plays so they can assist if requested
-m04-pca.13.o1	Return to the infield immediately
-m04-pca.13.o2	Go to second base
-m04-pca.13.o3	Stay and look only at the outfield
+m04-pca.13.o0	Stay out until play ends, still watching the infield
+m04-pca.13.o1	Return to the infield straight after the catch
+m04-pca.13.o2	Move to the nearest base for the next play
+m04-pca.13.o3	Stay out, watching only the outfield
 m04-pca.13.why	The umpire who goes out remains in the outfield until all play has ceased, while continuing to observe infield action in case information is needed in a crew discussion.
 m04-pca.14.q	Who signals a home run in the Three-Umpire System?
-m04-pca.14.o0	Always the umpire at first base
-m04-pca.14.o1	The umpire nearest the dugout
-m04-pca.14.o2	Always the plate umpire
-m04-pca.14.o3	The umpire in the outfield, unless no base umpire moved to the outfield, in which case the plate umpire
+m04-pca.14.o0	The plate umpire, who has the best view of the fence
+m04-pca.14.o1	The umpire nearest the ball as it leaves the field
+m04-pca.14.o2	U1 for right field, U3 for left field
+m04-pca.14.o3	The outfield umpire; the plate umpire if none went out
 m04-pca.14.why	The outfield umpire signals the home run. If no Base Umpire moves to the outfield, that responsibility belongs to the Plate Umpire.
-m04-pca.15.q	A base umpire mistakenly does not go out to a fly ball. Who makes the call?
+m04-pca.15.q	A base umpire mistakenly does not go out on a fly ball. Who makes the call?
 m04-pca.15.o0	The umpire at second base, if there is one
 m04-pca.15.o1	The plate umpire
-m04-pca.15.o2	The coach
-m04-pca.15.o3	The nearest outfielder
+m04-pca.15.o2	The other base umpire
+m04-pca.15.o3	That base umpire, from the infield
 m04-pca.15.why	If a Base Umpire mistakenly does not go out on a fly ball, the Plate Umpire makes the call. Base umpires may assist on trapped balls. This does not require the crew to abandon its remaining coverage.
-m04-pca.16.q	With a runner at third, the runner's lead blocks U3's view of home plate. What starting-position adjustment does the guide permit?
-m04-pca.16.o0	Move in front of the shortstop so the runner is behind the umpire.
-m04-pca.16.o1	Stay directly on the foul line and accept the blocked view.
-m04-pca.16.o2	Move behind the catcher to share the Plate Umpire's view.
-m04-pca.16.o3	Work in foul territory behind third, up to about 2 meters (6 feet) off the foul line, to retain an unobstructed view of home plate and the batter.
+m04-pca.16.q	With a runner on third, the runner's lead blocks U3's view of home plate. What starting-position adjustment does the guide allow?
+m04-pca.16.o0	Move in front of the shortstop, with the runner behind you
+m04-pca.16.o1	Stay on the foul line and accept the blocked view
+m04-pca.16.o2	Move further up the line toward home plate
+m04-pca.16.o3	Move into foul territory, up to 2 m off the line
 m04-pca.16.why	U3 must avoid being screened by the runner leading off or returning to third. The wider starting position in foul territory preserves the view needed for dead-ball situations and assistance on checked swings.
 m04-pca.17.q	At the pre-game meeting in the Three-Umpire System, where does U1 stand?
-m04-pca.17.o0	Behind the catcher
-m04-pca.17.o1	At the infield end of the right-hander's batter's box
-m04-pca.17.o2	At the infield end of the left-hander's batter's box, looking towards the back net
-m04-pca.17.o3	On first base
+m04-pca.17.o0	Behind the plate, between the batters' boxes
+m04-pca.17.o1	At the infield end of the right-hander's box
+m04-pca.17.o2	At the infield end of the left-hander's box
+m04-pca.17.o3	On the first base line, a third of the way up
 m04-pca.17.why	U1 stands at the infield end of the left-handed batter's box facing the back net. U3 takes the corresponding position at the right-handed batter's box.
 m04-pca.18.q	After the third out with no runners on base, who sweeps the pitcher's plate on the way to the base lines?
 m04-pca.18.o0	U3
@@ -595,11 +595,11 @@ m04-pca.18.o1	Whoever is closest to the dugout
 m04-pca.18.o2	The plate umpire
 m04-pca.18.o3	U1
 m04-pca.18.why	The closest Base Umpire normally sweeps the pitching plate. With no runners on, or if both Base Umpires are equally distant, U3 takes the responsibility.
-m04-pca.19.q	On a playback tag at first base, the initial position does not give U1 a clear view of the tag and the leading edge. Which adjustment is permitted by the guide?
-m04-pca.19.o0	Remain fixed and infer the tag from the runner's reaction.
-m04-pca.19.o1	Adjust to keep the Four Essential Elements in view, including moving into foul territory if necessary while retaining sight of the leading edge.
-m04-pca.19.o2	Move directly behind the fielder so the tag area is hidden.
-m04-pca.19.o3	Ignore the leading edge and watch only the glove.
+m04-pca.19.q	On a play-back tag at first base, U1's first position does not give a clear view of the tag and the leading edge. What adjustment does the guide allow?
+m04-pca.19.o0	Stay fixed and judge the tag from the runner's reaction
+m04-pca.19.o1	Adjust, even into foul territory, keeping the leading edge in view
+m04-pca.19.o2	Move directly behind the fielder for a close look
+m04-pca.19.o3	Watch only the glove, not the leading edge
 m04-pca.19.why	The first-base playback is often a swipe tag. The guide permits a foul-territory position when needed to keep the Four Essential Elements in front, but U1 must still see the leading edge. Adjust as the play develops.
 m05-mkc.title	Appendix 4: Elite Positioning Philosophies
 m05-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4

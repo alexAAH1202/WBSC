@@ -919,12 +919,12 @@ var QUIZ_BANK = {
     "nextHref": "presentations.html#pres-01-05",
     "questions": [
       {
-        "q": "According to the Three-Umpire System manual's 'Four Essential Elements', which four things must an umpire maintain an unobstructed view of to keep the play in front of them?",
+        "q": "In the Three-Umpire System, what are the Four Essential Elements an umpire keeps in unobstructed view?",
         "options": [
-          "The ball, the defensive players, the offensive players, and the base or area of play",
-          "The ball, the pitcher, the catcher, and the base",
-          "The ball, the runner, the coach, and the scoreboard",
-          "The ball, the fielder, the dugout, and the foul line"
+          "The ball, the defence, the offence, and the base or area of play",
+          "The ball, the pitcher, the catcher and home plate",
+          "The ball, the runners, the base coaches and the base",
+          "The ball, the fielders, the foul lines and the bases"
         ],
         "correct": 0,
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Four Essential Elements, page 4",
@@ -943,12 +943,12 @@ var QUIZ_BANK = {
         "why": "The general division gives home and third to the Plate Umpire and first and second to the remaining Base Umpire. Apply the stated exceptions and the detailed scenario instructions."
       },
       {
-        "q": "What does 'clearing the catcher' mean for the Plate Umpire, as described in the Three-Umpire System manual?",
+        "q": "What does \"clearing the catcher\" mean for the Plate Umpire in the Three-Umpire System?",
         "options": [
-          "Sprinting to the backstop to check for interference",
-          "Signalling the catcher to stand up before every pitch",
-          "Taking a small step to the Plate Umpire's left to move out from behind the catcher",
-          "Moving directly behind the catcher for the best angle"
+          "Moving back toward the backstop to watch for interference",
+          "Asking the catcher to shift over before the pitch",
+          "Taking a small step to the left, out from behind the catcher",
+          "Moving straight behind the catcher for the best angle"
         ],
         "correct": 2,
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Plate Umpire Responsibilities and Positions - Clearing the Catcher, page 5",
@@ -1033,45 +1033,45 @@ var QUIZ_BANK = {
         "why": "U1 moves toward the initial play and is responsible for first and second. U3 prepares for the runner advancing from second toward third."
       },
       {
-        "q": "With a runner on third base only, a ground ball is hit to the infield. If U3 is unable to release R1 at third base (R1 does not proceed home), which umpire may be required to take the batter-runner to second base and make the call?",
+        "q": "With a runner on third base only, a ground ball is hit to the infield. If U3 cannot release R1 at third (R1 does not go home), which umpire may have to take the batter-runner into second?",
         "options": [
           "U1",
           "U3, after releasing third base",
           "The Plate Umpire, moving up the first base line",
-          "No umpire - the play is a dead ball"
+          "The Plate Umpire, once R1 has scored"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Runner on Third Base - Ball Hit to Infield, page 31",
         "why": "If the runner remains at third and U3 cannot release that coverage, U1 may need to take the batter-runner to second. Read the runners and the other umpires' positions."
       },
       {
-        "q": "With a runner on third base, U1 goes out on a fly ball. Which umpire moves to the holding zone between home and third base to watch the tag-up of R1, while also preparing for a possible call at home plate?",
+        "q": "With a runner on third base, U1 goes out on a fly ball. Which umpire moves to the holding zone between home and third to watch R1's tag-up and prepare for a play at home?",
         "options": [
           "U3",
           "The Plate Umpire",
           "U1, before leaving for the outfield",
-          "No umpire watches the tag-up in this situation"
+          "U3 and the Plate Umpire together"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Runner on Third Base - Umpire 1 Goes Out, page 34",
         "why": "The Plate Umpire uses the holding zone between home and third to observe the tag-up at third, then moves as needed for a play at third or home. U3 moves inside to cover the batter-runner."
       },
       {
-        "q": "With the bases loaded, U1 goes out on a fly ball within U1's coverage, away from the right-field-line exception. How should the remaining umpires divide tag-up observations?",
+        "q": "With the bases loaded, U1 goes out on a fly ball in U1's coverage area, away from the right-field-line exception. How do the remaining umpires divide the tag-ups?",
         "options": [
-          "Plate Umpire watches first and second; U3 watches third.",
-          "U3 watches all three tag-ups while the Plate Umpire watches only the catch.",
-          "Plate Umpire watches the tag-up at third; U3 moves inside and watches the tag-ups at first and second.",
-          "No tag-up observations are needed until the ball is caught."
+          "PU: first and second. U3: third.",
+          "U3: all three. PU: the catch only.",
+          "PU: third. U3 moves inside: first and second.",
+          "PU: home and third. U3: first only."
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Runners on First, Second and Third Base - Umpire 1 Goes Out, page 50",
         "why": "When U1 goes out in this scenario, the Plate Umpire observes the tag-up at third and prepares for third/home action. U3 moves inside to observe first and second. Observe first touch and the runners' contact with their bases."
       },
       {
-        "q": "With runners on second and third base, a ground ball is hit to the infield. If R1 (the runner on third) advances toward home, what does U3 do, per the manual?",
+        "q": "With runners on second and third, a ground ball is hit to the infield and R1 (the runner on third) heads home. What does U3 do?",
         "options": [
-          "Remains at third base regardless of R1's advance",
+          "Stays on the line at third, watching R1 run home",
           "Follows R1 toward home plate",
-          "Immediately rotates to first base",
-          "Moves into fair territory about one step in anticipation of a play on R2 progressing from second base"
+          "Rotates toward first base",
+          "Steps into fair territory for a play on R2 at third"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Runners on Second and Third Base - Ball Hit to the Infield, page 40",
         "why": "If the lead runner advances home, U3 steps into fair territory to prepare for the runner coming from second. If the lead runner stays at third, U3 retains third-base coverage."
@@ -1099,12 +1099,12 @@ var QUIZ_BANK = {
         "why": "On a hit to right or right-center, U3 may read the play from near the line. If a throwback play at third is possible, rotate inside. If the throw is home with no immediate third-base play, the guide allows movement back beyond the baseline in fair territory."
       },
       {
-        "q": "A Base Umpire has gone out and the fly ball is caught. The remaining Base Umpire comes inside the diamond in front of the last runner. Under the stated exception, when may that umpire take the runner into third?",
+        "q": "A Base Umpire has gone out and the fly ball is caught. The remaining Base Umpire comes inside the diamond in front of the last runner. Under the stated exception, when may they take that runner into third?",
         "options": [
-          "Automatically, without communicating with the Plate Umpire.",
-          "Only if the outfield umpire returns to cover home.",
-          "After communicating that coverage with the Plate Umpire.",
-          "Never; the Plate Umpire must take every runner at third without exception."
+          "At once, without telling the Plate Umpire",
+          "Once the outfield umpire is back to cover home",
+          "After communicating it with the Plate Umpire",
+          "Not at all: third base is the Plate Umpire's"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Two Basic Coverage Principles - Division Principle, Exceptions, page 4",
         "why": "After a caught fly ball, the remaining Base Umpire who comes inside in front of the last runner may take that runner into third, but only after communicating with the Plate Umpire."
@@ -1112,10 +1112,10 @@ var QUIZ_BANK = {
       {
         "q": "Before turning their back to go out on a fly ball, what should the umpire do?",
         "options": [
-          "Look at their partners, then indicate and verbalise 'going'",
-          "Wait for the plate umpire to call the ball",
-          "Ask the coach",
-          "Run straight out without any signal"
+          "Look at partners, then signal and call \"Going\"",
+          "Wait for the Plate Umpire to assign the ball",
+          "Point at the ball and call \"Mine\"",
+          "Turn and run, so that no time is lost"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "Watch the flight of the ball, make umpire-to-umpire eye contact, then indicate and verbalize \"Going\" before turning your back to take the fly ball."
@@ -1123,10 +1123,10 @@ var QUIZ_BANK = {
       {
         "q": "In which direction do umpires signal an out on a caught fly ball in the outfield?",
         "options": [
-          "Towards the scorer",
-          "Towards home plate",
-          "Towards the ball, after stopping, deciding and communicating",
-          "Towards the dugout"
+          "Towards home plate, so the crew can see it",
+          "Towards the infield, where play continues",
+          "Towards the ball, after stopping and deciding",
+          "Towards the Plate Umpire, to confirm the catch"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "Stop, decide and communicate. Signal the out toward the ball. Give a no-catch signal for a trapped ball when needed; an obvious no-catch does not require a routine safe signal."
@@ -1134,10 +1134,10 @@ var QUIZ_BANK = {
       {
         "q": "Once an umpire has gone out to the outfield, what must they do?",
         "options": [
-          "Remain in the outfield until all play has ceased, but keep observing infield plays so they can assist if requested",
-          "Return to the infield immediately",
-          "Go to second base",
-          "Stay and look only at the outfield"
+          "Stay out until play ends, still watching the infield",
+          "Return to the infield straight after the catch",
+          "Move to the nearest base for the next play",
+          "Stay out, watching only the outfield"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "The umpire who goes out remains in the outfield until all play has ceased, while continuing to observe infield action in case information is needed in a crew discussion."
@@ -1145,32 +1145,32 @@ var QUIZ_BANK = {
       {
         "q": "Who signals a home run in the Three-Umpire System?",
         "options": [
-          "Always the umpire at first base",
-          "The umpire nearest the dugout",
-          "Always the plate umpire",
-          "The umpire in the outfield, unless no base umpire moved to the outfield, in which case the plate umpire"
+          "The plate umpire, who has the best view of the fence",
+          "The umpire nearest the ball as it leaves the field",
+          "U1 for right field, U3 for left field",
+          "The outfield umpire; the plate umpire if none went out"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "The outfield umpire signals the home run. If no Base Umpire moves to the outfield, that responsibility belongs to the Plate Umpire."
       },
       {
-        "q": "A base umpire mistakenly does not go out to a fly ball. Who makes the call?",
+        "q": "A base umpire mistakenly does not go out on a fly ball. Who makes the call?",
         "options": [
           "The umpire at second base, if there is one",
           "The plate umpire",
-          "The coach",
-          "The nearest outfielder"
+          "The other base umpire",
+          "That base umpire, from the infield"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "If a Base Umpire mistakenly does not go out on a fly ball, the Plate Umpire makes the call. Base umpires may assist on trapped balls. This does not require the crew to abandon its remaining coverage."
       },
       {
-        "q": "With a runner at third, the runner's lead blocks U3's view of home plate. What starting-position adjustment does the guide permit?",
+        "q": "With a runner on third, the runner's lead blocks U3's view of home plate. What starting-position adjustment does the guide allow?",
         "options": [
-          "Move in front of the shortstop so the runner is behind the umpire.",
-          "Stay directly on the foul line and accept the blocked view.",
-          "Move behind the catcher to share the Plate Umpire's view.",
-          "Work in foul territory behind third, up to about 2 meters (6 feet) off the foul line, to retain an unobstructed view of home plate and the batter."
+          "Move in front of the shortstop, with the runner behind you",
+          "Stay on the foul line and accept the blocked view",
+          "Move further up the line toward home plate",
+          "Move into foul territory, up to 2 m off the line"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Mechanic for U3 at Third Base; Runner on Third Base - Starting Positions and Outfield Coverage, pages 6, 13",
         "why": "U3 must avoid being screened by the runner leading off or returning to third. The wider starting position in foul territory preserves the view needed for dead-ball situations and assistance on checked swings."
@@ -1178,10 +1178,10 @@ var QUIZ_BANK = {
       {
         "q": "At the pre-game meeting in the Three-Umpire System, where does U1 stand?",
         "options": [
-          "Behind the catcher",
-          "At the infield end of the right-hander's batter's box",
-          "At the infield end of the left-hander's batter's box, looking towards the back net",
-          "On first base"
+          "Behind the plate, between the batters' boxes",
+          "At the infield end of the right-hander's box",
+          "At the infield end of the left-hander's box",
+          "On the first base line, a third of the way up"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Three Umpire Field Mechanics and Coverage - Pre-Game Meeting Positioning, page 8",
         "why": "U1 stands at the infield end of the left-handed batter's box facing the back net. U3 takes the corresponding position at the right-handed batter's box."
@@ -1198,12 +1198,12 @@ var QUIZ_BANK = {
         "why": "The closest Base Umpire normally sweeps the pitching plate. With no runners on, or if both Base Umpires are equally distant, U3 takes the responsibility."
       },
       {
-        "q": "On a playback tag at first base, the initial position does not give U1 a clear view of the tag and the leading edge. Which adjustment is permitted by the guide?",
+        "q": "On a play-back tag at first base, U1's first position does not give a clear view of the tag and the leading edge. What adjustment does the guide allow?",
         "options": [
-          "Remain fixed and infer the tag from the runner's reaction.",
-          "Adjust to keep the Four Essential Elements in view, including moving into foul territory if necessary while retaining sight of the leading edge.",
-          "Move directly behind the fielder so the tag area is hidden.",
-          "Ignore the leading edge and watch only the glove."
+          "Stay fixed and judge the tag from the runner's reaction",
+          "Adjust, even into foul territory, keeping the leading edge in view",
+          "Move directly behind the fielder for a close look",
+          "Watch only the glove, not the leading edge"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Mechanic for a Tag Play at First Base in the Three-Umpire System, page 6",
         "why": "The first-base playback is often a swipe tag. The guide permits a foul-territory position when needed to keep the Four Essential Elements in front, but U1 must still see the leading edge. Adjust as the play develops."
