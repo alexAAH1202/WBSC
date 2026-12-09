@@ -926,23 +926,27 @@ function recordQuestionStats_(c) {
   var sh = statsSheet_(), last = sh.getLastRow(), index = {}, rows = [], i;
   if (last >= 2) {
     rows = sh.getRange(2, 1, last - 1, 6).getValues();
-    for (i = 0; i < rows.length; i++) index[rows[i][0] + '|' + rows[i][1] + '|' + rows[i][2]] = i;
+    for (i = 0; i < rows.length; i++) index[rows[i][0] + '|' + rows[i][1] + '|' + fpCell_(rows[i][2])] = i;
   }
   var now = new Date(), fresh = [], touched = {};
   c.items.forEach(function (it) {
     var key = c.assessmentKey + '|' + (it[0] + 1) + '|' + it[2];
-    if (key in index) { var r = rows[index[key]]; r[3] = Number(r[3]) + 1; r[4] = Number(r[4]) + (it[1] ? 0 : 1); r[5] = now; touched[index[key]] = true; }
-    else fresh.push([c.assessmentKey, it[0] + 1, it[2], 1, it[1] ? 0 : 1, now]);
+    if (key in index) { var r = rows[index[key]]; r[2] = "'" + fpCell_(r[2]); r[3] = Number(r[3]) + 1; r[4] = Number(r[4]) + (it[1] ? 0 : 1); r[5] = now; touched[index[key]] = true; }
+    else fresh.push([c.assessmentKey, it[0] + 1, "'" + it[2], 1, it[1] ? 0 : 1, now]);
   });
   Object.keys(touched).forEach(function (k) { sh.getRange(Number(k) + 2, 1, 1, 6).setValues([rows[k]]); });
   if (fresh.length) sh.getRange(sh.getLastRow() + 1, 1, fresh.length, 6).setValues(fresh);
 }
 
+// A fingerprint is 8 hex characters. Some (such as 1330e011) look like numbers, so Sheets would turn them into 1.33E+11 and the
+// counts would never match again. They are written with a leading apostrophe (stored as text) and read back without it.
+function fpCell_(v) { return String(v).replace(/^'/, ''); }
+
 // [[assessment, question no., fingerprint, asked, missed], ...]
 function readQuestionStats_() {
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(STATS_SHEET);
   if (!sh || sh.getLastRow() < 2) return [];
-  return sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues().map(function (r) { return [String(r[0]), Number(r[1]), String(r[2]), Number(r[3]), Number(r[4])]; });
+  return sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues().map(function (r) { return [String(r[0]), Number(r[1]), fpCell_(r[2]), Number(r[3]), Number(r[4])]; });
 }
 
 // ------------------------------------------------------------------ validation

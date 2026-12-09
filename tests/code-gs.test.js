@@ -386,6 +386,7 @@ ok('question statistics: anonymous asked/missed counts per question, returned to
   assert.strictEqual(JSON.stringify(e.statsRows[0].slice(0, 5)), JSON.stringify(['Assessment', 'Question no.', 'Fingerprint', 'Asked', 'Missed']));
   const q10 = e.statsRows.find(r => r[0] === 'm01-pca' && r[1] === 10); assert.strictEqual(q10[3], 2); assert.strictEqual(q10[4], 1);
   const q1 = e.statsRows.find(r => r[1] === 1); assert.strictEqual(q1[3], 2); assert.strictEqual(q1[4], 0);
+  assert.ok(e.statsRows.slice(1).every(r => /^'f\d+$/.test(r[2])), 'fingerprints are written as text, so Sheets cannot turn 1330e011 into a number');
   assert.ok(!JSON.stringify(e.statsRows).includes('a@x.com') && !JSON.stringify(e.statsRows).includes('b@x.com'));
   e.props.set('RESULTS_PASSWORD', 'pw'); const r = act(e, 'results', { password: 'pw' });
   assert.ok(Array.isArray(r.questionStats) && r.questionStats.length === 10); assert.strictEqual(JSON.stringify(r.questionStats.find(x => x[1] === 10)), JSON.stringify(['m01-pca', 10, 'f9', 2, 1]));
