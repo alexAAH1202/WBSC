@@ -43,6 +43,7 @@ function makeEnv({ failMail = null, quota = 100, quiet = true, legacyMail = true
   const ctx = {
     Date: FakeDate, console: quiet ? { error() {}, log() {} } : console,
     SpreadsheetApp: { getActiveSpreadsheet: () => spreadsheet },
+    UrlFetchApp: { fetch: () => ({ getResponseCode: () => env.siteBank ? 200 : 404, getContentText: () => 'var QUIZ_BANK = ' + JSON.stringify(env.siteBank) + ';' }) },
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     MailApp: {
       sendEmail: (to, subject, body) => {
@@ -393,6 +394,13 @@ ok('question statistics: anonymous asked/missed counts per question, returned to
   const lines = e.ctx.topMissedLines_(); assert.ok(/none yet/.test(lines), lines);       // missed only once: not listed
   for (let i = 0; i < 3; i++) { const tk = login(e, 'c' + i + '@x.com'); const sr = save(e, tk, { score: 9, totalQuestions: 10, umpireId: 'u' + i, participantName: 'Pat ' + i }); assert.ok(sr.success, sr.error); }
   assert.ok(/M01\.10: missed 4 of 5/.test(e.ctx.topMissedLines_()), e.ctx.topMissedLines_());
+  const qText = { q: 'Where does the plate umpire go?', options: ['A', 'B'], ref: 'Foundations 3.2, p. 14' };
+  e.statsRows.find(r => r[1] === 10)[2] = "'" + e.ctx.bankFp_(qText);
+  e.siteBank = { 'm01-pca': { questions: Array.from({ length: 10 }, (_, i) => i === 9 ? qText : { q: 'Q' + i, options: ['x'] }) } };
+  const withText = e.ctx.topMissedLines_();
+  assert.ok(/M01\.10: missed 4 of 5[^\n]*\n    Where does the plate umpire go\?\n    Read: Foundations 3\.2, p\. 14/.test(withText), withText);
+e.siteBank['m01-pca'].questions[9] = { q: 'Edited', options: ['A'] };
+  assert.ok(/since been edited/.test(e.ctx.topMissedLines_()), 'an edited question is never shown under its old text');
 });
 ok('results: 10 wrong passwords lock the page for 15 minutes (even for the right password) and alert the owner', () => {
   const e = makeEnv(); e.props.set('RESULTS_PASSWORD', 'pw');

@@ -110,7 +110,8 @@ var SESSIONS_SHEET = 'Sessions';
 // missed. Anonymous: no name, email or association is stored. It feeds the Director's "Questions" tab and the Monday summary.
 var STATS_SHEET = 'Question stats';
 var STATS_MIN_MISSED = 4;       // a question is listed once it has been answered wrongly MORE than 3 times (all-time, not per week)
-var STATS_TOP = 10;             // how many most-missed questions the weekly summary lists
+var STATS_TOP = 10;
+var SITE_URL = 'https://alexaah1202.github.io/WBSC/';   // the public site; the weekly summary reads question text from its questions.js             // how many most-missed questions the weekly summary lists
 
 // Health check.
 var HEALTH_MIN_MAIL_QUOTA = 20;
@@ -1333,10 +1334,30 @@ function topMissedLines_() {
   var rows = readQuestionStats_().filter(function (r) { return r[4] >= STATS_MIN_MISSED; });
   rows.sort(function (a, b) { return b[4] - a[4] || (b[4] / b[3]) - (a[4] / a[3]); });
   if (!rows.length) return '- none yet (a question is listed once it has been answered wrongly more than 3 times)';
+  var bank = publicBank_();
   return rows.slice(0, STATS_TOP).map(function (r) {
-    var mod = String(r[0]).slice(1, 3);
-    return '- M' + mod + '.' + r[1] + ': missed ' + r[4] + ' of ' + r[3] + ' times (' + Math.round(r[4] / r[3] * 100) + '%)';
+    var mod = String(r[0]).slice(1, 3), line = '- M' + mod + '.' + r[1] + ': missed ' + r[4] + ' of ' + r[3] + ' times (' + Math.round(r[4] / r[3] * 100) + '%)';
+    var q = bank && bank[r[0]] && bank[r[0]].questions && bank[r[0]].questions[r[1] - 1];
+    if (q && bankFp_(q) === r[2]) line += '\n    ' + q.q + (q.ref ? '\n    Read: ' + q.ref : '');
+    else if (bank) line += '\n    (this question has since been edited or replaced)';
+    return line;
   }).join('\n');
+}
+
+// The public question bank (questions.js on the site), for the question text and manual reference in the weekly summary. It
+// holds no answers. If it cannot be fetched, the summary still lists the ids (look them up in the question bank export).
+function publicBank_() {
+  try {
+    var res = UrlFetchApp.fetch(SITE_URL + 'questions.js', { muteHttpExceptions: true });
+    if (res.getResponseCode() !== 200) return null;
+    var t = res.getContentText(), i = t.indexOf('{'), j = t.lastIndexOf('}');
+    return JSON.parse(t.slice(i, j + 1));
+  } catch (e) { return null; }
+}
+function bankFp_(q) {
+  var h = 0x811c9dc5, t = q.q + '|' + q.options.join('|');
+  for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return ('00000000' + h.toString(16)).slice(-8);
 }
 
 function weeklySummary() {
