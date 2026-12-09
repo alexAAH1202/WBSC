@@ -129,6 +129,22 @@ which, with the email address, until the browser data is cleared), so a retake i
 translated in every language, the extras in any language that is switched on. A new question can therefore be added in English first.
 `node tests/bank.test.js` checks `draw`; `node tests/i18n.test.js` checks the translations.
 
+## Question bank spreadsheet (export, review, import)
+
+Reviewers work in a spreadsheet instead of Word files. `python3 tests/question-bank.py export` writes
+`private/WBSC-question-bank.xlsx` (git-ignored, **confidential: it holds the assessment answers**): an Index tab and one tab per
+practice quiz and assessment, with the ID used in the Monday email and the Director's Questions tab (`M06.8` = Module 06
+assessment, question 8; `P` = practice), options, the correct letter, manual reference, explanation, fingerprint and a
+**Wording check** column. Edited files come back with `python3 tests/question-bank.py import <file> --dry-run`, then without
+`--dry-run`: it checks every row (two or more options, a valid correct letter, a manual reference, pool size and `5d` group),
+changes nothing if any row is wrong, otherwise updates `questions.js` and `private/answers.json`, rebuilds
+`private/ANSWER_KEY.json` and lists the questions that need Spanish. Then paste the key into the Script property, translate,
+run the tests. Needs `pip install openpyxl`.
+
+`python3 tests/question-bank.py audit` lists questions whose right answer may be guessable from its wording (UAT feedback): the
+right answer clearly the longest, absolute words ("always", "regardless") only in wrong options, or only the right answer
+qualified ("generally", "depending on"). Good practice: put the condition in the question and keep the options short and alike.
+
 ## Saved progress (resume on another device)
 After each answer of a marked assessment the browser saves the attempt to the browser (localStorage) and, once the email is verified, to a **Progress** tab of the
 results Sheet (created automatically): the questions drawn, the question reached, the options chosen so far and the answer order (no score or answer key). The learner is
@@ -159,7 +175,7 @@ A learner who has passed Appendix 4 and Appendix 5 (Modules 05, 06, 07 and 08; `
 A free Gmail account sends about 100 emails a day, so the site sends as few as it can (all switchable with Script properties):
 - **The Director** is not emailed for every result (the results page, the Monday summary and the program-completed notice cover it). `DIRECTOR_RESULT_EMAILS` = `on` brings back one email per result.
 - **Learners** get a receipt when they pass or use the last attempt of the month; after a first failed attempt the page says the result is on screen. `RECEIPT_EMAILS` = `all` sends one for every attempt. The Sheet's "Email Status" / "Receipt Status" columns say "not sent" for these rows and the health check ignores them.
-- **Question statistics** (anonymous): each recorded marked attempt adds one to *Asked* (and to *Missed* if wrong) for every question it contained, on a **Question stats** tab of the Sheet (assessment, question number, fingerprint, counts; no name or email). The Director page has a **Questions** tab ranking the most-missed questions (answered wrongly more than 3 times, all-time, ranked by times missed; matched to the question text by fingerprint, so an edited question is not shown under old text), and the Monday summary email lists the top 10. Practice quizzes are not counted. Needs the updated `Code.gs` deployed as a new version; counting starts from then.
+- **Question statistics** (anonymous): each recorded marked attempt adds one to *Asked* (and to *Missed* if wrong) for every question it contained, on a **Question stats** tab of the Sheet (assessment, question number, fingerprint, counts; no name or email). The Director page has a **Questions** tab ranking the most-missed questions (answered wrongly more than 3 times, all-time, ranked by times missed; matched to the question text by fingerprint, so an edited question is not shown under old text), and the Monday summary email lists the top 10 with the question text and manual reference (read from the public `questions.js` on the site, so the script asks for permission to connect to an external service the first time). Practice quizzes are not counted. Needs the updated `Code.gs` deployed as a new version; counting starts from then.
 - **Sign-in** lasts 14 days (`SESSION_DAYS`): the token is kept in the browser's localStorage with the details typed, and the server keeps a record (hash of the token, email, expiry) on a **Sessions** tab of the Sheet, purged by the daily check, because the script cache holds a value for 6 hours at most. "Use a different email address" signs out. This means one login code per device per fortnight instead of one per visit.
 - **The daily health check** is emailed only when something is wrong. `HEALTH_REPORT` = `daily` restores the daily email.
 **Needs the Apps Script redeployed.** Privacy page and pop-up say all of this.
