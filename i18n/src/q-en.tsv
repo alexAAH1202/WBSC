@@ -313,17 +313,17 @@ m03-mkc.2.o1	Further into the outfield, toward the ball
 m03-mkc.2.o2	To a position on the foul line
 m03-mkc.2.o3	Behind home plate
 m03-mkc.2.why	With the ball in the outfield, the Base Umpire moves into the infield to keep the play in front.
-m03-mkc.3.q	What is the rationale behind the Leading Runner Principle in the Two-Umpire System?
-m03-mkc.3.o0	The lead runner is always the fastest runner on base and needs closer supervision
-m03-mkc.3.o1	The Base Umpire must always start closest to second base regardless of runners
-m03-mkc.3.o2	The Base Umpire positions with the lead runner because the catcher is expected to attempt a pick-off play on that runner
-m03-mkc.3.o3	The Plate Umpire delegates lead-runner coverage to avoid fatigue
+m03-mkc.3.q	Under the Leading Runner Principle, why does the Base Umpire start in a position up with the lead runner?
+m03-mkc.3.o0	A catcher's pick-off throw is expected to go to the lead runner
+m03-mkc.3.o1	The lead runner is the one most likely to try to steal
+m03-mkc.3.o2	The Plate Umpire cannot see the lead runner's base
+m03-mkc.3.o3	The lead runner must be watched for leaving the base early
 m03-mkc.3.why	The expected pickoff on the lead runner determines the Base Umpire's starting-position priority.
-m03-mkc.4.q	With no runners on base, what is the Base Umpire's starting position per the manual?
-m03-mkc.4.o0	4-5 meters (15 feet) behind the base line, in fair territory
-m03-mkc.4.o1	Directly behind the pitcher's plate, facing home plate
-m03-mkc.4.o2	3.5 meters (10-12 feet) behind first base, on the foul line
-m03-mkc.4.o3	5.5 meters (18 feet) behind first base in foul territory, 150 mm (6 inches) off the line
+m03-mkc.4.q	With no runners on base, where does the Base Umpire start?
+m03-mkc.4.o0	5.5 m (18 ft) behind first base, in foul territory
+m03-mkc.4.o1	4–5 m (15 ft) behind the baseline, in fair territory
+m03-mkc.4.o2	3.5 m (10–12 ft) behind first base, on the foul line
+m03-mkc.4.o3	Behind the second baseman, shading toward first base
 m03-mkc.4.why	With no runners, the Base Umpire starts about 5.5 meters (18 feet) behind first base in foul territory and 150 mm (6 inches) off the line.
 m03-pca.title	Foundations - Two-Umpire Field Mechanics
 m03-pca.nextLabel	Continue to Module 04 - Three-Umpire Field Mechanics
@@ -333,11 +333,11 @@ m03-pca.0.o1	Whichever umpire is closer to the base.
 m03-pca.0.o2	Base Umpire.
 m03-pca.0.o3	Plate Umpire, because the batted ball was fair.
 m03-pca.0.why	The Base Umpire moves into fair territory, lets the ball turn them into the play, then stops, waits, calls and signals. The Base Umpire has the play at first.
-m03-pca.1.q	With a runner on first base, the batter hits a ground ball that develops into a potential double play. Per the manual, what should the Base Umpire do?
-m03-pca.1.o0	Anticipate the double play, move quickly toward the base where the first play will be made, and call all plays made on the first throw
-m03-pca.1.o1	Remain in the ready position at first base until the throw is complete
-m03-pca.1.o2	Immediately move to third base to cover R1's advance
-m03-pca.1.o3	Hand off first-base coverage to the Plate Umpire
+m03-pca.1.q	With a runner on first base, a ground ball may become a double play. What does the manual tell the Base Umpire to do?
+m03-pca.1.o0	Move toward the first play and call all plays on the first throw
+m03-pca.1.o1	Stay set near first base until the throw is complete
+m03-pca.1.o2	Move toward third base to cover the runner's advance
+m03-pca.1.o3	Leave first base to the Plate Umpire and take second
 m03-pca.1.why	Anticipate the double play and move toward the base where the first play will occur. Let the ball turn you into the play, then stop, wait, call and signal.
 m03-pca.2.q	With a runner on first base, the batter hits a fly ball to the outfield that is caught. Which umpire is responsible for the tag-up call at first base?
 m03-pca.2.o0	Plate Umpire
@@ -345,35 +345,35 @@ m03-pca.2.o1	Base Umpire
 m03-pca.2.o2	Both umpires jointly
 m03-pca.2.o3	Neither - tag-ups are not judged on caught fly balls
 m03-pca.2.why	With a runner at first and a fly ball to the outfield, the Base Umpire moves inside and takes the tag-up at first. The Plate Umpire judges catch/no catch.
-m03-pca.3.q	With runners on first and second, the runner who began on second attempts to steal third on the pitch. Which umpire has the call at third?
-m03-pca.3.o0	Plate Umpire, because the normal division always applies at third.
-m03-pca.3.o1	Whichever umpire is nearest home plate.
-m03-pca.3.o2	Whichever umpire has the clearer angle at that moment.
-m03-pca.3.o3	Base Umpire, under the stated steal exception.
+m03-pca.3.q	With runners on first and second, the runner on second steals third on the pitch. Which umpire has the call at third?
+m03-pca.3.o0	Plate Umpire, under the Division Principle
+m03-pca.3.o1	Whichever umpire is nearer home plate
+m03-pca.3.o2	Whichever umpire has the clearer angle
+m03-pca.3.o3	Base Umpire, under the steal exception
 m03-pca.3.why	A steal from second to third is an explicit exception to the normal division: the Base Umpire makes the call.
-m03-pca.4.q	With runners on second and third, the batter hits a ball to the outfield. Which complete assignment follows the guide?
-m03-pca.4.o0	Base Umpire takes the runner who started on second into third and the batter-runner through first, second and third; Plate Umpire watches the tag-up at third and prepares for a play at third or home.
-m03-pca.4.o1	Base Umpire takes only the batter-runner through first and second; Plate Umpire takes both original runners and the batter-runner at third.
-m03-pca.4.o2	Base Umpire takes the runner who started on third to home; Plate Umpire takes the batter-runner through all bases.
-m03-pca.4.o3	Both umpires follow the runner who started on third and leave the batter-runner to advance without coverage.
+m03-pca.4.q	With runners on second and third, the batter hits the ball to the outfield. How does the guide divide the coverage?
+m03-pca.4.o0	BU: R2 into third and the batter-runner to third. PU: the tag-up at third, then third or home.
+m03-pca.4.o1	BU: the batter-runner to second only. PU: both runners, and the batter-runner at third.
+m03-pca.4.o2	BU: R3 to home plate. PU: the batter-runner through all the bases.
+m03-pca.4.o3	BU: tag-ups at first and second only. PU: all plays at third and home.
 m03-pca.4.why	Page 27 assigns the original runner from second to the Base Umpire at third, along with the batter-runner through third. The Plate Umpire watches the tag-up at third and anticipates third/home action. Communicate any necessary deviation.
-m03-pca.5.q	With the bases loaded, a ground ball is fielded and the first throw goes directly home for a force play. Which umpire calls the play at home?
-m03-pca.5.o0	Base Umpire, because every first throw belongs to the Base Umpire.
-m03-pca.5.o1	Whichever umpire is nearest the pitcher.
-m03-pca.5.o2	Both umpires simultaneously.
-m03-pca.5.o3	Plate Umpire, who anticipates and covers the play at home.
+m03-pca.5.q	With the bases loaded, a ground ball is fielded and the first throw goes home for a force play. Which umpire calls the play at home?
+m03-pca.5.o0	Base Umpire, as it is the first play on the infield
+m03-pca.5.o1	Whichever umpire is nearer the pitcher
+m03-pca.5.o2	Both umpires, signalling together
+m03-pca.5.o3	Plate Umpire, who anticipates the play at home
 m03-pca.5.why	The Plate Umpire covers home and must anticipate the play there. Do not read the Base Umpire's first-throw assignment as transferring home-plate coverage.
-m03-pca.6.q	The batter hits a ball to the outfield and, as the Batter Runner, advances all the way to third base. Under the exceptions to the Division Principle, who takes the call on the Batter Runner at third base?
-m03-pca.6.o0	Plate Umpire, since third-base calls always belong to the Plate Umpire under the Division Principle
+m03-pca.6.q	The batter hits the ball to the outfield and advances all the way to third base. Who takes the call on the batter-runner at third?
+m03-pca.6.o0	Plate Umpire, under the Division Principle
 m03-pca.6.o1	Base Umpire
-m03-pca.6.o2	Whichever umpire started the play closer to third base
-m03-pca.6.o3	Plate Umpire, because the Base Umpire only covers first and second base calls
+m03-pca.6.o2	Whichever umpire started closer to third base
+m03-pca.6.o3	Plate Umpire, as the Base Umpire stays in the infield
 m03-pca.6.why	The batter-runner advancing to third is an explicit exception to the normal division. The Base Umpire takes the batter-runner through first, second and third.
-m03-pca.7.q	With a runner on second base only, and before the pitch, where should the Base Umpire be positioned?
-m03-pca.7.o0	5.5 meters (18 feet) behind first base in foul territory
-m03-pca.7.o1	Behind and off the second base fielder, shading toward first base
-m03-pca.7.o2	Behind and off the shortstop, shading toward the runner on second base, with a view of the pitcher, runner and home plate area
-m03-pca.7.o3	In the outfield grass behind second base
+m03-pca.7.q	With a runner on second base only, where is the Base Umpire positioned before the pitch?
+m03-pca.7.o0	5.5 m (18 ft) behind first base, in foul territory
+m03-pca.7.o1	Behind and off the second baseman, shading toward first
+m03-pca.7.o2	Behind and off the shortstop, shading toward the runner
+m03-pca.7.o3	Behind second base, on the outfield grass
 m03-pca.7.why	With a runner at second only, the Base Umpire starts behind and off the shortstop, shading toward that runner, while maintaining a view of the pitcher, runner and home-plate area.
 m03-pca.8.q	The Base Umpire is set up for a potential play at first base and it becomes clear the throw will require a tag rather than a force. Per the manual, what adjustment should the Base Umpire make?
 m03-pca.8.o0	Move to approximately 3.5 meters (10-12 feet) to see and make the call
@@ -381,41 +381,41 @@ m03-pca.8.o1	Remain at 5.5 meters (18 feet), since that distance applies to all 
 m03-pca.8.o2	Move to 4-5 meters (15 feet) behind the baseline
 m03-pca.8.o3	Retreat further into foul territory for a wider angle
 m03-pca.8.why	The guide gives approximately 5.5 meters (18 feet) for force plays and 3.5 meters (10-12 feet) for tag plays. Adjust for the tag play while keeping the Four Essential Elements in front.
-m03-pca.9.q	With runners on first and third base, a ground ball is hit to the infield. The defense makes the first play (a force at second base), then throws home attempting to get the runner from third. Which umpire is responsible for calling this second, subsequent play at home plate?
-m03-pca.9.o0	Base Umpire, since the Base Umpire calls all plays including follow-up throws
-m03-pca.9.o1	Both umpires must call it simultaneously
-m03-pca.9.o2	Whichever umpire is positioned in fair territory
-m03-pca.9.o3	Plate Umpire, who is responsible for succeeding plays at third base or home plate after the first infield play
+m03-pca.9.q	With runners on first and third, a ground ball is hit. The defence gets a force out at second, then throws home for the runner from third. Who calls the play at home?
+m03-pca.9.o0	Base Umpire, who calls every throw on an infield play
+m03-pca.9.o1	Both umpires, signalling together
+m03-pca.9.o2	Whichever umpire is in fair territory
+m03-pca.9.o3	Plate Umpire, who has succeeding plays at third and home
 m03-pca.9.why	After the first infield play, the Plate Umpire covers succeeding plays at third or home. In this scenario the throw home is the subsequent play.
-m03-pca.10.q	With runners on first and second, the batter hits a ground ball and the defense makes its first play at third base. Who has that first call at third?
-m03-pca.10.o0	Plate Umpire, because third base always belongs to the Plate Umpire.
-m03-pca.10.o1	Base Umpire, under the exception for the first infield call on a base.
-m03-pca.10.o2	Both umpires must signal.
-m03-pca.10.o3	Neither umpire until the next throw is made.
+m03-pca.10.q	With runners on first and second, the batter hits a ground ball and the defence makes its first play at third base. Who has that call?
+m03-pca.10.o0	Plate Umpire, under the Division Principle
+m03-pca.10.o1	Base Umpire, as it is the first call on the infield
+m03-pca.10.o2	Plate Umpire, since the runner was forced
+m03-pca.10.o3	Whichever umpire is nearer third base
 m03-pca.10.why	The first infield call on a base belongs to the Base Umpire even when it is at third. The Plate Umpire prepares for succeeding plays at third or home.
 m03-pca.11.q	With no runners on base, a fly ball is hit close to the right-field foul line. What does the guide require of the Plate Umpire?
-m03-pca.11.o0	Stay behind the catcher and leave fair/foul and catch/no catch to the Base Umpire.
-m03-pca.11.o1	Follow the batter-runner to second and make no ruling on the fly ball.
-m03-pca.11.o2	Move toward the flight of the ball, straddle the line for the close fair/foul decision, and judge catch/no catch.
-m03-pca.11.o3	Move directly to third base without watching the ball.
+m03-pca.11.o0	Stay behind the catcher; the Base Umpire has the ball
+m03-pca.11.o1	Trail the batter-runner toward first base
+m03-pca.11.o2	Move to the line, straddle it and judge catch/no catch
+m03-pca.11.o3	Move toward third base for a possible play
 m03-pca.11.why	The Plate Umpire moves toward the flight of the ball and judges its status. On a hit close to a foul line, straddle the line for the fair/foul decision. The Base Umpire takes the batter-runner through the bases.
-m03-pca.12.q	A developing play requires you to deviate from the normal division of coverage in the two-umpire system. What must you do?
-m03-pca.12.o0	Communicate the deviation to your partner.
-m03-pca.12.o1	Assume your partner will work out the change without communication.
-m03-pca.12.o2	Call "Time" immediately on every deviation.
-m03-pca.12.o3	Continue to call every play at both bases yourself.
+m03-pca.12.q	A developing play means you must depart from the normal division of coverage in the Two-Umpire System. What must you do?
+m03-pca.12.o0	Communicate the change to your partner
+m03-pca.12.o1	Leave your partner to work out the change
+m03-pca.12.o2	Call "Time" to reset the coverage
+m03-pca.12.o3	Take the plays at both bases yourself
 m03-pca.12.why	The exceptions section expressly requires communication when umpires must deviate. Clear communication helps the crew maintain coverage and avoid competing calls.
-m03-pca.13.q	As the pitcher assumes the set position, how should the Base Umpire place their feet?
-m03-pca.13.o0	One foot well ahead of the other
+m03-pca.13.q	As the pitcher comes set (hands together), how should the Base Umpire place their feet?
+m03-pca.13.o0	One foot well ahead of the other, weight forward
 m03-pca.13.o1	Together, with the weight on the heels
-m03-pca.13.o2	As wide as possible
-m03-pca.13.o3	A comfortable distance apart, at least shoulder width, relaxed but still
+m03-pca.13.o2	As wide as possible, with the knees locked
+m03-pca.13.o3	At least shoulder width apart, relaxed but still
 m03-pca.13.why	As the pitcher brings the hands together, place the feet a comfortable distance apart, at least shoulder width, and remain relaxed but still. At release, unlock the knees slightly, with weight lightly on the balls of the feet and hands near the belt.
-m03-pca.14.q	The batter is left-handed and hits the ball. Which side of the catcher does the guide require the Plate Umpire to use when exiting?
-m03-pca.14.o0	The right side, because the batter is left-handed.
-m03-pca.14.o1	Whichever side leads directly into the catcher's movement.
-m03-pca.14.o2	Remain behind the catcher until every runner reaches a base.
-m03-pca.14.o3	The left side, including when the batter is left-handed.
+m03-pca.14.q	The batter is left-handed and hits the ball. Which way does the guide say the Plate Umpire exits from behind the catcher?
+m03-pca.14.o0	To the right, for a left-handed batter
+m03-pca.14.o1	To whichever side the catcher moves away from
+m03-pca.14.o2	No exit: stay behind the catcher until runners settle
+m03-pca.14.o3	To the left, even for a left-handed batter
 m03-pca.14.why	The guide states that on every hit the Plate Umpire exits to the left of the catcher, even with a left-handed batter, then moves to the required position.
 m03-pca.15.q	With no runners initially on base, the throw to first following an infield hit gets away but remains in play. The batter-runner advances. What should the Base Umpire do next?
 m03-pca.15.o0	Remain outside first base and leave both second and third to the Plate Umpire.
@@ -423,17 +423,17 @@ m03-pca.15.o1	Cut into the infield and prepare to take the batter-runner at seco
 m03-pca.15.o2	Call "Dead Ball" solely because the throw was an overthrow.
 m03-pca.15.o3	Follow the ball into the outfield and abandon the batter-runner.
 m03-pca.15.why	On an overthrow following this infield play, the Base Umpire cuts into the infield and prepares for second and third. The scenario states that the ball remains in play.
-m03-pca.16.q	What must the Base Umpire NOT do when setting up before the pitch?
-m03-pca.16.o0	Stand relaxed
-m03-pca.16.o1	Face home plate
+m03-pca.16.q	Before the pitch, which of these must the Base Umpire NOT do?
+m03-pca.16.o0	Stand relaxed, focused on the pitch and batter
+m03-pca.16.o1	Face square to the batter
 m03-pca.16.o2	Keep a clear view of home plate
-m03-pca.16.o3	Set up ahead of any infielder before the catcher receives the pitch or the ball is batted
+m03-pca.16.o3	Set up ahead of any infielder
 m03-pca.16.why	Before the catcher receives the pitch or the ball is batted, the Base Umpire must not set up ahead of an infielder and must retain an unobstructed view of home plate.
-m03-pca.17.q	On an infield hit with no runners on base, what does the plate umpire do?
-m03-pca.17.o0	Go to second base
-m03-pca.17.o1	Trail the batter-runner about one third of the way to first base, watching for possible interference or obstruction
-m03-pca.17.o2	Move straight to third base
-m03-pca.17.o3	Stay behind the plate
+m03-pca.17.q	On an infield hit with no runners on base, what does the Plate Umpire do?
+m03-pca.17.o0	Move out toward second base for a possible play there
+m03-pca.17.o1	Trail the batter-runner about a third of the way to first
+m03-pca.17.o2	Move into foul territory toward third base
+m03-pca.17.o3	Stay behind the plate, ready for a play at home
 m03-pca.17.why	With no runners on an infield hit, the Plate Umpire trails the batter-runner about one third of the way to first, watching for possible interference or obstruction and assisting as needed.
 m03-pca.18.q	Between innings in the Two-Umpire System, where does the plate umpire stand?
 m03-pca.18.o0	Just off the third base line in foul territory, about one third of the way to third base

@@ -468,17 +468,17 @@ m03-mkc.2.o1	Más hacia el outfield, hacia la pelota
 m03-mkc.2.o2	A una posición sobre la línea de foul
 m03-mkc.2.o3	Detrás de home
 m03-mkc.2.why	Con la pelota en el outfield, el árbitro de base entra en el infield para mantener la jugada delante.
-m03-mkc.3.q	¿Cuál es la razón del Principio del Corredor Adelantado en el Sistema de Dos Árbitros?
-m03-mkc.3.o0	El corredor adelantado es siempre el más rápido en base y necesita una supervisión más cercana
-m03-mkc.3.o1	El árbitro de base debe empezar siempre lo más cerca posible de segunda, haya o no corredores
-m03-mkc.3.o2	El árbitro de base se coloca en función del corredor adelantado porque se espera que el receptor intente un pickoff sobre ese corredor
-m03-mkc.3.o3	El árbitro de home delega la cobertura del corredor adelantado para evitar el cansancio
+m03-mkc.3.q	Según el Principio del Corredor Adelantado, ¿por qué empieza el árbitro de base en una posición a la altura del corredor adelantado?
+m03-mkc.3.o0	Se espera que el tiro de pick-off del receptor vaya al corredor adelantado
+m03-mkc.3.o1	El corredor adelantado es el que más probablemente intentará robar
+m03-mkc.3.o2	El árbitro de home no puede ver la base del corredor adelantado
+m03-mkc.3.o3	Hay que vigilar si el corredor adelantado sale antes de tiempo de la base
 m03-mkc.3.why	El pickoff esperado sobre el corredor adelantado determina la prioridad de la posición inicial del árbitro de base.
-m03-mkc.4.q	Sin corredores en base, ¿cuál es la posición inicial del árbitro de base según el manual?
-m03-mkc.4.o0	4-5 metros (15 pies) detrás de la línea de base, en territorio fair
-m03-mkc.4.o1	Justo detrás de la placa del lanzador, mirando hacia home
-m03-mkc.4.o2	3,5 metros (10-12 pies) detrás de primera base, sobre la línea de foul
-m03-mkc.4.o3	5,5 metros (18 pies) detrás de primera base en territorio foul, a 150 mm (6 pulgadas) de la línea
+m03-mkc.4.q	Sin corredores en base, ¿dónde empieza el árbitro de base?
+m03-mkc.4.o0	5,5 m (18 pies) detrás de primera base, en territorio foul
+m03-mkc.4.o1	4–5 m (15 pies) detrás de la línea de base, en territorio fair
+m03-mkc.4.o2	3,5 m (10–12 pies) detrás de primera base, sobre la línea de foul
+m03-mkc.4.o3	Detrás del segunda base, inclinado hacia primera
 m03-mkc.4.why	Sin corredores, el árbitro de base empieza a unos 5,5 metros (18 pies) detrás de primera base en territorio foul y a 150 mm (6 pulgadas) de la línea.
 m03-pca.0.q	Sin corredores en base, el bateador batea un rodado normal al campocorto, que tira a primera. ¿Quién decide la jugada en primera?
 m03-pca.0.o0	El árbitro de home, porque es una jugada forzada.
@@ -486,11 +486,11 @@ m03-pca.0.o1	El árbitro que esté más cerca de la base.
 m03-pca.0.o2	El árbitro de base.
 m03-pca.0.o3	El árbitro de home, porque la pelota bateada fue fair.
 m03-pca.0.why	El árbitro de base entra en territorio fair, deja que la pelota lo oriente hacia la jugada y después se detiene, espera, decide y señala. La jugada en primera es del árbitro de base.
-m03-pca.1.q	Con un corredor en primera base, el bateador batea un rodado que puede convertirse en doble play. Según el manual, ¿qué debe hacer el árbitro de base?
-m03-pca.1.o0	Anticipar el doble play, moverse rápidamente hacia la base donde se hará la primera jugada y decidir todas las jugadas del primer tiro
-m03-pca.1.o1	Quedarse en posición de preparado en primera base hasta que termine el tiro
-m03-pca.1.o2	Ir de inmediato a tercera base para cubrir el avance de R1
-m03-pca.1.o3	Ceder la cobertura de primera base al árbitro de home
+m03-pca.1.q	Con un corredor en primera, un roletazo puede convertirse en doble play. ¿Qué indica el manual que haga el árbitro de base?
+m03-pca.1.o0	Moverse hacia la primera jugada y decidir todas las jugadas del primer tiro
+m03-pca.1.o1	Quedarse colocado cerca de primera hasta que se complete el tiro
+m03-pca.1.o2	Moverse hacia tercera base para cubrir el avance del corredor
+m03-pca.1.o3	Dejar la primera base al árbitro de home y tomar la segunda
 m03-pca.1.why	Anticipa el doble play y muévete hacia la base donde se producirá la primera jugada. Deja que la pelota te oriente hacia la jugada y después detente, espera, decide y señala.
 m03-pca.2.q	Con un corredor en primera base, el bateador batea un fly al outfield que es atrapado. ¿Qué árbitro es responsable de la decisión del tag-up en primera?
 m03-pca.2.o0	El árbitro de home
@@ -498,35 +498,35 @@ m03-pca.2.o1	El árbitro de base
 m03-pca.2.o2	Los dos árbitros conjuntamente
 m03-pca.2.o3	Ninguno: en los fly atrapados no se juzgan los tag-ups
 m03-pca.2.why	Con un corredor en primera y un fly al outfield, el árbitro de base entra en el diamante y se encarga del tag-up en primera. El árbitro de home juzga si la pelota es atrapada o no.
-m03-pca.3.q	Con corredores en primera y segunda, el corredor que estaba en segunda intenta robar tercera en el lanzamiento. ¿Qué árbitro decide en tercera?
-m03-pca.3.o0	El árbitro de home, porque la división normal siempre se aplica en tercera.
-m03-pca.3.o1	El árbitro que esté más cerca de home.
-m03-pca.3.o2	El árbitro que tenga en ese momento el ángulo más claro.
-m03-pca.3.o3	El árbitro de base, según la excepción indicada para el robo.
+m03-pca.3.q	Con corredores en primera y segunda, el corredor de segunda roba tercera en el lanzamiento. ¿Qué árbitro decide en tercera?
+m03-pca.3.o0	El árbitro de home, según el Principio de División
+m03-pca.3.o1	El árbitro que esté más cerca del plato de home
+m03-pca.3.o2	El árbitro que tenga el ángulo más claro
+m03-pca.3.o3	El árbitro de base, según la excepción del robo
 m03-pca.3.why	Un robo de segunda a tercera es una excepción explícita a la división normal: decide el árbitro de base.
-m03-pca.4.q	Con corredores en segunda y tercera, el bateador batea una pelota al outfield. ¿Qué reparto completo sigue la guía?
-m03-pca.4.o0	El árbitro de base lleva al corredor que estaba en segunda hasta tercera y al bateador-corredor por primera, segunda y tercera; el árbitro de home vigila el tag-up en tercera y se prepara para una jugada en tercera o en home.
-m03-pca.4.o1	El árbitro de base lleva solo al bateador-corredor por primera y segunda; el árbitro de home se encarga de los dos corredores originales y del bateador-corredor en tercera.
-m03-pca.4.o2	El árbitro de base lleva al corredor que estaba en tercera hasta home; el árbitro de home lleva al bateador-corredor por todas las bases.
-m03-pca.4.o3	Los dos árbitros siguen al corredor que estaba en tercera y dejan que el bateador-corredor avance sin cobertura.
+m03-pca.4.q	Con corredores en segunda y tercera, el bateador envía la pelota a los jardines. ¿Cómo reparte la guía la cobertura?
+m03-pca.4.o0	BU: R2 hasta tercera y el bateador-corredor hasta tercera. PU: el pisa y sale en tercera, y luego tercera o home.
+m03-pca.4.o1	BU: solo el bateador-corredor hasta segunda. PU: ambos corredores, y el bateador-corredor en tercera.
+m03-pca.4.o2	BU: R3 hasta el plato de home. PU: el bateador-corredor en todas las bases.
+m03-pca.4.o3	BU: solo el pisa y sale en primera y segunda. PU: todas las jugadas en tercera y home.
 m03-pca.4.why	La página 27 asigna al árbitro de base el corredor original de segunda en tercera, junto con el bateador-corredor hasta tercera. El árbitro de home vigila el tag-up en tercera y anticipa la acción en tercera o en home. Comunica cualquier desviación necesaria.
-m03-pca.5.q	Con las bases llenas, se fildea un rodado y el primer tiro va directamente a home para una jugada forzada. ¿Qué árbitro decide la jugada en home?
-m03-pca.5.o0	El árbitro de base, porque todo primer tiro corresponde al árbitro de base.
-m03-pca.5.o1	El árbitro que esté más cerca del lanzador.
-m03-pca.5.o2	Los dos árbitros a la vez.
-m03-pca.5.o3	El árbitro de home, que anticipa y cubre la jugada en home.
+m03-pca.5.q	Con las bases llenas, se fildea un roletazo y el primer tiro va a home para una jugada forzada. ¿Qué árbitro decide la jugada en home?
+m03-pca.5.o0	El árbitro de base, porque es la primera jugada en el cuadro
+m03-pca.5.o1	El árbitro que esté más cerca del lanzador
+m03-pca.5.o2	Ambos árbitros, señalando a la vez
+m03-pca.5.o3	El árbitro de home, que anticipa la jugada en home
 m03-pca.5.why	El árbitro de home cubre home y debe anticipar la jugada allí. No interpretes la asignación del primer tiro al árbitro de base como una transferencia de la cobertura de home.
-m03-pca.6.q	El bateador batea una pelota al outfield y, como bateador-corredor, avanza hasta tercera base. Según las excepciones al Principio de División, ¿quién decide sobre el bateador-corredor en tercera?
-m03-pca.6.o0	El árbitro de home, ya que según el Principio de División las decisiones en tercera son siempre suyas
+m03-pca.6.q	El bateador envía la pelota a los jardines y avanza hasta tercera base. ¿Quién decide sobre el bateador-corredor en tercera?
+m03-pca.6.o0	El árbitro de home, según el Principio de División
 m03-pca.6.o1	El árbitro de base
-m03-pca.6.o2	El árbitro que empezó la jugada más cerca de tercera
-m03-pca.6.o3	El árbitro de home, porque el árbitro de base solo cubre primera y segunda
+m03-pca.6.o2	El árbitro que empezó más cerca de tercera base
+m03-pca.6.o3	El árbitro de home, porque el árbitro de base se queda en el cuadro
 m03-pca.6.why	El bateador-corredor que avanza hasta tercera es una excepción explícita a la división normal. El árbitro de base lleva al bateador-corredor por primera, segunda y tercera.
-m03-pca.7.q	Con un corredor solo en segunda base, y antes del lanzamiento, ¿dónde debe colocarse el árbitro de base?
-m03-pca.7.o0	A 5,5 metros (18 pies) detrás de primera base en territorio foul
+m03-pca.7.q	Con un corredor solo en segunda base, ¿dónde se coloca el árbitro de base antes del lanzamiento?
+m03-pca.7.o0	5,5 m (18 pies) detrás de primera base, en territorio foul
 m03-pca.7.o1	Detrás y a un lado del segunda base, inclinado hacia primera
-m03-pca.7.o2	Detrás y a un lado del campocorto, inclinado hacia el corredor de segunda, con visión del lanzador, el corredor y la zona de home
-m03-pca.7.o3	En el césped del outfield detrás de segunda base
+m03-pca.7.o2	Detrás y a un lado del campocorto, inclinado hacia el corredor
+m03-pca.7.o3	Detrás de segunda base, sobre el césped de los jardines
 m03-pca.7.why	Con un corredor solo en segunda, el árbitro de base empieza detrás y a un lado del campocorto, inclinado hacia ese corredor, manteniendo la visión del lanzador, el corredor y la zona de home.
 m03-pca.8.q	El árbitro de base está colocado para una posible jugada en primera y queda claro que el tiro exigirá un tag en lugar de un forzado. Según el manual, ¿qué ajuste debe hacer?
 m03-pca.8.o0	Acercarse a unos 3,5 metros (10-12 pies) para ver y decidir la jugada
@@ -534,41 +534,41 @@ m03-pca.8.o1	Quedarse a 5,5 metros (18 pies), ya que esa distancia vale para tod
 m03-pca.8.o2	Moverse a 4-5 metros (15 pies) detrás de la línea de base
 m03-pca.8.o3	Retroceder más hacia territorio foul para tener un ángulo más amplio
 m03-pca.8.why	La guía indica unos 5,5 metros (18 pies) para las jugadas forzadas y 3,5 metros (10-12 pies) para las jugadas de tag. Ajústate para la jugada de tag manteniendo delante los Cuatro Elementos Esenciales.
-m03-pca.9.q	Con corredores en primera y tercera, se batea un rodado al infield. La defensa hace la primera jugada (un forzado en segunda) y luego tira a home para intentar sacar al corredor de tercera. ¿Qué árbitro es responsable de decidir esta segunda jugada en home?
-m03-pca.9.o0	El árbitro de base, ya que decide todas las jugadas, incluidos los tiros posteriores
-m03-pca.9.o1	Los dos árbitros deben decidirla a la vez
-m03-pca.9.o2	El árbitro que esté colocado en territorio fair
-m03-pca.9.o3	El árbitro de home, responsable de las jugadas siguientes en tercera o en home después de la primera jugada del infield
+m03-pca.9.q	Con corredores en primera y tercera, batean un roletazo. La defensa consigue un out forzado en segunda y luego tira a home para el corredor de tercera. ¿Quién decide la jugada en home?
+m03-pca.9.o0	El árbitro de base, que decide todos los tiros en una jugada de cuadro
+m03-pca.9.o1	Ambos árbitros, señalando a la vez
+m03-pca.9.o2	El árbitro que esté en territorio fair
+m03-pca.9.o3	El árbitro de home, que tiene las jugadas siguientes en tercera y home
 m03-pca.9.why	Después de la primera jugada del infield, el árbitro de home cubre las jugadas siguientes en tercera o en home. En este caso el tiro a home es la jugada siguiente.
-m03-pca.10.q	Con corredores en primera y segunda, el bateador batea un rodado y la defensa hace su primera jugada en tercera base. ¿Quién decide esa primera jugada en tercera?
-m03-pca.10.o0	El árbitro de home, porque tercera siempre le corresponde.
-m03-pca.10.o1	El árbitro de base, según la excepción para la primera decisión del infield en una base.
-m03-pca.10.o2	Los dos árbitros deben señalar.
-m03-pca.10.o3	Ningún árbitro hasta que se haga el siguiente tiro.
+m03-pca.10.q	Con corredores en primera y segunda, el bateador batea un roletazo y la defensa hace su primera jugada en tercera base. ¿Quién decide esa jugada?
+m03-pca.10.o0	El árbitro de home, según el Principio de División
+m03-pca.10.o1	El árbitro de base, porque es la primera decisión en el cuadro
+m03-pca.10.o2	El árbitro de home, porque el corredor iba forzado
+m03-pca.10.o3	El árbitro que esté más cerca de tercera base
 m03-pca.10.why	La primera decisión del infield en una base corresponde al árbitro de base aunque sea en tercera. El árbitro de home se prepara para las jugadas siguientes en tercera o en home.
 m03-pca.11.q	Sin corredores en base, se batea un fly cerca de la línea de foul del jardín derecho. ¿Qué exige la guía al árbitro de home?
-m03-pca.11.o0	Quedarse detrás del receptor y dejar el fair/foul y la atrapada al árbitro de base.
-m03-pca.11.o1	Seguir al bateador-corredor hasta segunda sin decidir sobre el fly.
-m03-pca.11.o2	Moverse hacia la trayectoria de la pelota, ponerse a horcajadas sobre la línea para la decisión ajustada de fair/foul y juzgar si es atrapada o no.
-m03-pca.11.o3	Ir directamente a tercera base sin mirar la pelota.
+m03-pca.11.o0	Quedarse detrás del receptor; la pelota es del árbitro de base
+m03-pca.11.o1	Seguir al bateador-corredor hacia primera base
+m03-pca.11.o2	Ir a la línea, colocarse a horcajadas y juzgar atrapada/no atrapada
+m03-pca.11.o3	Moverse hacia tercera base por una posible jugada
 m03-pca.11.why	El árbitro de home se mueve hacia la trayectoria de la pelota y juzga su estado. En una pelota cerca de la línea de foul, se coloca a horcajadas sobre la línea para la decisión de fair/foul. El árbitro de base lleva al bateador-corredor por las bases.
-m03-pca.12.q	Una jugada en desarrollo te obliga a desviarte del reparto normal de la cobertura en el sistema de dos árbitros. ¿Qué debes hacer?
-m03-pca.12.o0	Comunicar la desviación a tu compañero.
-m03-pca.12.o1	Suponer que tu compañero entenderá el cambio sin comunicación.
-m03-pca.12.o2	Cantar "Tiempo" de inmediato en cada desviación.
-m03-pca.12.o3	Seguir decidiendo tú todas las jugadas en ambas bases.
+m03-pca.12.q	Una jugada en desarrollo te obliga a apartarte de la división normal de la cobertura en el Sistema de Dos Árbitros. ¿Qué debes hacer?
+m03-pca.12.o0	Comunicar el cambio a tu compañero
+m03-pca.12.o1	Dejar que tu compañero se dé cuenta del cambio
+m03-pca.12.o2	Cantar "Tiempo" para reorganizar la cobertura
+m03-pca.12.o3	Tomar tú mismo las jugadas en ambas bases
 m03-pca.12.why	La sección de excepciones exige expresamente comunicar cuando los árbitros deben desviarse. Una comunicación clara ayuda al equipo arbitral a mantener la cobertura y a evitar decisiones contradictorias.
-m03-pca.13.q	Cuando el lanzador adopta la posición de set, ¿cómo debe colocar los pies el árbitro de base?
-m03-pca.13.o0	Un pie bastante más adelantado que el otro
+m03-pca.13.q	Cuando el lanzador se coloca en posición de set (manos juntas), ¿cómo debe colocar los pies el árbitro de base?
+m03-pca.13.o0	Un pie bien por delante del otro, con el peso hacia delante
 m03-pca.13.o1	Juntos, con el peso en los talones
-m03-pca.13.o2	Lo más separados posible
-m03-pca.13.o3	A una distancia cómoda, al menos al ancho de los hombros, relajado pero quieto
+m03-pca.13.o2	Lo más separados posible, con las rodillas bloqueadas
+m03-pca.13.o3	Al menos a la anchura de los hombros, relajado pero quieto
 m03-pca.13.why	Cuando el lanzador junta las manos, coloca los pies a una distancia cómoda, al menos al ancho de los hombros, y permanece relajado pero quieto. En el lanzamiento, desbloquea ligeramente las rodillas, con el peso suavemente sobre la parte delantera de los pies y las manos cerca del cinturón.
-m03-pca.14.q	El bateador es zurdo y batea la pelota. ¿Por qué lado del receptor exige la guía que salga el árbitro de home?
-m03-pca.14.o0	Por la derecha, porque el bateador es zurdo.
-m03-pca.14.o1	Por el lado que lleve directamente hacia el movimiento del receptor.
-m03-pca.14.o2	Quedarse detrás del receptor hasta que todos los corredores lleguen a una base.
-m03-pca.14.o3	Por la izquierda, también cuando el bateador es zurdo.
+m03-pca.14.q	El bateador es zurdo y batea la pelota. ¿Por dónde dice la guía que sale el árbitro de home de detrás del receptor?
+m03-pca.14.o0	Por la derecha, con un bateador zurdo
+m03-pca.14.o1	Por el lado contrario al que se mueve el receptor
+m03-pca.14.o2	No sale: se queda detrás del receptor hasta que los corredores se detengan
+m03-pca.14.o3	Por la izquierda, incluso con un bateador zurdo
 m03-pca.14.why	La guía indica que en cada batazo el árbitro de home sale por la izquierda del receptor, incluso con un bateador zurdo, y luego va a la posición necesaria.
 m03-pca.15.q	Sin corredores en base al inicio, el tiro a primera tras un batazo al infield se escapa pero la pelota sigue en juego. El bateador-corredor avanza. ¿Qué debe hacer a continuación el árbitro de base?
 m03-pca.15.o0	Quedarse fuera de primera y dejar segunda y tercera al árbitro de home.
@@ -576,17 +576,17 @@ m03-pca.15.o1	Entrar en el infield y prepararse para llevar al bateador-corredor
 m03-pca.15.o2	Cantar "Bola muerta" solo porque el tiro se pasó.
 m03-pca.15.o3	Seguir la pelota hacia el outfield y abandonar al bateador-corredor.
 m03-pca.15.why	En un tiro desviado tras esta jugada del infield, el árbitro de base entra en el infield y se prepara para segunda y tercera. El enunciado indica que la pelota sigue en juego.
-m03-pca.16.q	¿Qué NO debe hacer el árbitro de base al colocarse antes del lanzamiento?
-m03-pca.16.o0	Estar relajado
-m03-pca.16.o1	Mirar hacia home
+m03-pca.16.q	Antes del lanzamiento, ¿cuál de estas cosas NO debe hacer el árbitro de base?
+m03-pca.16.o0	Estar relajado, concentrado en el lanzamiento y el bateador
+m03-pca.16.o1	Colocarse de frente al bateador
 m03-pca.16.o2	Mantener una visión clara de home
-m03-pca.16.o3	Colocarse por delante de algún jugador de cuadro antes de que el receptor reciba el lanzamiento o se batee la pelota
+m03-pca.16.o3	Colocarse por delante de cualquier jugador de cuadro
 m03-pca.16.why	Antes de que el receptor reciba el lanzamiento o se batee la pelota, el árbitro de base no debe colocarse por delante de un jugador de cuadro y debe mantener una visión sin obstáculos de home.
-m03-pca.17.q	En un batazo al infield sin corredores en base, ¿qué hace el árbitro de home?
-m03-pca.17.o0	Ir a segunda base
-m03-pca.17.o1	Seguir al bateador-corredor aproximadamente un tercio del camino hacia primera, vigilando una posible interferencia u obstrucción
-m03-pca.17.o2	Ir directamente a tercera base
-m03-pca.17.o3	Quedarse detrás del plato
+m03-pca.17.q	En un batazo al cuadro sin corredores en base, ¿qué hace el árbitro de home?
+m03-pca.17.o0	Salir hacia segunda base por una posible jugada allí
+m03-pca.17.o1	Seguir al bateador-corredor hasta un tercio del camino a primera
+m03-pca.17.o2	Moverse a territorio foul hacia tercera base
+m03-pca.17.o3	Quedarse detrás del plato, listo para una jugada en home
 m03-pca.17.why	Sin corredores, en un batazo al infield el árbitro de home sigue al bateador-corredor aproximadamente un tercio del camino hacia primera, vigilando una posible interferencia u obstrucción y ayudando si hace falta.
 m03-pca.18.q	Entre entradas en el Sistema de Dos Árbitros, ¿dónde se coloca el árbitro de home?
 m03-pca.18.o0	Justo fuera de la línea de tercera en territorio foul, aproximadamente a un tercio del camino hacia tercera

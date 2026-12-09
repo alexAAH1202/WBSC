@@ -654,26 +654,26 @@ var QUIZ_BANK = {
         "why": "With the ball in the outfield, the Base Umpire moves into the infield to keep the play in front."
       },
       {
-        "q": "What is the rationale behind the Leading Runner Principle in the Two-Umpire System?",
+        "q": "Under the Leading Runner Principle, why does the Base Umpire start in a position up with the lead runner?",
         "options": [
-          "The lead runner is always the fastest runner on base and needs closer supervision",
-          "The Base Umpire must always start closest to second base regardless of runners",
-          "The Base Umpire positions with the lead runner because the catcher is expected to attempt a pick-off play on that runner",
-          "The Plate Umpire delegates lead-runner coverage to avoid fatigue"
+          "A catcher's pick-off throw is expected to go to the lead runner",
+          "The lead runner is the one most likely to try to steal",
+          "The Plate Umpire cannot see the lead runner's base",
+          "The lead runner must be watched for leaving the base early"
         ],
-        "correct": 2,
+        "correct": 0,
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Leading Runner Principle, page 4",
         "why": "The expected pickoff on the lead runner determines the Base Umpire's starting-position priority."
       },
       {
-        "q": "With no runners on base, what is the Base Umpire's starting position per the manual?",
+        "q": "With no runners on base, where does the Base Umpire start?",
         "options": [
-          "4-5 meters (15 feet) behind the base line, in fair territory",
-          "Directly behind the pitcher's plate, facing home plate",
-          "3.5 meters (10-12 feet) behind first base, on the foul line",
-          "5.5 meters (18 feet) behind first base in foul territory, 150 mm (6 inches) off the line"
+          "5.5 m (18 ft) behind first base, in foul territory",
+          "4–5 m (15 ft) behind the baseline, in fair territory",
+          "3.5 m (10–12 ft) behind first base, on the foul line",
+          "Behind the second baseman, shading toward first base"
         ],
-        "correct": 3,
+        "correct": 0,
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire Position for Calls; No Runners on Base - Starting position, pages 5, 7",
         "why": "With no runners, the Base Umpire starts about 5.5 meters (18 feet) behind first base in foul territory and 150 mm (6 inches) off the line."
       }
@@ -699,12 +699,12 @@ var QUIZ_BANK = {
         "why": "The Base Umpire moves into fair territory, lets the ball turn them into the play, then stops, waits, calls and signals. The Base Umpire has the play at first."
       },
       {
-        "q": "With a runner on first base, the batter hits a ground ball that develops into a potential double play. Per the manual, what should the Base Umpire do?",
+        "q": "With a runner on first base, a ground ball may become a double play. What does the manual tell the Base Umpire to do?",
         "options": [
-          "Anticipate the double play, move quickly toward the base where the first play will be made, and call all plays made on the first throw",
-          "Remain in the ready position at first base until the throw is complete",
-          "Immediately move to third base to cover R1's advance",
-          "Hand off first-base coverage to the Plate Umpire"
+          "Move toward the first play and call all plays on the first throw",
+          "Stay set near first base until the throw is complete",
+          "Move toward third base to cover the runner's advance",
+          "Leave first base to the Plate Umpire and take second"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Runner at First Base - Ball hit in the infield, page 11",
         "why": "Anticipate the double play and move toward the base where the first play will occur. Let the ball turn you into the play, then stop, wait, call and signal."
@@ -721,56 +721,56 @@ var QUIZ_BANK = {
         "why": "With a runner at first and a fly ball to the outfield, the Base Umpire moves inside and takes the tag-up at first. The Plate Umpire judges catch/no catch."
       },
       {
-        "q": "With runners on first and second, the runner who began on second attempts to steal third on the pitch. Which umpire has the call at third?",
+        "q": "With runners on first and second, the runner on second steals third on the pitch. Which umpire has the call at third?",
         "options": [
-          "Plate Umpire, because the normal division always applies at third.",
-          "Whichever umpire is nearest home plate.",
-          "Whichever umpire has the clearer angle at that moment.",
-          "Base Umpire, under the stated steal exception."
+          "Plate Umpire, under the Division Principle",
+          "Whichever umpire is nearer home plate",
+          "Whichever umpire has the clearer angle",
+          "Base Umpire, under the steal exception"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Three Basic Principles - Division Principle, Exceptions, page 3",
         "why": "A steal from second to third is an explicit exception to the normal division: the Base Umpire makes the call."
       },
       {
-        "q": "With runners on second and third, the batter hits a ball to the outfield. Which complete assignment follows the guide?",
+        "q": "With runners on second and third, the batter hits the ball to the outfield. How does the guide divide the coverage?",
         "options": [
-          "Base Umpire takes the runner who started on second into third and the batter-runner through first, second and third; Plate Umpire watches the tag-up at third and prepares for a play at third or home.",
-          "Base Umpire takes only the batter-runner through first and second; Plate Umpire takes both original runners and the batter-runner at third.",
-          "Base Umpire takes the runner who started on third to home; Plate Umpire takes the batter-runner through all bases.",
-          "Both umpires follow the runner who started on third and leave the batter-runner to advance without coverage."
+          "BU: R2 into third and the batter-runner to third. PU: the tag-up at third, then third or home.",
+          "BU: the batter-runner to second only. PU: both runners, and the batter-runner at third.",
+          "BU: R3 to home plate. PU: the batter-runner through all the bases.",
+          "BU: tag-ups at first and second only. PU: all plays at third and home."
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Runners at Second & Third Base - Ball hit to the outfield, page 27",
         "why": "Page 27 assigns the original runner from second to the Base Umpire at third, along with the batter-runner through third. The Plate Umpire watches the tag-up at third and anticipates third/home action. Communicate any necessary deviation."
       },
       {
-        "q": "With the bases loaded, a ground ball is fielded and the first throw goes directly home for a force play. Which umpire calls the play at home?",
+        "q": "With the bases loaded, a ground ball is fielded and the first throw goes home for a force play. Which umpire calls the play at home?",
         "options": [
-          "Base Umpire, because every first throw belongs to the Base Umpire.",
-          "Whichever umpire is nearest the pitcher.",
-          "Both umpires simultaneously.",
-          "Plate Umpire, who anticipates and covers the play at home."
+          "Base Umpire, as it is the first play on the infield",
+          "Whichever umpire is nearer the pitcher",
+          "Both umpires, signalling together",
+          "Plate Umpire, who anticipates the play at home"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Division Principle; Runner at Third Base - Ball hit in the infield; Bases Loaded - Ball hit to the infield, pages 3, 17, 29",
         "why": "The Plate Umpire covers home and must anticipate the play there. Do not read the Base Umpire's first-throw assignment as transferring home-plate coverage."
       },
       {
-        "q": "The batter hits a ball to the outfield and, as the Batter Runner, advances all the way to third base. Under the exceptions to the Division Principle, who takes the call on the Batter Runner at third base?",
+        "q": "The batter hits the ball to the outfield and advances all the way to third base. Who takes the call on the batter-runner at third?",
         "options": [
-          "Plate Umpire, since third-base calls always belong to the Plate Umpire under the Division Principle",
+          "Plate Umpire, under the Division Principle",
           "Base Umpire",
-          "Whichever umpire started the play closer to third base",
-          "Plate Umpire, because the Base Umpire only covers first and second base calls"
+          "Whichever umpire started closer to third base",
+          "Plate Umpire, as the Base Umpire stays in the infield"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Division Principle, Exceptions; No Runners on Base - Ball hit to the outfield, pages 3, 9",
         "why": "The batter-runner advancing to third is an explicit exception to the normal division. The Base Umpire takes the batter-runner through first, second and third."
       },
       {
-        "q": "With a runner on second base only, and before the pitch, where should the Base Umpire be positioned?",
+        "q": "With a runner on second base only, where is the Base Umpire positioned before the pitch?",
         "options": [
-          "5.5 meters (18 feet) behind first base in foul territory",
-          "Behind and off the second base fielder, shading toward first base",
-          "Behind and off the shortstop, shading toward the runner on second base, with a view of the pitcher, runner and home plate area",
-          "In the outfield grass behind second base"
+          "5.5 m (18 ft) behind first base, in foul territory",
+          "Behind and off the second baseman, shading toward first",
+          "Behind and off the shortstop, shading toward the runner",
+          "Behind second base, on the outfield grass"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Runner at Second Base - Starting Position, page 13",
         "why": "With a runner at second only, the Base Umpire starts behind and off the shortstop, shading toward that runner, while maintaining a view of the pitcher, runner and home-plate area."
@@ -787,23 +787,23 @@ var QUIZ_BANK = {
         "why": "The guide gives approximately 5.5 meters (18 feet) for force plays and 3.5 meters (10-12 feet) for tag plays. Adjust for the tag play while keeping the Four Essential Elements in front."
       },
       {
-        "q": "With runners on first and third base, a ground ball is hit to the infield. The defense makes the first play (a force at second base), then throws home attempting to get the runner from third. Which umpire is responsible for calling this second, subsequent play at home plate?",
+        "q": "With runners on first and third, a ground ball is hit. The defence gets a force out at second, then throws home for the runner from third. Who calls the play at home?",
         "options": [
-          "Base Umpire, since the Base Umpire calls all plays including follow-up throws",
-          "Both umpires must call it simultaneously",
-          "Whichever umpire is positioned in fair territory",
-          "Plate Umpire, who is responsible for succeeding plays at third base or home plate after the first infield play"
+          "Base Umpire, who calls every throw on an infield play",
+          "Both umpires, signalling together",
+          "Whichever umpire is in fair territory",
+          "Plate Umpire, who has succeeding plays at third and home"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Runners at First & Third Base - Ball hit in the infield, page 23",
         "why": "After the first infield play, the Plate Umpire covers succeeding plays at third or home. In this scenario the throw home is the subsequent play."
       },
       {
-        "q": "With runners on first and second, the batter hits a ground ball and the defense makes its first play at third base. Who has that first call at third?",
+        "q": "With runners on first and second, the batter hits a ground ball and the defence makes its first play at third base. Who has that call?",
         "options": [
-          "Plate Umpire, because third base always belongs to the Plate Umpire.",
-          "Base Umpire, under the exception for the first infield call on a base.",
-          "Both umpires must signal.",
-          "Neither umpire until the next throw is made."
+          "Plate Umpire, under the Division Principle",
+          "Base Umpire, as it is the first call on the infield",
+          "Plate Umpire, since the runner was forced",
+          "Whichever umpire is nearer third base"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Division Principle, Exceptions; Runners at First & Second - Ball hit in the infield, pages 3, 20",
         "why": "The first infield call on a base belongs to the Base Umpire even when it is at third. The Plate Umpire prepares for succeeding plays at third or home."
@@ -811,43 +811,43 @@ var QUIZ_BANK = {
       {
         "q": "With no runners on base, a fly ball is hit close to the right-field foul line. What does the guide require of the Plate Umpire?",
         "options": [
-          "Stay behind the catcher and leave fair/foul and catch/no catch to the Base Umpire.",
-          "Follow the batter-runner to second and make no ruling on the fly ball.",
-          "Move toward the flight of the ball, straddle the line for the close fair/foul decision, and judge catch/no catch.",
-          "Move directly to third base without watching the ball."
+          "Stay behind the catcher; the Base Umpire has the ball",
+          "Trail the batter-runner toward first base",
+          "Move to the line, straddle it and judge catch/no catch",
+          "Move toward third base for a possible play"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Plate Umpire Starting Position; No Runners on Base - Ball hit to the outfield, pages 5, 9",
         "why": "The Plate Umpire moves toward the flight of the ball and judges its status. On a hit close to a foul line, straddle the line for the fair/foul decision. The Base Umpire takes the batter-runner through the bases."
       },
       {
-        "q": "A developing play requires you to deviate from the normal division of coverage in the two-umpire system. What must you do?",
+        "q": "A developing play means you must depart from the normal division of coverage in the Two-Umpire System. What must you do?",
         "options": [
-          "Communicate the deviation to your partner.",
-          "Assume your partner will work out the change without communication.",
-          "Call \"Time\" immediately on every deviation.",
-          "Continue to call every play at both bases yourself."
+          "Communicate the change to your partner",
+          "Leave your partner to work out the change",
+          "Call \"Time\" to reset the coverage",
+          "Take the plays at both bases yourself"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Three Basic Principles - Division Principle, Exceptions, page 3",
         "why": "The exceptions section expressly requires communication when umpires must deviate. Clear communication helps the crew maintain coverage and avoid competing calls."
       },
       {
-        "q": "As the pitcher assumes the set position, how should the Base Umpire place their feet?",
+        "q": "As the pitcher comes set (hands together), how should the Base Umpire place their feet?",
         "options": [
-          "One foot well ahead of the other",
+          "One foot well ahead of the other, weight forward",
           "Together, with the weight on the heels",
-          "As wide as possible",
-          "A comfortable distance apart, at least shoulder width, relaxed but still"
+          "As wide as possible, with the knees locked",
+          "At least shoulder width apart, relaxed but still"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire Ready Position, page 5",
         "why": "As the pitcher brings the hands together, place the feet a comfortable distance apart, at least shoulder width, and remain relaxed but still. At release, unlock the knees slightly, with weight lightly on the balls of the feet and hands near the belt."
       },
       {
-        "q": "The batter is left-handed and hits the ball. Which side of the catcher does the guide require the Plate Umpire to use when exiting?",
+        "q": "The batter is left-handed and hits the ball. Which way does the guide say the Plate Umpire exits from behind the catcher?",
         "options": [
-          "The right side, because the batter is left-handed.",
-          "Whichever side leads directly into the catcher's movement.",
-          "Remain behind the catcher until every runner reaches a base.",
-          "The left side, including when the batter is left-handed."
+          "To the right, for a left-handed batter",
+          "To whichever side the catcher moves away from",
+          "No exit: stay behind the catcher until runners settle",
+          "To the left, even for a left-handed batter"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Plate Umpire Starting Position, page 5",
         "why": "The guide states that on every hit the Plate Umpire exits to the left of the catcher, even with a left-handed batter, then moves to the required position."
@@ -864,23 +864,23 @@ var QUIZ_BANK = {
         "why": "On an overthrow following this infield play, the Base Umpire cuts into the infield and prepares for second and third. The scenario states that the ball remains in play."
       },
       {
-        "q": "What must the Base Umpire NOT do when setting up before the pitch?",
+        "q": "Before the pitch, which of these must the Base Umpire NOT do?",
         "options": [
-          "Stand relaxed",
-          "Face home plate",
+          "Stand relaxed, focused on the pitch and batter",
+          "Face square to the batter",
           "Keep a clear view of home plate",
-          "Set up ahead of any infielder before the catcher receives the pitch or the ball is batted"
+          "Set up ahead of any infielder"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire - Starting Position in Relation to Fielders, page 5",
         "why": "Before the catcher receives the pitch or the ball is batted, the Base Umpire must not set up ahead of an infielder and must retain an unobstructed view of home plate."
       },
       {
-        "q": "On an infield hit with no runners on base, what does the plate umpire do?",
+        "q": "On an infield hit with no runners on base, what does the Plate Umpire do?",
         "options": [
-          "Go to second base",
-          "Trail the batter-runner about one third of the way to first base, watching for possible interference or obstruction",
-          "Move straight to third base",
-          "Stay behind the plate"
+          "Move out toward second base for a possible play there",
+          "Trail the batter-runner about a third of the way to first",
+          "Move into foul territory toward third base",
+          "Stay behind the plate, ready for a play at home"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Plate Umpire Starting Position; No Runners on Base - Ball hit in the infield, pages 5, 8",
         "why": "With no runners on an infield hit, the Plate Umpire trails the batter-runner about one third of the way to first, watching for possible interference or obstruction and assisting as needed."
