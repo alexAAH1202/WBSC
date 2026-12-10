@@ -145,6 +145,11 @@ run the tests. Needs `pip install openpyxl`.
 right answer clearly the longest, absolute words ("always", "regardless") only in wrong options, or only the right answer
 qualified ("generally", "depending on"). Good practice: put the condition in the question and keep the options short and alike.
 
+`python3 tests/question-guess.py` is the stricter test: it plays a candidate who has never read the manuals and picks answers from
+wording alone (the longest option, the one most like the others, the one without "always", and so on), plus a model trained on the
+other modules' answers. Each score is compared with blind guessing (25%) and given a p-value. Run it after changing questions; a
+result well above 25% means the wording is giving answers away. Needs numpy and `private/answers.json`.
+
 ## Saved progress (resume on another device)
 After each answer of a marked assessment the browser saves the attempt to the browser (localStorage) and, once the email is verified, to a **Progress** tab of the
 results Sheet (created automatically): the questions drawn, the question reached, the options chosen so far and the answer order (no score or answer key). The learner is

@@ -58,6 +58,7 @@ def qid(key, n):
 # ---------------------------------------------------------------- wording check
 ABSOLUTE = re.compile(r"\b(always|never|regardless|every (?:case|time|play|situation)|in all cases|at all times|under no circumstances|"
                       r"no matter|without exception|only ever|must always|must never|automatically|whatever happens)\b", re.I)
+ONLY = re.compile(r"\b(only|all|every|everything|any time|none|nothing)\b", re.I)
 HEDGE = re.compile(r"\b(generally|usually|typically|normally|depending|depends|subject to|as the play develops|where possible|"
                    r"if (?:needed|necessary|possible)|unless|when (?:the|a|there)|according to)\b", re.I)
 
@@ -70,6 +71,11 @@ def wording_flags(q, correct):
     others = [l for i, l in enumerate(lens) if i != correct]
     if others and lens[correct] > 1.3 * max(others) and lens[correct] - max(others) >= 15:
         flags.append('right answer is clearly the longest')
+    elif others and lens[correct] > 1.1 * max(others) and lens[correct] - max(others) >= 6:
+        flags.append('right answer is the longest')
+    only_wrong = [i for i, o in enumerate(opts) if i != correct and ONLY.search(o)]
+    if only_wrong and not ONLY.search(opts[correct]):
+        flags.append('"only"/"all"/"every" only in wrong options: ' + ', '.join(LETTERS[i] for i in only_wrong))
     wrong_abs = [i for i, o in enumerate(opts) if i != correct and ABSOLUTE.search(o)]
     if wrong_abs and not ABSOLUTE.search(opts[correct]):
         flags.append('absolute words ("always", "never", "regardless"...) only in wrong options: ' + ', '.join(LETTERS[i] for i in wrong_abs))
