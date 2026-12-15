@@ -132,12 +132,12 @@ var QUIZ_BANK = {
         "why": "The responsible umpire should make a decision and then consult the crew if needed. A partner may have seen the tag but missed another part of the play, so the call should not simply be transferred. Never guess an out."
       },
       {
-        "q": "A third strike is not caught. First base is occupied and there is one out. What communication does the guide require from the Plate Umpire?",
+        "q": "A third strike is not caught. First base is occupied and there is one out. What should the Plate Umpire call?",
         "options": [
-          "Call \"Strike three... Out!\" and repeat the out if the batter runs",
-          "Call \"Strike three\" and repeat it if the batter runs",
+          "Call \"Strike three\", signal and call \"Out!\", and repeat the out if the batter runs",
+          "Give the strike signal, and let the players work out whether the batter is out",
           "Call \"No catch\" and point the batter toward first base",
-          "Call \"Strike three\" and wait for the defence to appeal"
+          "Call \"Strike three\" and wait for the defence to appeal before calling the out"
         ],
         "ref": "Foundations Learning Guide, section 9.6.2 At the Plate, \"Strike 3\", page 78",
         "why": "With first base occupied and fewer than two outs, the batter is automatically out on the third strike even if it is not caught. The guide expressly requires clear communication of the strike and the out, including reinforcement if the batter starts toward first base."
@@ -220,12 +220,12 @@ var QUIZ_BANK = {
         "why": "The added section separates fair/foul timing from catch/no-catch timing. For this fly ball, fair/foul status is determined by the ball's position at first touch, and the indication should not wait for a completed catch."
       },
       {
-        "q": "At first base, the fielder is clearly off the base well before the throw arrives, and the runner is not tagged. How does the guide say you should signal?",
+        "q": "At first base, the fielder is clearly off the base well before the throw arrives, and the runner reaches first untagged. How should you signal?",
         "options": [
-          "A routine safe signal, without a selling \"Off\" point",
-          "A point and a loud \"Off\" call, to sell the ruling to everyone",
-          "An out signal, since the throw beat the runner",
-          "No signal, since everyone saw the foot come off the base"
+          "A routine safe call and signal; save the \"Off\" point for a close play",
+          "A vigorous point and a loud \"Off\" call, however obvious the play is",
+          "An out signal, since the ball arrived before the runner",
+          "No ruling, since the pulled foot was obvious to everyone"
         ],
         "ref": "Foundations Learning Guide, section 9.9.3 Base Calls, \"Pulled Foot\" (page 93), and 9.10 Helpful Hints for Base Umpires, page 98",
         "why": "The 2026 guide says not to sell an obvious pulled foot unnecessarily. The stronger descriptive mechanic is for a late or close pulled foot where the reason for the safe ruling needs to be clear. Saving this type of mechanic for the best impact, only when required."
@@ -499,10 +499,10 @@ var QUIZ_BANK = {
       {
         "q": "Between innings in the One-Umpire System, where does the plate umpire stand?",
         "options": [
-          "About a third of the way up a foul line, 30 cm into foul territory",
-          "About halfway up a foul line, standing on the line itself, facing home",
-          "In front of home plate, facing the pitcher's circle with the mask on",
-          "Near the pitcher's circle, facing home plate"
+          "Near the pitcher's plate, facing home, out of the way of the warm-ups",
+          "Behind the catcher, in the usual plate position, ready for the next pitch",
+          "A third of the way toward first or third, alternating each half inning",
+          "At second base, facing home plate, out of the way of the fielders"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5",
         "why": "The umpire stands facing the diamond with the hands relaxed at the sides, with the mask under the left arm."
@@ -552,26 +552,26 @@ var QUIZ_BANK = {
         "why": "If the ball is close to the foul line the umpire moves to the line and straddles it to make the fair/foul call."
       },
       {
-        "q": "With runners on base, whom does the One-Umpire System say to give priority in the umpire's positioning?",
+        "q": "As you track a hit with runners advancing, what should you look for as they reach each base?",
         "options": [
-          "The runner on third base",
-          "The lead runner",
-          "The fielder with the ball",
-          "The batter-runner"
+          "The runner on third base, who is the lead runner",
+          "Whether each runner touches each base, including home plate",
+          "The fielder with the ball, to judge any throw that comes",
+          "The batter-runner, as the runner most likely to be put out"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3",
         "why": "On every hit the umpire moves out from behind the plate into the infield for the best view of the play that develops."
       },
       {
-        "q": "Apart from balls and strikes, what does the One-Umpire System say about where you make your calls?",
+        "q": "Apart from balls and strikes, what does the One-Umpire System manual say about where you make your calls?",
         "options": [
-          "Move out from behind the plate before making any call",
-          "Call from behind the plate, to stay out of the players' way",
-          "Move out from behind the plate when the play is at second or third",
-          "Move out when a coach is likely to question the call"
+          "Leave the other plays to the teams and coaches to decide",
+          "Move out from behind the plate first, unless the call is at home",
+          "Make them from behind the plate, unless a player is in the way",
+          "Make each call from wherever you are standing as the ball arrives"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"One Umpire System\", page 3",
-        "why": "The manual says you should never make a call without moving out from behind the plate. On every hit ball, move out quickly into the infield for the best view of the play."
+        "why": "The single umpire has no partner to assist, so must move with purpose to get the best possible position to stop and make the call."
       },
       {
         "q": "What reason does the manual give for knowing where the runners are every time the ball is thrown?",
@@ -620,10 +620,10 @@ var QUIZ_BANK = {
       {
         "q": "According to the Two-Umpire System manual, which of the following is NOT one of the 'Four Essential Elements' an umpire must keep in unobstructed view?",
         "options": [
-          "The ball.",
-          "The scoreboard.",
-          "The offensive players.",
-          "The defensive players."
+          "The ball",
+          "Where the throw came from",
+          "The offensive players",
+          "The defensive players"
         ],
         "correct": 1,
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Two Umpire System - Four Essential Elements, page 3",
@@ -701,9 +701,9 @@ var QUIZ_BANK = {
       {
         "q": "With a runner on first base, a ground ball may become a double play. What does the manual tell the Base Umpire to do?",
         "options": [
-          "Move toward the first play and call all plays on the first throw",
+          "Move quickly toward the base where the first play will be made",
           "Stay set near first base until the throw to first is complete",
-          "Move toward third base to cover the runner's advance",
+          "Move quickly toward third base to cover the runner's advance",
           "Leave first base to the Plate Umpire and move to take second"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Runner at First Base - Ball hit in the infield, page 11",
@@ -776,14 +776,14 @@ var QUIZ_BANK = {
         "why": "With a runner at second only, the Base Umpire starts behind and off the shortstop, shading toward that runner, while maintaining a view of the pitcher, runner and home-plate area."
       },
       {
-        "q": "The Base Umpire is set up for a potential play at first base and it becomes clear the throw will require a tag rather than a force. Per the manual, what adjustment should the Base Umpire make?",
+        "q": "The Base Umpire is set up for a play at first base. The throw pulls the first baseman off the base, so the play becomes a tag rather than a force. What adjustment should the Base Umpire make?",
         "options": [
-          "Move to about 3.5 meters (10-12 feet) to see and make the call",
-          "Remain at about 5.5 meters (18 feet), the same as for a force play",
-          "Move to 4-5 meters (15 feet) behind the baseline",
-          "Retreat further into foul territory for a wider angle on the tag"
+          "Move to about 3.5 m (10-12 ft), at an angle that shows tag and base",
+          "Stay at about 5.5 m (18 ft), the distance for a force play at first",
+          "Move to 4-5 m (15 ft) behind the baseline, to see the throw arrive",
+          "Retreat further into foul territory, for a wider angle on the whole play"
         ],
-        "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire Position for Calls, page 5",
+        "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire Position for Calls, page 5. Umpire Foundations guide 9.1.3, 9.1.5",
         "why": "The guide gives approximately 5.5 meters (18 feet) for force plays and 3.5 meters (10-12 feet) for tag plays. Adjust for the tag play while keeping the Four Essential Elements in front."
       },
       {
@@ -833,10 +833,10 @@ var QUIZ_BANK = {
       {
         "q": "As the pitcher comes set (hands together), how should the Base Umpire place their feet?",
         "options": [
-          "One foot well ahead of the other, weight forward",
-          "Together, with the weight on the heels",
-          "As wide as possible, with the knees locked",
-          "At least shoulder width apart, relaxed but still"
+          "One foot well ahead of the other, with the weight moving forward",
+          "Close together, with the weight settled back on the heels",
+          "As wide as possible, knees locked, so the body stays still",
+          "At least shoulder width, a comfortable distance, relaxed but still"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire Ready Position, page 5",
         "why": "As the pitcher brings the hands together, place the feet a comfortable distance apart, at least shoulder width, and remain relaxed but still. At release, unlock the knees slightly, with weight lightly on the balls of the feet and hands near the belt."
@@ -864,12 +864,12 @@ var QUIZ_BANK = {
         "why": "On an overthrow following this infield play, the Base Umpire cuts into the infield and prepares for second and third. The scenario states that the ball remains in play."
       },
       {
-        "q": "Before the pitch, which of these must the Base Umpire NOT do?",
+        "q": "Before the pitch, which starting position should the Base Umpire use?",
         "options": [
-          "Stand relaxed, focused on the pitch and batter",
-          "Face square to the batter",
-          "Keep a clear view of home plate",
-          "Set up ahead of any infielder"
+          "In front of the infielders, square to the batter",
+          "Level with the nearest infielder, facing home plate",
+          "In front of the infielders, with a clear view of home plate",
+          "Behind the infielders, with a clear view of home plate"
         ],
         "ref": "Appendix 2 (Two-Umpire Field Mechanics), Base Umpire - Starting Position in Relation to Fielders, page 5",
         "why": "Before the catcher receives the pitch or the ball is batted, the Base Umpire must not set up ahead of an infielder and must retain an unobstructed view of home plate."
@@ -931,7 +931,7 @@ var QUIZ_BANK = {
         "why": "The four elements are the ball, defensive players, offensive players, and the base or area of play."
       },
       {
-        "q": "Under the general Division Principle, subject to the stated exceptions and specific scenario instructions, which umpire normally takes calls at home plate and third base when a Base Umpire goes out on a fly ball?",
+        "q": "Under the general Division Principle, who normally covers third base and home after a Base Umpire goes out on a fly ball?",
         "options": [
           "The remaining Base Umpire",
           "The Plate Umpire",
@@ -989,12 +989,12 @@ var QUIZ_BANK = {
     "nextHref": "manuals.html#module-05",
     "questions": [
       {
-        "q": "With no runners on base, a ground ball is hit to the infield resulting in a possible force play at first base. If the batter-runner is called safe at first and continues toward second base, which umpire has rotated into position to make that call, per the Three-Umpire System manual?",
+        "q": "No runners on. The batter-runner is safe at first and advances to second. Who covers the play at second?",
         "options": [
-          "The Plate Umpire, trailing the runner all the way to second base",
-          "U1, staying at first base to also cover second",
-          "U3, rotating to second base in line with the plate umpire",
-          "U3, staying at third base in line with the plate umpire"
+          "The Plate Umpire, trailing the batter-runner to second",
+          "U1, staying at first base to cover second as well",
+          "U3, after rotating from third to second base",
+          "U3, staying at third base in case the runner advances"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), No Runners on Base - Ball Hit to Infield, page 18",
         "why": "U3 rotates to second, in line with the Plate Umpire, ready for a call if the batter-runner is safe at first and continues to second."
@@ -1113,9 +1113,9 @@ var QUIZ_BANK = {
         "q": "Before turning their back to go out on a fly ball, what should the umpire do?",
         "options": [
           "Look at partners, then signal and call \"Going\"",
-          "Wait for the Plate Umpire to assign the ball",
-          "Point at the ball and call \"Mine\"",
-          "Turn and run, so that no time is lost"
+          "Wait for the Plate Umpire to call the fly ball",
+          "Give the other base umpire the first chance to go out",
+          "Run straight out calling \"Mine\", as fly balls are yours"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "Watch the flight of the ball, make umpire-to-umpire eye contact, then indicate and verbalize \"Going\" before turning your back to take the fly ball."
@@ -1135,8 +1135,8 @@ var QUIZ_BANK = {
         "q": "Once an umpire has gone out to the outfield, what must they do?",
         "options": [
           "Stay out until play ends, still watching the infield",
-          "Stay out until the catch is made, then return to the infield",
-          "Move to the nearest base for the next play",
+          "Return to the infield straight after the catch",
+          "Come back to second base as soon as possible",
           "Stay out, watching the outfielder and the ball until it is thrown in"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
@@ -1158,8 +1158,8 @@ var QUIZ_BANK = {
         "options": [
           "The umpire at second base, if there is one",
           "The plate umpire",
-          "The other base umpire",
-          "That base umpire, from the infield"
+          "The base umpire nearest the ball",
+          "The base umpire who did not go out"
         ],
         "ref": "Appendix 3 (Three-Umpire Field Mechanics), Outfield Coverage Key Points, page 7",
         "why": "If a Base Umpire mistakenly does not go out on a fly ball, the Plate Umpire makes the call. Base umpires may assist on trapped balls. This does not require the crew to abandon its remaining coverage."
@@ -1293,17 +1293,19 @@ var QUIZ_BANK = {
           "Parallax error: the umpire was too far from the play",
           "Primary responsibilities: the umpire was at the wrong base"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Affirmation Bias: Focusing Only on the Tag\", page 15"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Affirmation Bias: Focusing Only on the Tag\", page 15",
+        "why": "Focusing on the glove touching the runner can lead you to decide “out” too early. See both the tag and the runner’s contact with third base as all the elements come together so you can judge which happened first."
       },
       {
-        "q": "A sharp line drive passes over third base and only the Plate Umpire, behind the catcher, sees it. What does Appendix 4 say about judging fair/foul from there?",
+        "q": "A sharp line drive passes close to the third-base line, and the Plate Umpire must judge fair or foul from behind the plate. What does Appendix 4 say about this?",
         "options": [
-          "It is reliable: the slot lines up with the whole field",
-          "It is reliable for line drives, though not for home runs",
-          "Parallax can mislead; the true view is from on the line",
-          "It can be relied on once the umpire moves out in front of the plate"
+          "No concern: the plate position lines up with the whole field",
+          "Call it from memory of where the ball should have gone, not where it went",
+          "Parallax matters for home runs, but not for line drives near a base",
+          "Parallax can mislead: take a snapshot, then move to the line for another"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Fair/Foul on Line Drives\", page 12"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Fair/Foul on Line Drives\", page 12",
+        "why": "From behind the catcher, the Plate Umpire sees the ball at an angle to the foul line. That angle can make the ball appear to pass on the wrong side of the line. PU should also move to the foul line a view directly along the line gives a clearer basis for the fair/foul decision."
       },
       {
         "q": "To avoid a swipe tag at second base, a runner slides to the back corner of the bag, away from the umpire on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do?",
@@ -1313,7 +1315,8 @@ var QUIZ_BANK = {
           "Adjust along or off the diagonal to keep a clear view",
           "Hold position, then reposition after the play ends"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Second Base Diagonal Angle\", page 5"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 1 Key Concepts and Glossary, \"Second Base Diagonal Angle\", page 5",
+        "why": "As the runner slides toward the back corner of second, the best viewing angle may change. Move along or off the Second Base Diagonal Angle as needed to keep the tag and the runner’s touch of the base in view."
       },
       {
         "q": "On a potential tag play, a runner runs straight at the umpire, who must move suddenly to avoid a collision. What does Appendix 4 say this indicates?",
@@ -1323,7 +1326,8 @@ var QUIZ_BANK = {
           "The umpire read it well and should hold their ground next time",
           "It is normal: just a part of elite mechanics when played at full speed"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 4 Observation and calling positions, pages 7–8"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 4 Observation and calling positions, pages 7–8",
+        "why": "Having to move suddenly to avoid the runner suggests you were in the runner’s path or moved too early. From your observation position, read the runner’s path and the fielder’s movement, then adjust to a clear angle on the tag."
       },
       {
         "q": "The umpire near second base clearly sees the pitcher's stepping foot land completely outside the pitching lane. The Plate Umpire's angle does not allow a clear view. What does Appendix 4 say the umpire near second base may do?",
@@ -1333,17 +1337,19 @@ var QUIZ_BANK = {
           "Call the illegal pitch, if certain",
           "Signal the Plate Umpire if certain, but leave the call to them"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 6 Managing Pitching Philosophy, \"Responsibility and the Pitching Lane\", pages 9–10"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 6 Managing Pitching Philosophy, \"Responsibility and the Pitching Lane\", pages 9–10",
+        "why": "The umpire near second may have a clearer view of the stepping foot than the Plate Umpire. Call an illegal pitch when you clearly see the stepping foot land completely outside the pitching lane."
       },
       {
-        "q": "An umpire starts forming an \"out\" signal in their mind while the fielder is still completing the tag. What does Appendix 4 say this habit is likely to do?",
+        "q": "An umpire starts forming an \"out\" signal in their mind while the fielder is still completing the tag. What is this habit likely to do?",
         "options": [
-          "Disrupt timing and encourage calling early",
+          "Disrupt timing and lead to calling early",
           "Make no difference for an experienced umpire",
           "Speed up the reaction on bang-bang plays",
-          "Matter on balls and strikes more than on tags"
+          "Affect force plays, but not tag plays"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Anticipatory Signalling\", page 15"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 9 Visual Discipline and Cognitive Bias in Umpire Judgment, \"Anticipatory Signalling because the brain shifts focus away from processing the final elements of the action\", page 15",
+        "why": "Preparing the out signal before the tag is complete draws your attention away from the end of the play and can lead to an early call. See the play through, process what happened, then decide and signal."
       },
       {
         "q": "In a Four-Umpire system, a fly ball goes into the gap where U1's and U2's areas overlap, and two outfielders converge on it. Which umpire should go out first, according to Appendix 4?",
@@ -1353,7 +1359,8 @@ var QUIZ_BANK = {
           "The Plate Umpire, on converging fly balls",
           "U1; U2 goes only if U1 or U3 does not"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, \"In a Four-Umpire system\", page 11"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, \"In a Four-Umpire system\", page 11",
+        "why": "When two outfielders converge in the area shared by U1 and U2, U1 has the first opportunity to go out. U2 goes out if U1 does not. If U1 goes out, U2 moves inside to cover first and second."
       },
       {
         "q": "Why does Appendix 4 say umpires must identify where on the runner's body the tag is applied?",
@@ -1374,7 +1381,8 @@ var QUIZ_BANK = {
           "Whichever the Plate Umpire signals for",
           "The closer one: distance matters more in the outfield"
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 7 Outfield coverage, pages 10–11",
+        "why": "Angle takes priority over distance. The farther position gives you a clear view of the ball, the fielder, and the ground, helping you judge whether the ball was caught or trapped."
       },
       {
         "q": "A developing umpire treats their textbook starting position at second base as the place every call must be made from, even as the throw and tag pull the play toward the leading edge. Which principle in Appendix 4 does this miss?",
@@ -1384,15 +1392,16 @@ var QUIZ_BANK = {
           "Pre-pitch preparation: anticipate the outfielders' depth",
           "Parallax error: get on the plane of the call, not \"in line\""
         ],
-        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 2.1 Dynamic Positioning and Adjustments, page 6"
+        "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 2.1 Dynamic Positioning and Adjustments, page 6",
+        "why": "The starting position gives you an initial view of the play. As the throw and tag move toward the leading edge, adjust as needed to keep the ball, runner, fielder, and base in view when the tag is applied."
       },
       {
-        "q": "In the mental snapshot technique, why does the umpire take two \"photographs\" of a play?",
+        "q": "What is the purpose of the 'mental snapshot' technique described in Appendix 4?",
         "options": [
           "To compare the call with a replay later",
-          "To combine two angles into a clearer 3D picture",
           "To confirm the call against a partner's view",
-          "To remember the play for the post-game debrief"
+          "To keep a mental picture of the play in case there is an appeal",
+          "To combine two or more angles into a clearer 3D picture"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 8 Parallax Error in Softball Umpiring, \"Mental Snapshots\", page 12",
         "why": "Good judgement comes from gathering as much visual information as possible; obtaining the correct angle often matters more than physical proximity."
@@ -1422,10 +1431,10 @@ var QUIZ_BANK = {
       {
         "q": "Under WBSC rules, what standard must be met before the umpire near second base calls an illegal pitch for the stepping foot?",
         "options": [
-          "Any part of the foot touching a line of the lane",
-          "The foot landing partly outside the lane",
-          "The foot landing wholly outside the lane",
-          "The pivot foot leaving the lane before the release"
+          "The pivot foot leaving the lane before the ball is released",
+          "The pivot foot landing outside the lane",
+          "Either foot landing partly outside the lane",
+          "The stepping foot landing wholly outside the lane"
         ],
         "ref": "Appendix 4 (Elite Mechanics and Positioning Philosophies), section 6 Managing Pitching Philosophy, \"Responsibility and the Pitching Lane\", pages 9–10",
         "why": "Only the stepping foot must land within the pitching lane. The standard for enforcement is clear and obvious; the adjustment to see it is temporary and must not compromise primary responsibilities."
@@ -1520,12 +1529,12 @@ var QUIZ_BANK = {
         "why": "The ball, defensive player, offensive players and base or area of play must be seen together, including control of the ball and the tag/base relationship."
       },
       {
-        "q": "Per Appendix 5a, the Point of Plate (POP) position is located approximately how far behind home plate?",
+        "q": "Where is the Point of Plate (POP) area?",
         "options": [
-          "2-3 meters (6-9 feet)",
-          "6-12 meters (20-40 feet)",
-          "3-5 meters (9-15 feet)",
-          "2-4 meters (6-12 feet)"
+          "A spot about 1-2 m (3-6 ft) behind home plate",
+          "An area about 6-12 m (20-40 ft) behind home plate",
+          "On the first-base line extension, behind first base",
+          "An area about 2-4 m (6-12 ft) behind home plate"
         ],
         "correct": 3,
         "ref": "Appendix 5a (Elite Key Concepts), Point of Plate (POP) Position, page 17",
@@ -1637,7 +1646,7 @@ var QUIZ_BANK = {
         "q": "U1 needs to come inside to cover more than one base, and stay able to adapt to a late going-out decision or a backfill. Which technique does Appendix 5a describe?",
         "options": [
           "A button hook, turning around the left shoulder",
-          "A pivot, keeping the right foot planted at first",
+          "A pivot, keeping the right foot planted near first base",
           "A drop step back toward the fence, then across",
           "A button hook, turning around the right shoulder"
         ],
@@ -1667,12 +1676,12 @@ var QUIZ_BANK = {
         "why": "Coming inside is the usual response to the ball in the outfield. Section 5a expressly allows U2 to remain outside if all four elements stay in front and nobody goes out. Any umpire going-out situation requires the remaining Base Umpires to come inside for coverage and in particular backfilling."
       },
       {
-        "q": "In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire says they are staying at home. What do the other base umpires do?",
+        "q": "In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire says they are staying at home for a play. What do the other base umpires do?",
         "options": [
-          "U2/U3 covers third; U1 comes inside for first and second",
-          "Both stay at second base until the play at home has ended, then rotate",
-          "U1 covers third; U2/U3 covers first and second",
-          "U2/U3 covers home; the Plate Umpire moves to third"
+          "U2/U3 covers third; U1 comes inside for first and second, if clear",
+          "Both stay where they are until the play at home has ended",
+          "U1 pushes the Plate Umpire to third, even though the play is at home",
+          "U2/U3 covers second; U1 comes inside, if clear, and backfills first"
         ],
         "ref": "Appendix 5a (Elite Key Concepts), Advanced Base Umpire Movements - Backfilling, pages 17, 18",
         "why": "The Plate Umpire's home-coverage communication triggers this example. The remaining U2/U3 backfills third. If U1 cannot enter without interference, U1 moves toward the fence near the first-base dugout and the partner stays aware of possible second-base coverage."
@@ -1992,15 +2001,15 @@ var QUIZ_BANK = {
           "Move beside the fielder's glove and judge by when the ball arrives"
         ],
         "ref": "Appendix 5b (Three-Umpire System), Pickoff Plays; Free runner from 2B to 3B, page 24; see also the presentation slide 18",
-        "why": "Read the runner's path and fielder's action. The guide permits a foul-territory angle within the stated limit or a step inside for a leading-edge view. The objective is to see the tag and base contact together."
+        "why": "Read the runner's path and fielder's action. The guide permits a foul-territory angle within the stated limit or a step inside for a leading-edge view. The objective is to see the tag and base contact together. The speed of the play may dictate the umpires movement, foul is often the best option staying aware of the leading edge."
       },
       {
-        "q": "One Base Umpire goes out on an outfield fly ball. Which statements correctly describe tag-up coverage?",
+        "q": "The bases are loaded and one Base Umpire goes out on a fly ball. Which statements about the tag-ups are correct?",
         "statements": [
           "The remaining Base Umpire watches the tag-ups at first and second.",
           "The Plate Umpire watches the tag-up at third.",
-          "The remaining Base Umpire rotates inside promptly, glancing back when needed to see first touch and the runner.",
-          "If a required view was missed, the crew seeks help from the umpire who saw it."
+          "The remaining Base Umpire rotates inside.",
+          "If a rotation stops you seeing first touch and the runner together, use your partner's view and say who has it."
         ],
         "options": [
           "Statements 1 and 2 only.",
@@ -2150,12 +2159,12 @@ var QUIZ_BANK = {
         "why": "The correction restores the three-umpire infield rotation and improves coverage around the diamond. The communication is essential because U1 may already have responded to U3's initial movement. Read and coordinate rather than silently reversing the coverage."
       },
       {
-        "q": "U3 has gone out and U1 is inside covering first and second. At second, the tag location changes. How should U1 move?",
+        "q": "U3 has gone out. U1 is inside and a tag develops at second, but the fielder blocks U1's view of the tag. What should U1 do?",
         "options": [
-          "Copy the outside 2BDA angle from inside, and keep that same angle through the tag",
-          "Toward the third-base line for a leading-edge tag, toward first for one outside",
-          "Move straight in closer on the tag, to make up for a poor angle",
-          "Pick a lane from the throw before the runner arrives, then hold it"
+          "Copy the outside 2BDA angle from inside, and keep it through the tag",
+          "Toward third for a leading-edge tag, toward first for one outside the base",
+          "Move straight in closer, using distance to make up for the blocked angle",
+          "Hold the lane picked from the throw, and adjust on the next play instead"
         ],
         "ref": "Appendix 5b (Three-Umpire System), Outfield Fly-Ball Coverage Movements, pages 34, 35; see also the presentation slides 24, 25, 26",
         "why": "Inside positioning has different restrictions from an outside start. Read the likely tag location and use the lane that keeps it in front, then adapt if it changes. These are inside working lanes, not permission to move farther toward 1BLE from the outside third base side alternate. Protect element separation and avoid simply mirroring outside mechanics."
@@ -2272,15 +2281,15 @@ var QUIZ_BANK = {
         "why": "The detailed ground-ball section specifies staying outside for the left-field return angle. Stating no runners also matches the memory-map example. This does not override the inside rotation required when a Base Umpire goes out."
       },
       {
-        "q": "U1 goes out toward right with runners on second and third. How does the rest of the crew cover?",
+        "q": "U1 goes out toward right field with runners on second and third. How does the rest of the crew cover?",
         "options": [
-          "U2 keeps second; U3 takes first and third; PU moves toward first",
-          "U3 goes to second, U2 to home, PU takes first and third",
-          "U2 rotates to third, U3 covers home, PU takes first and second",
+          "U2 keeps second, U3 keeps third, PU moves toward first to help",
+          "U3 rotates to second, U2 backfills first, PU covers both home and third",
+          "U2 stays outside for first and second, U3 keeps third, PU keeps home",
           "U2 button-hooks in for first and second, U3 keeps third, PU keeps home"
         ],
         "ref": "Appendix 5c (Four-Umpire System), Outfield Fly-Ball Coverage Movements, page 44; see also the presentation slides 7, 8",
-        "why": "When U1 goes out, U2 covers first and second and U3 retains third. With the scoring threat from second/third, PU prioritizes home and POP rather than initiating the U2/U3-going-out rotation. This is one reason U1 going out supports efficient coverage."
+        "why": "When U1 goes out, U2 covers first and second and U3 retains third. A play may develop at home, PU prioritises home and POP rather than initiating the U2/U3-going-out rotation. This is one reason U1 going out supports efficient coverage."
       },
       {
         "q": "U2 goes out. When does U1 rotate home if there were no runners at the start, compared with runners on?",
@@ -2291,7 +2300,7 @@ var QUIZ_BANK = {
           "In both cases: once the batter-runner has passed second and is going to third"
         ],
         "ref": "Appendix 5c (Four-Umpire System), Outfield Fly-Ball Coverage Movements, pages 45, 46; see also the presentation slide 9",
-        "why": "The detailed PDF distinguishes the no-runner trigger from runners-on timing. The presentation emphasizes not waiting unnecessarily at first when the lead runner can threaten home; use the shoulder check, communicate, and trust the inside umpire's subsequent first-base coverage."
+        "why": "The detailed PDF distinguishes the no-runner trigger from runners-on timing. The presentation emphasizes not waiting unnecessarily at first when the lead runner advances to potentially score at home; use the shoulder check, communicate, and trust the inside umpire's subsequent first-base coverage."
       },
       {
         "q": "U2 has gone out. The Plate Umpire reads a quick play at home before U1 can get there, and says they are staying home. What should the crew do?",
@@ -2302,7 +2311,7 @@ var QUIZ_BANK = {
           "U3 backfills third; U1 supports first and second, clear of the play"
         ],
         "ref": "Appendix 5c (Four-Umpire System), Outfield Fly-Ball Coverage Movements; Four-Umpire System Rotation Memory Map, pages 45, 46, 47; see also the presentation slide 10",
-        "why": "The first home play remains the priority. PU's decision triggers the backfill: the remaining U3 fills third, with U1 adjusting as needed for first/second. Do not force a completed home rotation when PU has already taken the call."
+        "why": "The first home play remains the priority. PU's decision triggers the backfill: the remaining U3 fills third, with U1 adjusting as needed for first/second."
       },
       {
         "q": "Compare U1 (runner on first) with U3 (runner on third). How do their starting positions differ?",
@@ -2313,7 +2322,7 @@ var QUIZ_BANK = {
           "Both 3.5 m back, each may use an offset chosen before the pitch and kept"
         ],
         "ref": "Appendix 5c (Four-Umpire System), Pre-Game Plate Meeting and Between Innings Positions; Starting Positions – Base Umpires; Pickoff Plays; Free runner from 2B to 3B; Tag-ups; Leadoffs, pages 40, 41; see also the presentation slides 3, 4, 11, 15",
-        "why": "The corners are not mirror-image starts. At first, the runner leads away from U1, so U1 starts just off the line in foul territory with an unobstructed view of home. Starting 2-3 meters off the line unnecessarily lengthens the route inside if the tag requires it. At third, the runner can lead in front of U3, so U3 may need a greater foul-territory offset to retain the view of the pitcher, runner, batter and plate. Both read the actual tag and adjust; neither offset is a fixed calling position. The former runner-on-second U3 reference remains approximately 4.5 meters behind third, just off the line."
+        "why": "The corners are not mirror-image starts. At first, the runner leads away from U1, so U1 starts just off the line in foul territory with an unobstructed view of home. Starting 2-3 meters off the line unnecessarily lengthens the route inside if the tag requires it. At third, the runner can lead in front of U3, so U3 may need a greater foul-territory distance from the line to retain the view of the pitcher, runner, batter and plate. Both read the actual tag and adjust; neither position is a fixed calling position."
       },
       {
         "q": "Runners on base and U3 goes out. How are the tag-ups shared?",
