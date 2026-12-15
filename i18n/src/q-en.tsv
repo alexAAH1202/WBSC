@@ -50,11 +50,11 @@ m01-pca.2.o1	Make a decision, then ask the crew afterwards for any help you need
 m01-pca.2.o2	Call the runner out, since the ball clearly beat the runner to the base
 m01-pca.2.o3	Hold the call until a coach asks for a crew conference
 m01-pca.2.why	The responsible umpire should make a decision and then consult the crew if needed. A partner may have seen the tag but missed another part of the play, so the call should not simply be transferred. Never guess an out.
-m01-pca.3.q	A third strike is not caught. First base is occupied and there is one out. What communication does the guide require from the Plate Umpire?
-m01-pca.3.o0	Call "Strike three... Out!" and repeat the out if the batter runs
-m01-pca.3.o1	Call "Strike three" and repeat it if the batter runs
+m01-pca.3.q	A third strike is not caught. First base is occupied and there is one out. What should the Plate Umpire call?
+m01-pca.3.o0	Call "Strike three", signal and call "Out!", and repeat the out if the batter runs
+m01-pca.3.o1	Give the strike signal, and let the players work out whether the batter is out
 m01-pca.3.o2	Call "No catch" and point the batter toward first base
-m01-pca.3.o3	Call "Strike three" and wait for the defence to appeal
+m01-pca.3.o3	Call "Strike three" and wait for the defence to appeal before calling the out
 m01-pca.3.why	With first base occupied and fewer than two outs, the batter is automatically out on the third strike even if it is not caught. The guide expressly requires clear communication of the strike and the out, including reinforcement if the batter starts toward first base.
 m01-pca.4.q	There are two outs. A runner is about to cross home plate while another runner is tagged at second base. What does the guide say the Base Umpire should preferably do?
 m01-pca.4.o0	Say "Tag" loudly at the exact moment of the tag
@@ -98,11 +98,11 @@ m01-pca.10.o1	Fair: signal at first touch without waiting for the drop
 m01-pca.10.o2	Fair: but wait until the play is complete before signalling
 m01-pca.10.o3	Foul: the fielder was standing in foul territory at the drop
 m01-pca.10.why	The added section separates fair/foul timing from catch/no-catch timing. For this fly ball, fair/foul status is determined by the ball's position at first touch, and the indication should not wait for a completed catch.
-m01-pca.11.q	At first base, the fielder is clearly off the base well before the throw arrives, and the runner is not tagged. How does the guide say you should signal?
-m01-pca.11.o0	A routine safe signal, without a selling "Off" point
-m01-pca.11.o1	A point and a loud "Off" call, to sell the ruling to everyone
-m01-pca.11.o2	An out signal, since the throw beat the runner
-m01-pca.11.o3	No signal, since everyone saw the foot come off the base
+m01-pca.11.q	At first base, the fielder is clearly off the base well before the throw arrives, and the runner reaches first untagged. How should you signal?
+m01-pca.11.o0	A routine safe call and signal; save the "Off" point for a close play
+m01-pca.11.o1	A vigorous point and a loud "Off" call, however obvious the play is
+m01-pca.11.o2	An out signal, since the ball arrived before the runner
+m01-pca.11.o3	No ruling, since the pulled foot was obvious to everyone
 m01-pca.11.why	The 2026 guide says not to sell an obvious pulled foot unnecessarily. The stronger descriptive mechanic is for a late or close pulled foot where the reason for the safe ruling needs to be clear. Saving this type of mechanic for the best impact, only when required.
 m01-pca.12.q	The ball is dead and the Plate Umpire is busy with substitutions. Extra offensive players gather near home plate with the on-deck batter. Who does the guide say should normally deal with this?
 m01-pca.12.o0	The Plate Umpire, once the substitutions are finished
@@ -234,10 +234,10 @@ m02-pca.9.o1	Take you more than a few steps from home plate
 m02-pca.9.o2	Leave you facing away from the pitcher's area
 m02-pca.9.o3	Put you into foul territory
 m02-pca.10.q	Between innings in the One-Umpire System, where does the plate umpire stand?
-m02-pca.10.o0	About a third of the way up a foul line, 30 cm into foul territory
-m02-pca.10.o1	About halfway up a foul line, standing on the line itself, facing home
-m02-pca.10.o2	In front of home plate, facing the pitcher's circle with the mask on
-m02-pca.10.o3	Near the pitcher's circle, facing home plate
+m02-pca.10.o0	Near the pitcher's plate, facing home, out of the way of the warm-ups
+m02-pca.10.o1	Behind the catcher, in the usual plate position, ready for the next pitch
+m02-pca.10.o2	A third of the way toward first or third, alternating each half inning
+m02-pca.10.o3	At second base, facing home plate, out of the way of the fielders
 m02-pca.10.why	The umpire stands facing the diamond with the hands relaxed at the sides, with the mask under the left arm.
 m02-pca.11.q	Between innings in the One-Umpire System, which side does the plate umpire stand on?
 m02-pca.11.o0	The side of the team taking the field
@@ -263,18 +263,18 @@ m02-pca.14.o1	Via the right, even on a right-handed batter
 m02-pca.14.o2	Via the side of the batter
 m02-pca.14.o3	Via the left, even on a left-handed batter
 m02-pca.14.why	If the ball is close to the foul line the umpire moves to the line and straddles it to make the fair/foul call.
-m02-pca.15.q	With runners on base, whom does the One-Umpire System say to give priority in the umpire's positioning?
-m02-pca.15.o0	The runner on third base
-m02-pca.15.o1	The lead runner
-m02-pca.15.o2	The fielder with the ball
-m02-pca.15.o3	The batter-runner
+m02-pca.15.q	As you track a hit with runners advancing, what should you look for as they reach each base?
+m02-pca.15.o0	The runner on third base, who is the lead runner
+m02-pca.15.o1	Whether each runner touches each base, including home plate
+m02-pca.15.o2	The fielder with the ball, to judge any throw that comes
+m02-pca.15.o3	The batter-runner, as the runner most likely to be put out
 m02-pca.15.why	On every hit the umpire moves out from behind the plate into the infield for the best view of the play that develops.
-m02-pca.16.q	Apart from balls and strikes, what does the One-Umpire System say about where you make your calls?
-m02-pca.16.o0	Move out from behind the plate before making any call
-m02-pca.16.o1	Call from behind the plate, to stay out of the players' way
-m02-pca.16.o2	Move out from behind the plate when the play is at second or third
-m02-pca.16.o3	Move out when a coach is likely to question the call
-m02-pca.16.why	The manual says you should never make a call without moving out from behind the plate. On every hit ball, move out quickly into the infield for the best view of the play.
+m02-pca.16.q	Apart from balls and strikes, what does the One-Umpire System manual say about where you make your calls?
+m02-pca.16.o0	Leave the other plays to the teams and coaches to decide
+m02-pca.16.o1	Move out from behind the plate first, unless the call is at home
+m02-pca.16.o2	Make them from behind the plate, unless a player is in the way
+m02-pca.16.o3	Make each call from wherever you are standing as the ball arrives
+m02-pca.16.why	The single umpire has no partner to assist, so must move with purpose to get the best possible position to stop and make the call.
 m02-pca.17.q	What reason does the manual give for knowing where the runners are every time the ball is thrown?
 m02-pca.17.o0	To know which base to cover next
 m02-pca.17.o1	To judge whether a runner left a base early
@@ -296,10 +296,10 @@ m02-pca.19.why	It is obvious that not everything that happens will be seen, so t
 m03-mkc.title	Foundations - Two-Umpire Field Mechanics
 m03-mkc.nextLabel	Continue to Presentations - Foundations to Appendix 4
 m03-mkc.0.q	According to the Two-Umpire System manual, which of the following is NOT one of the 'Four Essential Elements' an umpire must keep in unobstructed view?
-m03-mkc.0.o0	The ball.
-m03-mkc.0.o1	The scoreboard.
-m03-mkc.0.o2	The offensive players.
-m03-mkc.0.o3	The defensive players.
+m03-mkc.0.o0	The ball
+m03-mkc.0.o1	Where the throw came from
+m03-mkc.0.o2	The offensive players
+m03-mkc.0.o3	The defensive players
 m03-mkc.0.why	The Four Essential Elements are the ball, defensive players, offensive players, and the base or area of play.
 m03-mkc.1.q	Under the Division Principle, and subject to its stated exceptions, which umpire normally takes calls at home plate and third base?
 m03-mkc.1.o0	Both umpires jointly.
@@ -334,9 +334,9 @@ m03-pca.0.o2	Base Umpire.
 m03-pca.0.o3	Plate Umpire, because the batted ball was fair.
 m03-pca.0.why	The Base Umpire moves into fair territory, lets the ball turn them into the play, then stops, waits, calls and signals. The Base Umpire has the play at first.
 m03-pca.1.q	With a runner on first base, a ground ball may become a double play. What does the manual tell the Base Umpire to do?
-m03-pca.1.o0	Move toward the first play and call all plays on the first throw
+m03-pca.1.o0	Move quickly toward the base where the first play will be made
 m03-pca.1.o1	Stay set near first base until the throw to first is complete
-m03-pca.1.o2	Move toward third base to cover the runner's advance
+m03-pca.1.o2	Move quickly toward third base to cover the runner's advance
 m03-pca.1.o3	Leave first base to the Plate Umpire and move to take second
 m03-pca.1.why	Anticipate the double play and move toward the base where the first play will occur. Let the ball turn you into the play, then stop, wait, call and signal.
 m03-pca.2.q	With a runner on first base, the batter hits a fly ball to the outfield that is caught. Which umpire is responsible for the tag-up call at first base?
@@ -375,11 +375,11 @@ m03-pca.7.o1	Behind and off the second baseman, shading toward first
 m03-pca.7.o2	Behind and off the shortstop, shading toward the runner
 m03-pca.7.o3	Behind second base, on the outfield grass
 m03-pca.7.why	With a runner at second only, the Base Umpire starts behind and off the shortstop, shading toward that runner, while maintaining a view of the pitcher, runner and home-plate area.
-m03-pca.8.q	The Base Umpire is set up for a potential play at first base and it becomes clear the throw will require a tag rather than a force. Per the manual, what adjustment should the Base Umpire make?
-m03-pca.8.o0	Move to about 3.5 meters (10-12 feet) to see and make the call
-m03-pca.8.o1	Remain at about 5.5 meters (18 feet), the same as for a force play
-m03-pca.8.o2	Move to 4-5 meters (15 feet) behind the baseline
-m03-pca.8.o3	Retreat further into foul territory for a wider angle on the tag
+m03-pca.8.q	The Base Umpire is set up for a play at first base. The throw pulls the first baseman off the base, so the play becomes a tag rather than a force. What adjustment should the Base Umpire make?
+m03-pca.8.o0	Move to about 3.5 m (10-12 ft), at an angle that shows tag and base
+m03-pca.8.o1	Stay at about 5.5 m (18 ft), the distance for a force play at first
+m03-pca.8.o2	Move to 4-5 m (15 ft) behind the baseline, to see the throw arrive
+m03-pca.8.o3	Retreat further into foul territory, for a wider angle on the whole play
 m03-pca.8.why	The guide gives approximately 5.5 meters (18 feet) for force plays and 3.5 meters (10-12 feet) for tag plays. Adjust for the tag play while keeping the Four Essential Elements in front.
 m03-pca.9.q	With runners on first and third, a ground ball is hit. The defence gets a force out at second, then throws home for the runner from third. Who calls the play at home?
 m03-pca.9.o0	Base Umpire, who calls the throws on an infield ground ball
@@ -406,10 +406,10 @@ m03-pca.12.o2	Call "Time" to reset the coverage
 m03-pca.12.o3	Take the plays at both bases yourself, if you can
 m03-pca.12.why	The exceptions section expressly requires communication when umpires must deviate. Clear communication helps the crew maintain coverage and avoid competing calls.
 m03-pca.13.q	As the pitcher comes set (hands together), how should the Base Umpire place their feet?
-m03-pca.13.o0	One foot well ahead of the other, weight forward
-m03-pca.13.o1	Together, with the weight on the heels
-m03-pca.13.o2	As wide as possible, with the knees locked
-m03-pca.13.o3	At least shoulder width apart, relaxed but still
+m03-pca.13.o0	One foot well ahead of the other, with the weight moving forward
+m03-pca.13.o1	Close together, with the weight settled back on the heels
+m03-pca.13.o2	As wide as possible, knees locked, so the body stays still
+m03-pca.13.o3	At least shoulder width, a comfortable distance, relaxed but still
 m03-pca.13.why	As the pitcher brings the hands together, place the feet a comfortable distance apart, at least shoulder width, and remain relaxed but still. At release, unlock the knees slightly, with weight lightly on the balls of the feet and hands near the belt.
 m03-pca.14.q	The batter is left-handed and hits the ball. Which way does the guide say the Plate Umpire exits from behind the catcher?
 m03-pca.14.o0	To the right, for a left-handed batter
@@ -423,11 +423,11 @@ m03-pca.15.o1	Cut into the infield and prepare to take the batter-runner at seco
 m03-pca.15.o2	Call "Dead Ball" solely because the throw was an overthrow.
 m03-pca.15.o3	Follow the ball into the outfield and abandon the batter-runner.
 m03-pca.15.why	On an overthrow following this infield play, the Base Umpire cuts into the infield and prepares for second and third. The scenario states that the ball remains in play.
-m03-pca.16.q	Before the pitch, which of these must the Base Umpire NOT do?
-m03-pca.16.o0	Stand relaxed, focused on the pitch and batter
-m03-pca.16.o1	Face square to the batter
-m03-pca.16.o2	Keep a clear view of home plate
-m03-pca.16.o3	Set up ahead of any infielder
+m03-pca.16.q	Before the pitch, which starting position should the Base Umpire use?
+m03-pca.16.o0	In front of the infielders, square to the batter
+m03-pca.16.o1	Level with the nearest infielder, facing home plate
+m03-pca.16.o2	In front of the infielders, with a clear view of home plate
+m03-pca.16.o3	Behind the infielders, with a clear view of home plate
 m03-pca.16.why	Before the catcher receives the pitch or the ball is batted, the Base Umpire must not set up ahead of an infielder and must retain an unobstructed view of home plate.
 m03-pca.17.q	On an infield hit with no runners on base, what does the Plate Umpire do?
 m03-pca.17.o0	Move out toward second base, for a possible play on the runner there
@@ -455,7 +455,7 @@ m04-mkc.0.o1	The ball, the pitcher, the catcher, and the base being played
 m04-mkc.0.o2	The ball, the runners, the coaches, and the next base
 m04-mkc.0.o3	The ball, the fielders, the foul lines and the bases
 m04-mkc.0.why	The four elements are the ball, defensive players, offensive players, and the base or area of play.
-m04-mkc.1.q	Under the general Division Principle, subject to the stated exceptions and specific scenario instructions, which umpire normally takes calls at home plate and third base when a Base Umpire goes out on a fly ball?
+m04-mkc.1.q	Under the general Division Principle, who normally covers third base and home after a Base Umpire goes out on a fly ball?
 m04-mkc.1.o0	The remaining Base Umpire
 m04-mkc.1.o1	The Plate Umpire
 m04-mkc.1.o2	Whichever umpire is closest to third base
@@ -481,11 +481,11 @@ m04-mkc.4.o3	Follow the ball toward the outfield fence
 m04-mkc.4.why	Base umpires not going out rotate inside when the ball is in the outfield. When an umpire goes out, the remaining Base Umpire must rotate inside.
 m04-pca.title	Foundations - Three-Umpire Field Mechanics
 m04-pca.nextLabel	Continue to Module 05 - Appendix 4: Elite Positioning Philosophies
-m04-pca.0.q	With no runners on base, a ground ball is hit to the infield resulting in a possible force play at first base. If the batter-runner is called safe at first and continues toward second base, which umpire has rotated into position to make that call, per the Three-Umpire System manual?
-m04-pca.0.o0	The Plate Umpire, trailing the runner all the way to second base
-m04-pca.0.o1	U1, staying at first base to also cover second
-m04-pca.0.o2	U3, rotating to second base in line with the plate umpire
-m04-pca.0.o3	U3, staying at third base in line with the plate umpire
+m04-pca.0.q	No runners on. The batter-runner is safe at first and advances to second. Who covers the play at second?
+m04-pca.0.o0	The Plate Umpire, trailing the batter-runner to second
+m04-pca.0.o1	U1, staying at first base to cover second as well
+m04-pca.0.o2	U3, after rotating from third to second base
+m04-pca.0.o3	U3, staying at third base in case the runner advances
 m04-pca.0.why	U3 rotates to second, in line with the Plate Umpire, ready for a call if the batter-runner is safe at first and continues to second.
 m04-pca.1.q	With no runners on base, U1 goes out on a fly ball to the outfield. If the ball is not caught, which umpire is responsible for taking the batter-runner into second base and around to third base?
 m04-pca.1.o0	The Plate Umpire
@@ -549,9 +549,9 @@ m04-pca.10.o3	Once the runner has rounded second base
 m04-pca.10.why	After a caught fly ball, the remaining Base Umpire who comes inside in front of the last runner may take that runner into third, but only after communicating with the Plate Umpire.
 m04-pca.11.q	Before turning their back to go out on a fly ball, what should the umpire do?
 m04-pca.11.o0	Look at partners, then signal and call "Going"
-m04-pca.11.o1	Wait for the Plate Umpire to assign the ball
-m04-pca.11.o2	Point at the ball and call "Mine"
-m04-pca.11.o3	Turn and run, so that no time is lost
+m04-pca.11.o1	Wait for the Plate Umpire to call the fly ball
+m04-pca.11.o2	Give the other base umpire the first chance to go out
+m04-pca.11.o3	Run straight out calling "Mine", as fly balls are yours
 m04-pca.11.why	Watch the flight of the ball, make umpire-to-umpire eye contact, then indicate and verbalize "Going" before turning your back to take the fly ball.
 m04-pca.12.q	In which direction do umpires signal an out on a caught fly ball in the outfield?
 m04-pca.12.o0	Towards home plate, so the crew can see it
@@ -561,8 +561,8 @@ m04-pca.12.o3	Towards the Plate Umpire, to confirm the catch
 m04-pca.12.why	Stop, decide and communicate. Signal the out toward the ball. Give a no-catch signal for a trapped ball when needed; an obvious no-catch does not require a routine safe signal.
 m04-pca.13.q	Once an umpire has gone out to the outfield, what must they do?
 m04-pca.13.o0	Stay out until play ends, still watching the infield
-m04-pca.13.o1	Stay out until the catch is made, then return to the infield
-m04-pca.13.o2	Move to the nearest base for the next play
+m04-pca.13.o1	Return to the infield straight after the catch
+m04-pca.13.o2	Come back to second base as soon as possible
 m04-pca.13.o3	Stay out, watching the outfielder and the ball until it is thrown in
 m04-pca.13.why	The umpire who goes out remains in the outfield until all play has ceased, while continuing to observe infield action in case information is needed in a crew discussion.
 m04-pca.14.q	Who signals a home run in the Three-Umpire System?
@@ -574,8 +574,8 @@ m04-pca.14.why	The outfield umpire signals the home run. If no Base Umpire moves
 m04-pca.15.q	A base umpire mistakenly does not go out on a fly ball. Who makes the call?
 m04-pca.15.o0	The umpire at second base, if there is one
 m04-pca.15.o1	The plate umpire
-m04-pca.15.o2	The other base umpire
-m04-pca.15.o3	That base umpire, from the infield
+m04-pca.15.o2	The base umpire nearest the ball
+m04-pca.15.o3	The base umpire who did not go out
 m04-pca.15.why	If a Base Umpire mistakenly does not go out on a fly ball, the Plate Umpire makes the call. Base umpires may assist on trapped balls. This does not require the crew to abandon its remaining coverage.
 m04-pca.16.q	With a runner on third, the runner's lead blocks U3's view of home plate. What starting-position adjustment does the guide allow?
 m04-pca.16.o0	Move in front of the shortstop, with the runner behind you
@@ -635,36 +635,43 @@ m05-pca.0.o0	Anticipatory signalling: the "out" was prepared before the play
 m05-pca.0.o1	Affirmation bias: the glove contact "confirmed" an out too early
 m05-pca.0.o2	Parallax error: the umpire was too far from the play
 m05-pca.0.o3	Primary responsibilities: the umpire was at the wrong base
-m05-pca.1.q	A sharp line drive passes over third base and only the Plate Umpire, behind the catcher, sees it. What does Appendix 4 say about judging fair/foul from there?
-m05-pca.1.o0	It is reliable: the slot lines up with the whole field
-m05-pca.1.o1	It is reliable for line drives, though not for home runs
-m05-pca.1.o2	Parallax can mislead; the true view is from on the line
-m05-pca.1.o3	It can be relied on once the umpire moves out in front of the plate
+m05-pca.0.why	Focusing on the glove touching the runner can lead you to decide “out” too early. See both the tag and the runner’s contact with third base as all the elements come together so you can judge which happened first.
+m05-pca.1.q	A sharp line drive passes close to the third-base line, and the Plate Umpire must judge fair or foul from behind the plate. What does Appendix 4 say about this?
+m05-pca.1.o0	No concern: the plate position lines up with the whole field
+m05-pca.1.o1	Call it from memory of where the ball should have gone, not where it went
+m05-pca.1.o2	Parallax matters for home runs, but not for line drives near a base
+m05-pca.1.o3	Parallax can mislead: take a snapshot, then move to the line for another
+m05-pca.1.why	From behind the catcher, the Plate Umpire sees the ball at an angle to the foul line. That angle can make the ball appear to pass on the wrong side of the line. PU should also move to the foul line a view directly along the line gives a clearer basis for the fair/foul decision.
 m05-pca.2.q	To avoid a swipe tag at second base, a runner slides to the back corner of the bag, away from the umpire on the Second Base Diagonal Angle. What does Appendix 4 direct the umpire to do?
 m05-pca.2.o0	Stay on the Diagonal Angle, the set reference for the play
 m05-pca.2.o1	Move to the Point of Plate for a better angle
 m05-pca.2.o2	Adjust along or off the diagonal to keep a clear view
 m05-pca.2.o3	Hold position, then reposition after the play ends
+m05-pca.2.why	As the runner slides toward the back corner of second, the best viewing angle may change. Move along or off the Second Base Diagonal Angle as needed to keep the tag and the runner’s touch of the base in view.
 m05-pca.3.q	On a potential tag play, a runner runs straight at the umpire, who must move suddenly to avoid a collision. What does Appendix 4 say this indicates?
 m05-pca.3.o0	The umpire was in the wrong place or did not let the play develop
 m05-pca.3.o1	The runner interfered, and should be called out for it
 m05-pca.3.o2	The umpire read it well and should hold their ground next time
 m05-pca.3.o3	It is normal: just a part of elite mechanics when played at full speed
+m05-pca.3.why	Having to move suddenly to avoid the runner suggests you were in the runner’s path or moved too early. From your observation position, read the runner’s path and the fielder’s movement, then adjust to a clear angle on the tag.
 m05-pca.4.q	The umpire near second base clearly sees the pitcher's stepping foot land completely outside the pitching lane. The Plate Umpire's angle does not allow a clear view. What does Appendix 4 say the umpire near second base may do?
 m05-pca.4.o0	Stay silent: illegal pitches are the Plate Umpire's call
 m05-pca.4.o1	Tell the Plate Umpire privately at the next break
 m05-pca.4.o2	Call the illegal pitch, if certain
 m05-pca.4.o3	Signal the Plate Umpire if certain, but leave the call to them
-m05-pca.5.q	An umpire starts forming an "out" signal in their mind while the fielder is still completing the tag. What does Appendix 4 say this habit is likely to do?
-m05-pca.5.o0	Disrupt timing and encourage calling early
+m05-pca.4.why	The umpire near second may have a clearer view of the stepping foot than the Plate Umpire. Call an illegal pitch when you clearly see the stepping foot land completely outside the pitching lane.
+m05-pca.5.q	An umpire starts forming an "out" signal in their mind while the fielder is still completing the tag. What is this habit likely to do?
+m05-pca.5.o0	Disrupt timing and lead to calling early
 m05-pca.5.o1	Make no difference for an experienced umpire
 m05-pca.5.o2	Speed up the reaction on bang-bang plays
-m05-pca.5.o3	Matter on balls and strikes more than on tags
+m05-pca.5.o3	Affect force plays, but not tag plays
+m05-pca.5.why	Preparing the out signal before the tag is complete draws your attention away from the end of the play and can lead to an early call. See the play through, process what happened, then decide and signal.
 m05-pca.6.q	In a Four-Umpire system, a fly ball goes into the gap where U1's and U2's areas overlap, and two outfielders converge on it. Which umpire should go out first, according to Appendix 4?
 m05-pca.6.o0	U2 from the centre; U1 goes only if U2 cannot
 m05-pca.6.o1	U1 and U2 together, to double-cover the ball
 m05-pca.6.o2	The Plate Umpire, on converging fly balls
 m05-pca.6.o3	U1; U2 goes only if U1 or U3 does not
+m05-pca.6.why	When two outfielders converge in the area shared by U1 and U2, U1 has the first opportunity to go out. U2 goes out if U1 does not. If U1 goes out, U2 moves inside to cover first and second.
 m05-pca.7.q	Why does Appendix 4 say umpires must identify where on the runner's body the tag is applied?
 m05-pca.7.o0	It decides the true race between the tag and the base
 m05-pca.7.o1	It shows whether the tag was made with the bare hand
@@ -676,16 +683,18 @@ m05-pca.8.o0	The farther one: angle takes priority over distance
 m05-pca.8.o1	The closer one: proximity gives the most accurate view
 m05-pca.8.o2	Whichever the Plate Umpire signals for
 m05-pca.8.o3	The closer one: distance matters more in the outfield
+m05-pca.8.why	Angle takes priority over distance. The farther position gives you a clear view of the ball, the fielder, and the ground, helping you judge whether the ball was caught or trapped.
 m05-pca.9.q	A developing umpire treats their textbook starting position at second base as the place every call must be made from, even as the throw and tag pull the play toward the leading edge. Which principle in Appendix 4 does this miss?
 m05-pca.9.o0	Primary responsibilities: rotate to another base first
 m05-pca.9.o1	Dynamic positioning: there is no "X marks the spot"
 m05-pca.9.o2	Pre-pitch preparation: anticipate the outfielders' depth
 m05-pca.9.o3	Parallax error: get on the plane of the call, not "in line"
-m05-pca.10.q	In the mental snapshot technique, why does the umpire take two "photographs" of a play?
+m05-pca.9.why	The starting position gives you an initial view of the play. As the throw and tag move toward the leading edge, adjust as needed to keep the ball, runner, fielder, and base in view when the tag is applied.
+m05-pca.10.q	What is the purpose of the 'mental snapshot' technique described in Appendix 4?
 m05-pca.10.o0	To compare the call with a replay later
-m05-pca.10.o1	To combine two angles into a clearer 3D picture
-m05-pca.10.o2	To confirm the call against a partner's view
-m05-pca.10.o3	To remember the play for the post-game debrief
+m05-pca.10.o1	To confirm the call against a partner's view
+m05-pca.10.o2	To keep a mental picture of the play in case there is an appeal
+m05-pca.10.o3	To combine two or more angles into a clearer 3D picture
 m05-pca.10.why	Good judgement comes from gathering as much visual information as possible; obtaining the correct angle often matters more than physical proximity.
 m05-pca.11.q	Which sequence does Appendix 4 give for good timing on a play?
 m05-pca.11.o0	Stop, see the play, decide, signal, process the play
@@ -700,10 +709,10 @@ m05-pca.12.o2	Rely on the sound of the play, which is usually accurate
 m05-pca.12.o3	Set the missing part aside, and judge the rest of the play
 m05-pca.12.why	Poor angle or parallax combined with affirmation bias increases the likelihood of an incorrect call; when the eyes are not aligned with the play, the brain fills in missing information, often incorrectly.
 m05-pca.13.q	Under WBSC rules, what standard must be met before the umpire near second base calls an illegal pitch for the stepping foot?
-m05-pca.13.o0	Any part of the foot touching a line of the lane
-m05-pca.13.o1	The foot landing partly outside the lane
-m05-pca.13.o2	The foot landing wholly outside the lane
-m05-pca.13.o3	The pivot foot leaving the lane before the release
+m05-pca.13.o0	The pivot foot leaving the lane before the ball is released
+m05-pca.13.o1	The pivot foot landing outside the lane
+m05-pca.13.o2	Either foot landing partly outside the lane
+m05-pca.13.o3	The stepping foot landing wholly outside the lane
 m05-pca.13.why	Only the stepping foot must land within the pitching lane. The standard for enforcement is clear and obvious; the adjustment to see it is temporary and must not compromise primary responsibilities.
 m05-pca.14.q	According to Appendix 4, who can accurately judge whether a deep fly ball passes inside or outside the foul pole?
 m05-pca.14.o0	The plate umpire, from behind the catcher
@@ -749,11 +758,11 @@ m06-mkc.0.o1	The ball, the defence, the offence and the base or area of play
 m06-mkc.0.o2	The strike zone, the runner's lead, the tag and the glove
 m06-mkc.0.o3	The starting, observation and calling positions, and the base path
 m06-mkc.0.why	The ball, defensive player, offensive players and base or area of play must be seen together, including control of the ball and the tag/base relationship.
-m06-mkc.1.q	Per Appendix 5a, the Point of Plate (POP) position is located approximately how far behind home plate?
-m06-mkc.1.o0	2-3 meters (6-9 feet)
-m06-mkc.1.o1	6-12 meters (20-40 feet)
-m06-mkc.1.o2	3-5 meters (9-15 feet)
-m06-mkc.1.o3	2-4 meters (6-12 feet)
+m06-mkc.1.q	Where is the Point of Plate (POP) area?
+m06-mkc.1.o0	A spot about 1-2 m (3-6 ft) behind home plate
+m06-mkc.1.o1	An area about 6-12 m (20-40 ft) behind home plate
+m06-mkc.1.o2	On the first-base line extension, behind first base
+m06-mkc.1.o3	An area about 2-4 m (6-12 ft) behind home plate
 m06-mkc.1.why	POP is an area approximately 2-4 meters behind home, not a fixed calling spot. Use it when primary duties permit and adjust as the play develops.
 m06-mkc.2.q	According to Appendix 5a, what does "backfilling" mean?
 m06-mkc.2.o0	Clearing the catcher to get a clear view of the whole field
@@ -807,7 +816,7 @@ m06-pca.4.o3	About 3 m (10 ft) for both
 m06-pca.4.why	Appendix 5a gives approximately 5 meters for a force play and 3 meters for a tag play. These are working distances, not the separate before-pitch starting distances. Angle takes priority when angle and distance cannot both be ideal; retain room to adjust and reach the leading edge.
 m06-pca.5.q	U1 needs to come inside to cover more than one base, and stay able to adapt to a late going-out decision or a backfill. Which technique does Appendix 5a describe?
 m06-pca.5.o0	A button hook, turning around the left shoulder
-m06-pca.5.o1	A pivot, keeping the right foot planted at first
+m06-pca.5.o1	A pivot, keeping the right foot planted near first base
 m06-pca.5.o2	A drop step back toward the fence, then across
 m06-pca.5.o3	A button hook, turning around the right shoulder
 m06-pca.5.why	Button-hooking turns around the left shoulder after entering the diamond. It supports multiple-base coverage and adaptation to a changed rotation, backfill or a partner's late decision. U2 also uses it in the four-umpire example when U1 goes out.
@@ -823,11 +832,11 @@ m06-pca.7.o1	U2 must still come inside, just like the other base umpires do
 m06-pca.7.o2	U2 may stay outside, but all come inside if anyone goes out
 m06-pca.7.o3	U2 may stay outside, even if a partner goes out
 m06-pca.7.why	Coming inside is the usual response to the ball in the outfield. Section 5a expressly allows U2 to remain outside if all four elements stay in front and nobody goes out. Any umpire going-out situation requires the remaining Base Umpires to come inside for coverage and in particular backfilling.
-m06-pca.8.q	In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire says they are staying at home. What do the other base umpires do?
-m06-pca.8.o0	U2/U3 covers third; U1 comes inside for first and second
-m06-pca.8.o1	Both stay at second base until the play at home has ended, then rotate
-m06-pca.8.o2	U1 covers third; U2/U3 covers first and second
-m06-pca.8.o3	U2/U3 covers home; the Plate Umpire moves to third
+m06-pca.8.q	In the four-umpire backfill example, U2 or U3 goes out and the Plate Umpire says they are staying at home for a play. What do the other base umpires do?
+m06-pca.8.o0	U2/U3 covers third; U1 comes inside for first and second, if clear
+m06-pca.8.o1	Both stay where they are until the play at home has ended
+m06-pca.8.o2	U1 pushes the Plate Umpire to third, even though the play is at home
+m06-pca.8.o3	U2/U3 covers second; U1 comes inside, if clear, and backfills first
 m06-pca.8.why	The Plate Umpire's home-coverage communication triggers this example. The remaining U2/U3 backfills third. If U1 cannot enter without interference, U1 moves toward the fence near the first-base dugout and the partner stays aware of possible second-base coverage.
 m06-pca.9.q	On a close force play, the runner reaches the base and then the fielder catches the throw. What error does Appendix 5a say an umpire who rushes the call is likely to make?
 m06-pca.9.o0	Call the runner safe, since the throw arrived late
@@ -984,12 +993,12 @@ m07-pca.3.o0	Keep the 5 m force-play distance, and stay at 90 degrees to the thr
 m07-pca.3.o1	Work to about 3 m into foul territory, or step fair for a leading-edge view
 m07-pca.3.o2	Move onto the first-base line extension and use that spot for the pickoff
 m07-pca.3.o3	Move beside the fielder's glove and judge by when the ball arrives
-m07-pca.3.why	Read the runner's path and fielder's action. The guide permits a foul-territory angle within the stated limit or a step inside for a leading-edge view. The objective is to see the tag and base contact together.
-m07-pca.4.q	One Base Umpire goes out on an outfield fly ball. Which statements correctly describe tag-up coverage?
+m07-pca.3.why	Read the runner's path and fielder's action. The guide permits a foul-territory angle within the stated limit or a step inside for a leading-edge view. The objective is to see the tag and base contact together. The speed of the play may dictate the umpires movement, foul is often the best option staying aware of the leading edge.
+m07-pca.4.q	The bases are loaded and one Base Umpire goes out on a fly ball. Which statements about the tag-ups are correct?
 m07-pca.4.s0	The remaining Base Umpire watches the tag-ups at first and second.
 m07-pca.4.s1	The Plate Umpire watches the tag-up at third.
-m07-pca.4.s2	The remaining Base Umpire rotates inside promptly, glancing back when needed to see first touch and the runner.
-m07-pca.4.s3	If a required view was missed, the crew seeks help from the umpire who saw it.
+m07-pca.4.s2	The remaining Base Umpire rotates inside.
+m07-pca.4.s3	If a rotation stops you seeing first touch and the runner together, use your partner's view and say who has it.
 m07-pca.4.o0	Statements 1 and 2 only.
 m07-pca.4.o1	Statements 1, 3 and 4 only.
 m07-pca.4.o2	Statements 2, 3 and 4 only.
@@ -1071,11 +1080,11 @@ m07-pca.16.o1	U3 takes second without a word, and expects U1 to notice and adjus
 m07-pca.16.o2	U3 keeps going out, as signalled, to avoid confusing the crew
 m07-pca.16.o3	U3 calls and signals that they have second; U1 adjusts toward home
 m07-pca.16.why	The correction restores the three-umpire infield rotation and improves coverage around the diamond. The communication is essential because U1 may already have responded to U3's initial movement. Read and coordinate rather than silently reversing the coverage.
-m07-pca.17.q	U3 has gone out and U1 is inside covering first and second. At second, the tag location changes. How should U1 move?
-m07-pca.17.o0	Copy the outside 2BDA angle from inside, and keep that same angle through the tag
-m07-pca.17.o1	Toward the third-base line for a leading-edge tag, toward first for one outside
-m07-pca.17.o2	Move straight in closer on the tag, to make up for a poor angle
-m07-pca.17.o3	Pick a lane from the throw before the runner arrives, then hold it
+m07-pca.17.q	U3 has gone out. U1 is inside and a tag develops at second, but the fielder blocks U1's view of the tag. What should U1 do?
+m07-pca.17.o0	Copy the outside 2BDA angle from inside, and keep it through the tag
+m07-pca.17.o1	Toward third for a leading-edge tag, toward first for one outside the base
+m07-pca.17.o2	Move straight in closer, using distance to make up for the blocked angle
+m07-pca.17.o3	Hold the lane picked from the throw, and adjust on the next play instead
 m07-pca.17.why	Inside positioning has different restrictions from an outside start. Read the likely tag location and use the lane that keeps it in front, then adapt if it changes. These are inside working lanes, not permission to move farther toward 1BLE from the outside third base side alternate. Protect element separation and avoid simply mirroring outside mechanics.
 m07-pca.18.q	How does U3 position for a pickoff throw to third (Appendix 5b)?
 m07-pca.18.o0	Stay at about the starting depth, using the catcher's throw line as the angle
@@ -1133,30 +1142,30 @@ m08-pca.6.o1	Button-hook inside, as on a ball to right field
 m08-pca.6.o2	Rotate to third, so that U3 can take the throw at second
 m08-pca.6.o3	Move toward first and leave the next play at second to U1
 m08-pca.6.why	The detailed ground-ball section specifies staying outside for the left-field return angle. Stating no runners also matches the memory-map example. This does not override the inside rotation required when a Base Umpire goes out.
-m08-pca.7.q	U1 goes out toward right with runners on second and third. How does the rest of the crew cover?
-m08-pca.7.o0	U2 keeps second; U3 takes first and third; PU moves toward first
-m08-pca.7.o1	U3 goes to second, U2 to home, PU takes first and third
-m08-pca.7.o2	U2 rotates to third, U3 covers home, PU takes first and second
+m08-pca.7.q	U1 goes out toward right field with runners on second and third. How does the rest of the crew cover?
+m08-pca.7.o0	U2 keeps second, U3 keeps third, PU moves toward first to help
+m08-pca.7.o1	U3 rotates to second, U2 backfills first, PU covers both home and third
+m08-pca.7.o2	U2 stays outside for first and second, U3 keeps third, PU keeps home
 m08-pca.7.o3	U2 button-hooks in for first and second, U3 keeps third, PU keeps home
-m08-pca.7.why	When U1 goes out, U2 covers first and second and U3 retains third. With the scoring threat from second/third, PU prioritizes home and POP rather than initiating the U2/U3-going-out rotation. This is one reason U1 going out supports efficient coverage.
+m08-pca.7.why	When U1 goes out, U2 covers first and second and U3 retains third. A play may develop at home, PU prioritises home and POP rather than initiating the U2/U3-going-out rotation. This is one reason U1 going out supports efficient coverage.
 m08-pca.8.q	U2 goes out. When does U1 rotate home if there were no runners at the start, compared with runners on?
 m08-pca.8.o0	No runners: as the runner passes second. Runners on: after the touch at first
 m08-pca.8.o1	No runners: at contact. Runners on: once the batter-runner passes second
 m08-pca.8.o2	No runners: after the touch at first. Runners on: as the runner passes second
 m08-pca.8.o3	In both cases: once the batter-runner has passed second and is going to third
-m08-pca.8.why	The detailed PDF distinguishes the no-runner trigger from runners-on timing. The presentation emphasizes not waiting unnecessarily at first when the lead runner can threaten home; use the shoulder check, communicate, and trust the inside umpire's subsequent first-base coverage.
+m08-pca.8.why	The detailed PDF distinguishes the no-runner trigger from runners-on timing. The presentation emphasizes not waiting unnecessarily at first when the lead runner advances to potentially score at home; use the shoulder check, communicate, and trust the inside umpire's subsequent first-base coverage.
 m08-pca.9.q	U2 has gone out. The Plate Umpire reads a quick play at home before U1 can get there, and says they are staying home. What should the crew do?
 m08-pca.9.o0	U3 stays at second; U1 still takes home, as was first assigned to them
 m08-pca.9.o1	U1 continues to POP and shares the home call with PU
 m08-pca.9.o2	The outfield umpire leaves the catch and runs in to cover third base
 m08-pca.9.o3	U3 backfills third; U1 supports first and second, clear of the play
-m08-pca.9.why	The first home play remains the priority. PU's decision triggers the backfill: the remaining U3 fills third, with U1 adjusting as needed for first/second. Do not force a completed home rotation when PU has already taken the call.
+m08-pca.9.why	The first home play remains the priority. PU's decision triggers the backfill: the remaining U3 fills third, with U1 adjusting as needed for first/second.
 m08-pca.10.q	Compare U1 (runner on first) with U3 (runner on third). How do their starting positions differ?
 m08-pca.10.o0	Both 3.5 m back and 2-3 m into foul ground, using the same offset for each
 m08-pca.10.o1	Both 3.5 m back; U3 may sit further into foul ground, since the runner leads at U3
 m08-pca.10.o2	Both 3.5 m back; U1 sits further into foul ground, to look across the returning runner
 m08-pca.10.o3	Both 3.5 m back, each may use an offset chosen before the pitch and kept
-m08-pca.10.why	The corners are not mirror-image starts. At first, the runner leads away from U1, so U1 starts just off the line in foul territory with an unobstructed view of home. Starting 2-3 meters off the line unnecessarily lengthens the route inside if the tag requires it. At third, the runner can lead in front of U3, so U3 may need a greater foul-territory offset to retain the view of the pitcher, runner, batter and plate. Both read the actual tag and adjust; neither offset is a fixed calling position. The former runner-on-second U3 reference remains approximately 4.5 meters behind third, just off the line.
+m08-pca.10.why	The corners are not mirror-image starts. At first, the runner leads away from U1, so U1 starts just off the line in foul territory with an unobstructed view of home. Starting 2-3 meters off the line unnecessarily lengthens the route inside if the tag requires it. At third, the runner can lead in front of U3, so U3 may need a greater foul-territory distance from the line to retain the view of the pitcher, runner, batter and plate. Both read the actual tag and adjust; neither position is a fixed calling position.
 m08-pca.11.q	Runners on base and U3 goes out. How are the tag-ups shared?
 m08-pca.11.o0	U1 watches first and second, U2 watches third, PU watches the catch
 m08-pca.11.o1	PU watches first and second; U1 stays at first; U2 moves toward home

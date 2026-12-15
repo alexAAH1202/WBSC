@@ -191,6 +191,10 @@ def import_(path, dry):
             continue
         head = [cell(c.value) for c in ws[1]]
         col = {h: k for k, h in enumerate(head)}
+        for alias, h in (('Correct', 'Correct (letter)'), ('Statements', 'Statements (one per line)'),
+                         ('Keep option order', 'Keep option order (Yes = do not shuffle)')):
+            if alias in col and h not in col:   # older or hand-made workbooks
+                col[h] = col[alias]
         need = ['ID', 'Question', 'Correct (letter)', 'Manual reference'] + ['Option ' + LETTERS[k] for k in range(NOPTS)]
         missing = [h for h in need if h not in col]
         if missing:
@@ -209,7 +213,22 @@ def import_(path, dry):
             if len(opts) < 2 or '' in opts:
                 errors.append(where + ': needs at least two options, with no gaps')
                 continue
-            letter = g('Correct (letter)').upper()[:1]
+            raw = g('Correct (letter)')
+            m = re.match(r'^\s*([A-Za-z])\s*(?:[:.)]\s*(.*))?$', raw, re.S)
+            letter = m.group(1).upper() if m and (m.group(2) is not None or len(raw.strip()) == 1) else ''
+            text = (m.group(2) if m and m.group(2) is not None else ('' if letter else raw)).strip()
+            if text:   # "C: answer text" or just the answer text: it must match an option
+                hit = [LETTERS[k] for k, o in enumerate(opts) if o.strip() == text]
+                if not hit and letter:   # a letter was given: it decides; the copied text is only for reading
+                    report.append(where + ': Correct is %s; its copied text differs from option %s (letter used)' % (letter, letter))
+                    hit = [letter]
+                if not hit:
+                    errors.append(where + ': the Correct text does not match any option')
+                    continue
+                if letter and letter not in hit:
+                    errors.append(where + ': Correct says %s but its text is option %s' % (letter, hit[0]))
+                    continue
+                letter = hit[0]
             if not letter or LETTERS.find(letter) < 0 or LETTERS.index(letter) >= len(opts):
                 errors.append(where + ': Correct must be one of ' + ', '.join(LETTERS[:len(opts)]))
                 continue

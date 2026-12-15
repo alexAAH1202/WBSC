@@ -123,11 +123,11 @@ m05-pca.0.o0	Señalización anticipada: el «out» se preparó antes de la jugad
 m05-pca.0.o1	Sesgo de afirmación: el contacto del guante "confirmó" un out demasiado pronto
 m05-pca.0.o2	Error de paralaje: el árbitro estaba demasiado lejos de la jugada
 m05-pca.0.o3	Responsabilidades principales: el árbitro estaba en la base equivocada
-m05-pca.1.q	Una línea fuerte pasa sobre tercera base y solo la ve el árbitro de home, detrás del receptor. ¿Qué dice el Apéndice 4 sobre juzgar fair o foul desde ahí?
-m05-pca.1.o0	Es fiable: el slot está alineado con todo el campo
-m05-pca.1.o1	Es fiable en líneas, aunque no en home runs
-m05-pca.1.o2	El paralaje puede engañar; la visión real es desde la línea
-m05-pca.1.o3	Es fiable una vez que el árbitro sale delante del plato
+m05-pca.1.q	Una línea fuerte pasa cerca de la línea de tercera, y el Árbitro de Home debe juzgar fair o foul desde detrás del plato. ¿Qué dice el Apéndice 4 sobre esto?
+m05-pca.1.o0	No es un problema: la posición del plato está alineada con todo el campo
+m05-pca.1.o1	Decidir de memoria por dónde debería haber ido la bola, no por dónde fue
+m05-pca.1.o2	El paralaje importa en los jonrones, pero no en las líneas cerca de una base
+m05-pca.1.o3	El paralaje puede engañar: tomar una instantánea y luego ir a la línea por otra
 m05-pca.2.q	Para evitar un tag de barrido en segunda base, un corredor se desliza hacia la esquina trasera de la base, lejos del árbitro situado en el Ángulo Diagonal de Segunda Base. ¿Qué indica el Apéndice 4 que haga el árbitro?
 m05-pca.2.o0	Quedarse en el Ángulo Diagonal, la referencia fijada para la jugada
 m05-pca.2.o1	Ir al Punto del Plato para tener un mejor ángulo
@@ -143,11 +143,11 @@ m05-pca.4.o0	Callar: los lanzamientos ilegales son decisión del Árbitro de Hom
 m05-pca.4.o1	Decírselo en privado al árbitro de home en la siguiente pausa
 m05-pca.4.o2	Cantar el lanzamiento ilegal, si está seguro
 m05-pca.4.o3	Avisar al Árbitro de Home si estás seguro, pero dejarle la decisión
-m05-pca.5.q	Un árbitro empieza a formar mentalmente la señal de "out" mientras el fildeador aún está completando el tag. ¿Qué dice el Apéndice 4 que suele provocar este hábito?
-m05-pca.5.o0	Altera el ritmo y favorece decidir antes de tiempo
+m05-pca.5.q	Un árbitro empieza a formar mentalmente la señal de «out» mientras el fildeador aún está completando el tag. ¿Qué es probable que provoque este hábito?
+m05-pca.5.o0	Alterar el ritmo y llevar a decidir antes de tiempo
 m05-pca.5.o1	No cambia nada en un árbitro con experiencia
 m05-pca.5.o2	Acelera la reacción en jugadas muy ajustadas
-m05-pca.5.o3	Afecta más a bolas y strikes que a los tags
+m05-pca.5.o3	Afectar a las jugadas forzadas, pero no a las de tag
 m05-pca.6.q	En un sistema de Cuatro Árbitros, un fly va al hueco donde se solapan las zonas de U1 y U2, y dos jardineros convergen sobre él. Según el Apéndice 4, ¿qué árbitro debe salir primero?
 m05-pca.6.o0	U2 desde el centro; U1 va solo si U2 no puede
 m05-pca.6.o1	U1 y U2 juntos, para cubrir la pelota por partida doble
@@ -177,10 +177,10 @@ m07-pca.nextLabel	Continúa con la presentación - Apéndice 5c y d: Sistemas de
 m08-pca.title	Apéndice 5c y d: Sistemas de cuatro, cinco y seis árbitros
 m08-pca.nextLabel	Has completado los ocho módulos obligatorios - consulta tu registro completo de evaluaciones
 m02-pca.10.q	Entre entradas en el Sistema de Un Árbitro, ¿dónde se coloca el árbitro de home?
-m02-pca.10.o0	A un tercio de una línea de foul, 30 cm dentro del territorio foul
-m02-pca.10.o1	Hacia la mitad de una línea de foul, de pie sobre la línea, mirando a home
-m02-pca.10.o2	Delante del plato, mirando al círculo del lanzador con la careta puesta
-m02-pca.10.o3	Cerca del círculo del lanzador, de frente a home
+m02-pca.10.o0	Cerca de la placa del lanzador, mirando a home, apartado de los calentamientos
+m02-pca.10.o1	Detrás del receptor, en la posición habitual, listo para el siguiente lanzamiento
+m02-pca.10.o2	A un tercio del camino hacia primera o tercera, alternando cada media entrada
+m02-pca.10.o3	En segunda base, mirando a home, apartado de los fildeadores
 m02-pca.10.why	El árbitro se coloca mirando al cuadro con las manos relajadas a los lados y la máscara bajo el brazo izquierdo.
 m02-pca.11.q	Entre entradas en el Sistema de Un Árbitro, ¿de qué lado se coloca el árbitro de home?
 m02-pca.11.o0	El lado del equipo que sale a defender
@@ -206,18 +206,18 @@ m02-pca.14.o1	Por la derecha, incluso con un bateador derecho
 m02-pca.14.o2	Por el lado del bateador
 m02-pca.14.o3	Por la izquierda, incluso con un bateador zurdo
 m02-pca.14.why	Si la pelota va cerca de la línea de foul, el árbitro se mueve a la línea y se coloca a horcajadas sobre ella para decidir si es fair o foul.
-m02-pca.15.q	Con corredores en base, ¿a quién dice el Sistema de Un Árbitro que se debe dar prioridad en el posicionamiento del árbitro?
-m02-pca.15.o0	El corredor de tercera base
-m02-pca.15.o1	Al corredor de adelante
-m02-pca.15.o2	Al jugador de campo que tiene la pelota
-m02-pca.15.o3	Al bateador-corredor
+m02-pca.15.q	Mientras sigues un batazo con corredores avanzando, ¿qué debes observar cuando llegan a cada base?
+m02-pca.15.o0	El corredor de tercera base, que es el corredor adelantado
+m02-pca.15.o1	Si cada corredor pisa cada base, incluido el plato
+m02-pca.15.o2	El fildeador con la bola, para juzgar cualquier tiro que llegue
+m02-pca.15.o3	El bateador-corredor, como el corredor con más probabilidades de ser out
 m02-pca.15.why	En cada batazo el árbitro sale de detrás del plato hacia el cuadro para tener la mejor vista de la jugada que se desarrolla.
-m02-pca.16.q	Aparte de bolas y strikes, ¿qué dice el Sistema de Un Árbitro sobre desde dónde tomar tus decisiones?
-m02-pca.16.o0	Salir de detrás del plato antes de tomar cualquier decisión
-m02-pca.16.o1	Decidir desde detrás del plato, para no estorbar a los jugadores
-m02-pca.16.o2	Salir de detrás del plato cuando la jugada es en segunda o tercera
-m02-pca.16.o3	Salir cuando es probable que un coach cuestione la decisión
-m02-pca.16.why	El manual dice que nunca debes tomar una decisión sin salir de detrás del plato. En cada pelota bateada, sal rápido hacia el cuadro para tener la mejor visión de la jugada.
+m02-pca.16.q	Aparte de bolas y strikes, ¿qué dice el manual del Sistema de Un Árbitro sobre desde dónde tomar tus decisiones?
+m02-pca.16.o0	Dejar que los equipos y los coaches decidan las demás jugadas
+m02-pca.16.o1	Salir primero de detrás del plato, salvo que la jugada sea en home
+m02-pca.16.o2	Decidirlas desde detrás del plato, salvo que un jugador estorbe
+m02-pca.16.o3	Tomar cada decisión desde donde estés cuando llegue la bola
+m02-pca.16.why	El árbitro único no tiene compañero que le ayude, así que debe moverse con decisión para conseguir la mejor posición posible, pararse y tomar la decisión.
 m02-pca.17.q	¿Qué motivo da el manual para saber dónde están los corredores cada vez que se lanza la pelota?
 m02-pca.17.o0	Para saber qué base cubrir a continuación
 m02-pca.17.o1	Para juzgar si un corredor salió antes de tiempo de una base
@@ -236,11 +236,11 @@ m02-pca.19.o1	De bolas, strikes y jugadas en el plato de home
 m02-pca.19.o2	De todas, salvo obstrucción e interferencia
 m02-pca.19.o3	De bolas y strikes; los entrenadores ayudan con el resto
 m02-pca.19.why	Es evidente que no se verá todo lo que ocurra, por lo que el árbitro único debe moverse con determinación por el cuadro y dentro de él para obtener la mejor posición.
-m05-pca.10.q	En la técnica de la instantánea mental, ¿por qué toma el árbitro dos "fotografías" de una jugada?
+m05-pca.10.q	¿Cuál es el propósito de la técnica de la «instantánea mental» descrita en el Apéndice 4?
 m05-pca.10.o0	Para comparar la decisión con una repetición después
-m05-pca.10.o1	Para combinar dos ángulos en una imagen 3D más clara
-m05-pca.10.o2	Para confirmar la decisión con la visión de un compañero
-m05-pca.10.o3	Para recordar la jugada en la reunión posterior al partido
+m05-pca.10.o1	Confirmar la decisión con la visión de un compañero
+m05-pca.10.o2	Guardar una imagen mental de la jugada por si hay una apelación
+m05-pca.10.o3	Combinar dos o más ángulos en una imagen 3D más clara
 m05-pca.10.why	El buen criterio nace de reunir la mayor cantidad posible de información visual; obtener el ángulo correcto suele importar más que la proximidad física.
 m05-pca.11.q	¿Qué secuencia da el Apéndice 4 para el buen momento de decisión en una jugada?
 m05-pca.11.o0	Parar, ver la jugada, decidir, señalar, procesar la jugada
@@ -255,10 +255,10 @@ m05-pca.12.o2	Basarse en el sonido de la jugada, que suele ser preciso
 m05-pca.12.o3	Dejar de lado la parte que falta y juzgar el resto de la jugada
 m05-pca.12.why	Un mal ángulo o el paralaje combinados con el sesgo de afirmación aumentan la probabilidad de una decisión incorrecta; cuando los ojos no están alineados con la jugada, el cerebro rellena la información que falta, a menudo de forma errónea.
 m05-pca.13.q	Según las reglas WBSC, ¿qué criterio debe cumplirse para que el árbitro cercano a segunda base cante lanzamiento ilegal por el pie de avance?
-m05-pca.13.o0	Que cualquier parte del pie toque una línea del carril
-m05-pca.13.o1	Que el pie caiga en parte fuera del carril
-m05-pca.13.o2	Que el pie caiga totalmente fuera del carril
-m05-pca.13.o3	Que el pie de apoyo salga del carril antes de soltar la pelota
+m05-pca.13.o0	El pie de pivote saliendo del carril antes de soltar la bola
+m05-pca.13.o1	El pie de pivote cayendo fuera del carril
+m05-pca.13.o2	Cualquiera de los dos pies cayendo en parte fuera del carril
+m05-pca.13.o3	El pie de paso cayendo completamente fuera del carril
 m05-pca.13.why	Solo el pie de avance debe caer dentro del carril de lanzamiento. El criterio para sancionar es que sea claro y evidente; el ajuste para verlo es temporal y no debe comprometer las responsabilidades principales.
 m05-pca.14.q	Según el Apéndice 4, ¿quién puede juzgar con precisión si un fly profundo pasa por dentro o por fuera del poste de foul?
 m05-pca.14.o0	El árbitro de home, desde detrás del receptor
@@ -366,11 +366,11 @@ m01-pca.10.o1	Fair: señalar en el primer toque sin esperar a que caiga la bola
 m01-pca.10.o2	Fair: pero esperar a que termine la jugada para señalar
 m01-pca.10.o3	Foul: el fildeador estaba en territorio foul al soltarla
 m01-pca.10.why	La nueva sección separa el momento del fair/foul del momento de la atrapada. En este fly, el estado fair/foul lo determina la posición de la pelota en el primer toque, y la indicación no debe esperar a una atrapada completa.
-m01-pca.11.q	En primera base, el fildeador está claramente fuera de la base mucho antes de que llegue el tiro, y al corredor no le hacen tag. ¿Cómo dice la guía que debes señalar?
-m01-pca.11.o0	Una señal de safe rutinaria, sin señalar "Fuera" para vender
-m01-pca.11.o1	Señalar y cantar «Off» en voz alta, para vender la decisión a todos
-m01-pca.11.o2	Una señal de out, porque el tiro llegó antes que el corredor
-m01-pca.11.o3	Ninguna señal, ya que todos vieron el pie salir de la base
+m01-pca.11.q	En primera, el fildeador está claramente fuera de la base mucho antes de que llegue el tiro, y el corredor llega a primera sin tag. ¿Cómo debes señalar?
+m01-pca.11.o0	Una decisión y señal de safe rutinarias; reservar el «Off» señalado para una jugada apretada
+m01-pca.11.o1	Señalar con fuerza y cantar «Off» en voz alta, por obvia que sea la jugada
+m01-pca.11.o2	Una señal de out, ya que la bola llegó antes que el corredor
+m01-pca.11.o3	Ninguna decisión, ya que el pie fuera de la base fue obvio para todos
 m01-pca.11.why	La guía de 2026 indica que no hay que vender innecesariamente un pie levantado evidente. La mecánica descriptiva más enérgica es para un pie levantado tardío o ajustado en el que la razón del safe debe quedar clara. Reserva este tipo de mecánica para cuando tenga más impacto, solo cuando haga falta.
 m01-pca.12.q	La pelota está muerta y el árbitro de home está ocupado con sustituciones. Varios jugadores ofensivos de más se juntan cerca de home con el bateador en espera. ¿Quién dice la guía que debe ocuparse normalmente?
 m01-pca.12.o0	El árbitro de home, cuando termine con las sustituciones
@@ -438,11 +438,11 @@ m01-pca.2.o1	Tomar una decisión y después pedir a la cuadrilla la ayuda que ne
 m01-pca.2.o2	Cantar out al corredor, ya que la bola llegó claramente antes a la base
 m01-pca.2.o3	Esperar a que un entrenador pida una reunión del equipo arbitral
 m01-pca.2.why	El árbitro responsable debe tomar una decisión y después consultar al equipo arbitral si es necesario. Un compañero puede haber visto el tag pero haberse perdido otra parte de la jugada, así que la decisión no debe transferirse sin más. Nunca adivines un out.
-m01-pca.3.q	No se atrapa un tercer strike. La primera base está ocupada y hay un out. ¿Qué comunicación exige la guía al árbitro de home?
-m01-pca.3.o0	Cantar "Strike tres... ¡Out!" y repetir el out si el bateador corre
-m01-pca.3.o1	Cantar «Strike tres» y repetirlo si el bateador corre
+m01-pca.3.q	No se atrapa un tercer strike. Hay corredor en primera y un out. ¿Qué debe cantar el Árbitro de Home?
+m01-pca.3.o0	Cantar «Strike tres», señalar y cantar «¡Out!», y repetir el out si el bateador corre
+m01-pca.3.o1	Dar solo la señal de strike, y dejar que los jugadores decidan si el bateador está out
 m01-pca.3.o2	Cantar "No atrapada" y señalar al bateador hacia primera
-m01-pca.3.o3	Cantar "Strike tres" y esperar a que la defensa apele
+m01-pca.3.o3	Cantar «Strike tres» y esperar la apelación de la defensa antes de cantar el out
 m01-pca.3.why	Con la primera base ocupada y menos de dos outs, el bateador queda out automáticamente en el tercer strike aunque no sea atrapado. La guía exige expresamente comunicar con claridad el strike y el out, incluido reforzarlo si el bateador empieza a correr hacia primera.
 m01-pca.4.q	Hay dos outs. Un corredor está a punto de cruzar home mientras a otro corredor le hacen tag en segunda base. ¿Qué dice la guía que debe hacer preferentemente el árbitro de base?
 m01-pca.4.o0	Decir "Tag" en voz alta en el momento exacto del tag
@@ -451,10 +451,10 @@ m01-pca.4.o2	Señalar el plato de home para indicar que la carrera cuenta
 m01-pca.4.o3	Señalar «Out» después de que el corredor de tercera pise home
 m01-pca.4.why	La guía recomienda una señal verbal inmediata y fuerte, "Tag", en el punto de contacto. Esto ayuda al árbitro de home a comparar el tag con el toque de home mientras el árbitro que decide juzga el control de la pelota. La señal no declara por sí sola un out; si el corredor es safe, usa la señal y la voz de safe según corresponda.
 m03-mkc.0.q	Según el manual del Sistema de Dos Árbitros, ¿cuál de los siguientes NO es uno de los «Cuatro Elementos Esenciales» que el árbitro debe mantener a la vista sin obstáculos?
-m03-mkc.0.o0	La pelota.
-m03-mkc.0.o1	El marcador.
-m03-mkc.0.o2	Los jugadores ofensivos.
-m03-mkc.0.o3	Los jugadores defensivos.
+m03-mkc.0.o0	La bola
+m03-mkc.0.o1	El lugar de donde salió el tiro
+m03-mkc.0.o2	Los jugadores a la ofensiva
+m03-mkc.0.o3	Los jugadores a la defensa
 m03-mkc.0.why	Los Cuatro Elementos Esenciales son la pelota, los jugadores defensivos, los jugadores ofensivos y la base o la zona de la jugada.
 m03-mkc.1.q	Según el Principio de División, y salvo sus excepciones indicadas, ¿qué árbitro decide normalmente en home y en tercera base?
 m03-mkc.1.o0	Los dos árbitros conjuntamente.
@@ -487,9 +487,9 @@ m03-pca.0.o2	El árbitro de base.
 m03-pca.0.o3	El árbitro de home, porque la pelota bateada fue fair.
 m03-pca.0.why	El árbitro de base entra en territorio fair, deja que la pelota lo oriente hacia la jugada y después se detiene, espera, decide y señala. La jugada en primera es del árbitro de base.
 m03-pca.1.q	Con un corredor en primera, un roletazo puede convertirse en doble play. ¿Qué indica el manual que haga el árbitro de base?
-m03-pca.1.o0	Moverse hacia la primera jugada y decidir todas las jugadas del primer tiro
+m03-pca.1.o0	Moverse rápidamente hacia la base donde se hará la primera jugada
 m03-pca.1.o1	Quedarse cerca de primera hasta que termine el tiro a primera
-m03-pca.1.o2	Moverse hacia tercera base para cubrir el avance del corredor
+m03-pca.1.o2	Moverse rápidamente hacia tercera para cubrir el avance del corredor
 m03-pca.1.o3	Dejar primera al Árbitro de Home e ir a cubrir segunda
 m03-pca.1.why	Anticipa el doble play y muévete hacia la base donde se producirá la primera jugada. Deja que la pelota te oriente hacia la jugada y después detente, espera, decide y señala.
 m03-pca.2.q	Con un corredor en primera base, el bateador batea un fly al outfield que es atrapado. ¿Qué árbitro es responsable de la decisión del tag-up en primera?
@@ -528,11 +528,11 @@ m03-pca.7.o1	Detrás y a un lado del segunda base, inclinado hacia primera
 m03-pca.7.o2	Detrás y a un lado del campocorto, inclinado hacia el corredor
 m03-pca.7.o3	Detrás de segunda base, sobre el césped de los jardines
 m03-pca.7.why	Con un corredor solo en segunda, el árbitro de base empieza detrás y a un lado del campocorto, inclinado hacia ese corredor, manteniendo la visión del lanzador, el corredor y la zona de home.
-m03-pca.8.q	El árbitro de base está colocado para una posible jugada en primera y queda claro que el tiro exigirá un tag en lugar de un forzado. Según el manual, ¿qué ajuste debe hacer?
-m03-pca.8.o0	Ir a unos 3,5 metros (10-12 pies) para ver y decidir la jugada
-m03-pca.8.o1	Quedarse a unos 5,5 metros (18 pies), igual que en una jugada forzada
-m03-pca.8.o2	Moverse a 4-5 metros (15 pies) detrás de la línea de base
-m03-pca.8.o3	Retroceder más en territorio foul para un ángulo más amplio del tag
+m03-pca.8.q	El Árbitro de Base está preparado para una jugada en primera. El tiro saca al primera base de la base, así que la jugada pasa a ser de tag en vez de forzada. ¿Qué ajuste debe hacer el Árbitro de Base?
+m03-pca.8.o0	Ir a unos 3,5 m (10-12 pies), con un ángulo que muestre el tag y la base
+m03-pca.8.o1	Quedarse a unos 5,5 m (18 pies), la distancia para una jugada forzada en primera
+m03-pca.8.o2	Ir a 4-5 m (15 pies) detrás de la línea de base, para ver llegar el tiro
+m03-pca.8.o3	Retroceder más en territorio foul, para un ángulo más amplio de toda la jugada
 m03-pca.8.why	La guía indica unos 5,5 metros (18 pies) para las jugadas forzadas y 3,5 metros (10-12 pies) para las jugadas de tag. Ajústate para la jugada de tag manteniendo delante los Cuatro Elementos Esenciales.
 m03-pca.9.q	Con corredores en primera y tercera, batean un roletazo. La defensa consigue un out forzado en segunda y luego tira a home para el corredor de tercera. ¿Quién decide la jugada en home?
 m03-pca.9.o0	Árbitro de Base, que decide los tiros en un rodado al cuadro
@@ -559,10 +559,10 @@ m03-pca.12.o2	Cantar "Tiempo" para reorganizar la cobertura
 m03-pca.12.o3	Encargarte tú de las jugadas en ambas bases, si puedes
 m03-pca.12.why	La sección de excepciones exige expresamente comunicar cuando los árbitros deben desviarse. Una comunicación clara ayuda al equipo arbitral a mantener la cobertura y a evitar decisiones contradictorias.
 m03-pca.13.q	Cuando el lanzador se coloca en posición de set (manos juntas), ¿cómo debe colocar los pies el árbitro de base?
-m03-pca.13.o0	Un pie bien por delante del otro, con el peso hacia delante
-m03-pca.13.o1	Juntos, con el peso en los talones
-m03-pca.13.o2	Lo más separados posible, con las rodillas bloqueadas
-m03-pca.13.o3	Al menos a la anchura de los hombros, relajado pero quieto
+m03-pca.13.o0	Un pie bien por delante del otro, con el peso yendo hacia delante
+m03-pca.13.o1	Juntos, con el peso apoyado atrás en los talones
+m03-pca.13.o2	Lo más separados posible, con las rodillas bloqueadas, para que el cuerpo no se mueva
+m03-pca.13.o3	Al menos a la anchura de los hombros, a una distancia cómoda, relajado pero quieto
 m03-pca.13.why	Cuando el lanzador junta las manos, coloca los pies a una distancia cómoda, al menos al ancho de los hombros, y permanece relajado pero quieto. En el lanzamiento, desbloquea ligeramente las rodillas, con el peso suavemente sobre la parte delantera de los pies y las manos cerca del cinturón.
 m03-pca.14.q	El bateador es zurdo y batea la pelota. ¿Por dónde dice la guía que sale el árbitro de home de detrás del receptor?
 m03-pca.14.o0	Por la derecha, con un bateador zurdo
@@ -576,11 +576,11 @@ m03-pca.15.o1	Entrar en el infield y prepararse para llevar al bateador-corredor
 m03-pca.15.o2	Cantar "Bola muerta" solo porque el tiro se pasó.
 m03-pca.15.o3	Seguir la pelota hacia el outfield y abandonar al bateador-corredor.
 m03-pca.15.why	En un tiro desviado tras esta jugada del infield, el árbitro de base entra en el infield y se prepara para segunda y tercera. El enunciado indica que la pelota sigue en juego.
-m03-pca.16.q	Antes del lanzamiento, ¿cuál de estas cosas NO debe hacer el árbitro de base?
-m03-pca.16.o0	Estar relajado, concentrado en el lanzamiento y el bateador
-m03-pca.16.o1	Colocarse de frente al bateador
-m03-pca.16.o2	Mantener una visión clara de home
-m03-pca.16.o3	Colocarse por delante de cualquier jugador de cuadro
+m03-pca.16.q	Antes del lanzamiento, ¿qué posición inicial debe usar el Árbitro de Base?
+m03-pca.16.o0	Delante de los jugadores de cuadro, de frente al bateador
+m03-pca.16.o1	A la altura del jugador de cuadro más cercano, mirando a home
+m03-pca.16.o2	Delante de los jugadores de cuadro, con una visión clara de home
+m03-pca.16.o3	Detrás de los jugadores de cuadro, con una visión clara de home
 m03-pca.16.why	Antes de que el receptor reciba el lanzamiento o se batee la pelota, el árbitro de base no debe colocarse por delante de un jugador de cuadro y debe mantener una visión sin obstáculos de home.
 m03-pca.17.q	En un batazo al cuadro sin corredores en base, ¿qué hace el árbitro de home?
 m03-pca.17.o0	Salir hacia segunda, por una posible jugada sobre el corredor allí
@@ -606,7 +606,7 @@ m04-mkc.0.o1	La bola, el lanzador, el receptor y la base en juego
 m04-mkc.0.o2	La bola, los corredores, los coaches y la siguiente base
 m04-mkc.0.o3	La pelota, los fildeadores, las líneas de foul y las bases
 m04-mkc.0.why	Los cuatro elementos son la pelota, los jugadores defensivos, los jugadores ofensivos y la base o la zona de la jugada.
-m04-mkc.1.q	Según el Principio de División general, salvo las excepciones indicadas y las instrucciones concretas de cada situación, ¿qué árbitro decide normalmente en home y en tercera cuando un árbitro de base sale a un fly?
+m04-mkc.1.q	Según el Principio de División general, ¿quién cubre normalmente tercera y home cuando un Árbitro de Base sale por una elevada?
 m04-mkc.1.o0	El árbitro de base que queda
 m04-mkc.1.o1	El árbitro de home
 m04-mkc.1.o2	El árbitro que esté más cerca de tercera
@@ -630,11 +630,11 @@ m04-mkc.4.o1	Quedarse en posición de preparado en su base original
 m04-mkc.4.o2	Rotar hacia el interior del diamante
 m04-mkc.4.o3	Seguir la pelota hacia la cerca del outfield
 m04-mkc.4.why	Los árbitros de base que no salen rotan hacia dentro cuando la pelota está en el outfield. Cuando un árbitro sale, el árbitro de base que queda debe rotar hacia dentro.
-m04-pca.0.q	Sin corredores en base, se batea un rodado al infield que da lugar a una posible jugada forzada en primera. Si el bateador-corredor es safe en primera y sigue hacia segunda, ¿qué árbitro ha rotado para decidir esa jugada, según el manual del Sistema de Tres Árbitros?
-m04-pca.0.o0	El Árbitro de Home, siguiendo al corredor hasta segunda base
-m04-pca.0.o1	U1, que se queda en primera y cubre también segunda
-m04-pca.0.o2	U3, que rota a segunda en línea con el árbitro de home
-m04-pca.0.o3	U3, quedándose en tercera en línea con el árbitro de home
+m04-pca.0.q	Sin corredores. El bateador-corredor queda safe en primera y avanza a segunda. ¿Quién cubre la jugada en segunda?
+m04-pca.0.o0	El Árbitro de Home, siguiendo al bateador-corredor hasta segunda
+m04-pca.0.o1	U1, quedándose en primera para cubrir también segunda
+m04-pca.0.o2	U3, tras rotar de tercera a segunda base
+m04-pca.0.o3	U3, quedándose en tercera por si el corredor avanza
 m04-pca.0.why	U3 rota a segunda, en línea con el árbitro de home, preparado para decidir si el bateador-corredor es safe en primera y sigue hacia segunda.
 m04-pca.1.q	Sin corredores en base, U1 sale a un fly al outfield. Si la pelota no es atrapada, ¿qué árbitro es responsable de llevar al bateador-corredor a segunda y hasta tercera?
 m04-pca.1.o0	El árbitro de home
@@ -698,9 +698,9 @@ m04-pca.10.o3	Cuando el corredor ha doblado por segunda
 m04-pca.10.why	Tras un fly atrapado, el árbitro de base que queda y entra por delante del último corredor puede llevarlo hasta tercera, pero solo después de comunicarlo al árbitro de home.
 m04-pca.11.q	Antes de dar la espalda para salir a un fly, ¿qué debe hacer el árbitro?
 m04-pca.11.o0	Mirar a los compañeros y luego señalar y decir "Voy"
-m04-pca.11.o1	Esperar a que el árbitro de home asigne la pelota
-m04-pca.11.o2	Señalar la pelota y decir "Mía"
-m04-pca.11.o3	Girarse y correr, para no perder tiempo
+m04-pca.11.o1	Esperar a que el Árbitro de Home cante la elevada
+m04-pca.11.o2	Dar al otro árbitro de base la primera opción de salir
+m04-pca.11.o3	Salir corriendo cantando «Mía», ya que las elevadas son tuyas
 m04-pca.11.why	Observa la trayectoria de la pelota, establece contacto visual con los otros árbitros y luego indica y di en voz alta «Voy» antes de dar la espalda para encargarte del fly.
 m04-pca.12.q	¿Hacia dónde señalan los árbitros el out en un fly atrapado en el outfield?
 m04-pca.12.o0	Hacia el plato de home, para que el equipo arbitral lo vea
@@ -710,8 +710,8 @@ m04-pca.12.o3	Hacia el árbitro de home, para confirmar la atrapada
 m04-pca.12.why	Detente, decide y comunica. Señala el out hacia la pelota. Haz la señal de no atrapada cuando la pelota se atrape a ras de suelo y haga falta; una no atrapada evidente no requiere una señal de safe rutinaria.
 m04-pca.13.q	Una vez que un árbitro ha salido al outfield, ¿qué debe hacer?
 m04-pca.13.o0	Quedarse fuera hasta que acabe la jugada, sin dejar de mirar el cuadro
-m04-pca.13.o1	Quedarse fuera hasta la atrapada y luego volver al cuadro
-m04-pca.13.o2	Ir a la base más cercana para la siguiente jugada
+m04-pca.13.o1	Volver al cuadro justo después de la atrapada
+m04-pca.13.o2	Volver a segunda base lo antes posible
 m04-pca.13.o3	Quedarse fuera, mirando al jardinero y la bola hasta que la devuelva
 m04-pca.13.why	El árbitro que sale se queda en el outfield hasta que termina toda la acción, sin dejar de observar lo que ocurre en el infield por si se necesita información en una consulta del equipo arbitral.
 m04-pca.14.q	¿Quién señala un home run en el Sistema de Tres Árbitros?
@@ -723,8 +723,8 @@ m04-pca.14.why	El árbitro del outfield señala el home run. Si ningún árbitro
 m04-pca.15.q	Un árbitro de base, por error, no sale a por un fly. ¿Quién toma la decisión?
 m04-pca.15.o0	El árbitro de segunda base, si lo hay
 m04-pca.15.o1	El árbitro de home
-m04-pca.15.o2	El otro árbitro de base
-m04-pca.15.o3	Ese árbitro de base, desde el cuadro
+m04-pca.15.o2	El árbitro de base más cercano a la bola
+m04-pca.15.o3	El árbitro de base que no salió
 m04-pca.15.why	Si un árbitro de base no sale a un fly por error, decide el árbitro de home. Los árbitros de base pueden ayudar en las pelotas atrapadas a ras de suelo. Esto no obliga al equipo arbitral a abandonar el resto de su cobertura.
 m04-pca.16.q	Con un corredor en tercera, la salida del corredor tapa a U3 la visión del plato de home. ¿Qué ajuste de la posición inicial permite la guía?
 m04-pca.16.o0	Colocarse delante del campocorto, con el corredor detrás
@@ -756,11 +756,11 @@ m06-mkc.0.o1	La bola, la defensa, la ofensiva y la base o zona de juego
 m06-mkc.0.o2	La zona de strike, la salida del corredor, el tag y el guante
 m06-mkc.0.o3	Las posiciones de inicio, observación y decisión, y la ruta a la base
 m06-mkc.0.why	La pelota, el jugador defensivo, los jugadores ofensivos y la base o la zona de la jugada deben verse a la vez, incluido el control de la pelota y la relación entre el tag y la base.
-m06-mkc.1.q	Según el Apéndice 5a, ¿aproximadamente a qué distancia detrás de home se encuentra la posición Point of Plate (POP)?
-m06-mkc.1.o0	2-3 metros (6-9 pies)
-m06-mkc.1.o1	6-12 metros (20-40 pies)
-m06-mkc.1.o2	3-5 metros (9-15 pies)
-m06-mkc.1.o3	2-4 metros (6-12 pies)
+m06-mkc.1.q	¿Dónde está la zona del Punto del Plato (POP)?
+m06-mkc.1.o0	Un punto a unos 1-2 m (3-6 pies) detrás del plato
+m06-mkc.1.o1	Una zona a unos 6-12 m (20-40 pies) detrás del plato
+m06-mkc.1.o2	En la prolongación de la línea de primera, detrás de primera base
+m06-mkc.1.o3	Una zona a unos 2-4 m (6-12 pies) detrás del plato
 m06-mkc.1.why	El POP es una zona situada aproximadamente a 2-4 metros detrás de home, no un punto fijo de decisión. Úsalo cuando tus funciones principales lo permitan y ajústate a medida que se desarrolla la jugada.
 m06-mkc.2.q	Según el Apéndice 5a, ¿qué significa "backfilling"?
 m06-mkc.2.o0	Apartarse del receptor para ver bien todo el campo
@@ -812,7 +812,7 @@ m06-pca.4.o3	Unos 3 m (10 pies) para ambas
 m06-pca.4.why	El Apéndice 5a indica aproximadamente 5 metros para una jugada forzada y 3 metros para una jugada de tag. Son distancias de trabajo, no las distancias iniciales previas al lanzamiento. El ángulo tiene prioridad cuando ángulo y distancia no pueden ser ideales a la vez; conserva margen para ajustarte y llegar al borde de entrada.
 m06-pca.5.q	U1 tiene que entrar para cubrir más de una base y seguir pudiendo adaptarse a una decisión tardía de salir o a un backfill. ¿Qué técnica describe el Apéndice 5a?
 m06-pca.5.o0	Un button-hook, girando sobre el hombro izquierdo
-m06-pca.5.o1	Un pivote, con el pie derecho fijo en primera
+m06-pca.5.o1	Un pivote, manteniendo el pie derecho fijo cerca de primera base
 m06-pca.5.o2	Un paso atrás hacia la valla y luego cruzar
 m06-pca.5.o3	Un button-hook, girando sobre el hombro derecho
 m06-pca.5.why	El button-hook gira sobre el hombro izquierdo después de entrar en el diamante. Facilita cubrir varias bases y adaptarse a un cambio de rotación, a un backfill o a la decisión tardía de un compañero. U2 también lo usa en el ejemplo de cuatro árbitros cuando U1 sale.
@@ -828,11 +828,11 @@ m06-pca.7.o1	U2 debe entrar igualmente, como los demás árbitros de base
 m06-pca.7.o2	U2 puede quedarse fuera, pero todos entran si alguien sale
 m06-pca.7.o3	U2 puede quedarse fuera, aunque un compañero salga
 m06-pca.7.why	Entrar en el diamante es la respuesta habitual cuando la pelota está en el outfield. La sección 5a permite expresamente a U2 quedarse fuera si los cuatro elementos siguen delante y nadie sale. Cualquier situación en la que un árbitro sale obliga a los demás árbitros de base a entrar para la cobertura y, en particular, para el backfill.
-m06-pca.8.q	En el ejemplo de backfill con cuatro árbitros, U2 o U3 sale y el árbitro de home dice que se queda en home. ¿Qué hacen los demás árbitros de base?
-m06-pca.8.o0	U2/U3 cubre tercera; U1 entra para primera y segunda
-m06-pca.8.o1	Ambos se quedan en segunda hasta que termina la jugada en home, y luego rotan
-m06-pca.8.o2	U1 cubre tercera; U2/U3 cubre primera y segunda
-m06-pca.8.o3	U2/U3 cubre home; el árbitro de home va a tercera
+m06-pca.8.q	En el ejemplo de backfill con cuatro árbitros, U2 o U3 sale y el Árbitro de Home avisa de que se queda en home para una jugada. ¿Qué hacen los otros árbitros de base?
+m06-pca.8.o0	U2/U3 cubre tercera; U1 entra para primera y segunda, si tiene paso libre
+m06-pca.8.o1	Ambos se quedan donde están hasta que termine la jugada en home
+m06-pca.8.o2	U1 empuja al Árbitro de Home a tercera, aunque la jugada sea en home
+m06-pca.8.o3	U2/U3 cubre segunda; U1 entra, si tiene paso libre, y hace el backfill a primera
 m06-pca.8.why	La comunicación del árbitro de home sobre la cobertura de home activa este ejemplo. El U2/U3 que queda hace el backfill a tercera. Si U1 no puede entrar sin interferir, U1 se desplaza hacia la cerca cerca del dugout de primera y el compañero tiene en cuenta una posible cobertura de segunda.
 m06-pca.9.q	En una jugada forzada ajustada, el corredor llega a la base y después el fildeador atrapa el tiro. ¿Qué error dice el Apéndice 5a que probablemente cometa un árbitro que se precipita?
 m06-pca.9.o0	Cantar safe al corredor, ya que el tiro llegó tarde
@@ -953,12 +953,12 @@ m07-pca.3.o0	Mantener los 5 m de una jugada forzada y quedarse a 90 grados del t
 m07-pca.3.o1	Ir a unos 3 m en territorio foul, o entrar a fair para ver el borde de entrada
 m07-pca.3.o2	Ir a la prolongación de la línea de primera y usar ese punto para el pickoff
 m07-pca.3.o3	Ponerse junto al guante del fildeador y juzgar por cuándo llega la bola
-m07-pca.3.why	Lee la trayectoria del corredor y la acción del fildeador. La guía permite un ángulo en territorio foul dentro del límite indicado o entrar un paso para ver el borde de entrada. El objetivo es ver a la vez el tag y el contacto con la base.
-m07-pca.4.q	Un árbitro de base sale a un fly al outfield. ¿Qué afirmaciones describen correctamente la cobertura de los tag-ups?
+m07-pca.3.why	Lee la trayectoria del corredor y la acción del fildeador. La guía permite un ángulo en territorio foul dentro del límite indicado o un paso hacia dentro para ver el borde de entrada. El objetivo es ver juntos el tag y el contacto con la base. La velocidad de la jugada puede dictar el movimiento del árbitro; foul suele ser la mejor opción, sin perder de vista el borde de entrada.
+m07-pca.4.q	Las bases están llenas y un Árbitro de Base sale por una elevada. ¿Qué afirmaciones sobre los pisa y sale son correctas?
 m07-pca.4.s0	El Árbitro de Base que queda vigila los pisa y sale en primera y segunda.
 m07-pca.4.s1	El Árbitro de Home vigila el pisa y sale en tercera.
-m07-pca.4.s2	El Árbitro de Base que queda rota hacia dentro enseguida, mirando atrás cuando haga falta para ver el primer toque y al corredor.
-m07-pca.4.s3	Si no se vio algo necesario, la cuadrilla pide ayuda al árbitro que lo vio.
+m07-pca.4.s2	El Árbitro de Base que queda rota hacia dentro.
+m07-pca.4.s3	Si una rotación te impide ver a la vez el primer toque y al corredor, usa la visión de tu compañero y di quién lo tiene.
 m07-pca.4.o0	Solo las afirmaciones 1 y 2.
 m07-pca.4.o1	Solo las afirmaciones 1, 3 y 4.
 m07-pca.4.o2	Solo las afirmaciones 2, 3 y 4.
@@ -1040,11 +1040,11 @@ m07-pca.16.o1	U3 toma segunda sin decir nada, y espera que U1 lo note y se ajust
 m07-pca.16.o2	U3 sigue saliendo, como señaló, para no confundir a la cuadrilla
 m07-pca.16.o3	U3 avisa y señala que tiene segunda; U1 se ajusta hacia home
 m07-pca.16.why	La corrección recupera la rotación del infield de tres árbitros y mejora la cobertura alrededor del diamante. La comunicación es esencial porque U1 puede haber reaccionado ya al movimiento inicial de U3. Lee la jugada y coordínate en lugar de invertir la cobertura sin decir nada.
-m07-pca.17.q	U3 ha salido y U1 está dentro cubriendo primera y segunda. En segunda, cambia el lugar del tag. ¿Cómo debe moverse U1?
-m07-pca.17.o0	Copiar desde dentro el ángulo exterior de la 2BDA y mantener ese mismo ángulo durante el tag
-m07-pca.17.o1	Hacia la línea de tercera para un tag en el borde de entrada, hacia primera para uno por fuera
-m07-pca.17.o2	Acercarse en línea recta al tag, para compensar un mal ángulo
-m07-pca.17.o3	Elegir un carril según el tiro antes de que llegue el corredor y mantenerlo
+m07-pca.17.q	U3 ha salido. U1 está dentro y se desarrolla un tag en segunda, pero el fildeador le tapa a U1 la visión del tag. ¿Qué debe hacer U1?
+m07-pca.17.o0	Copiar desde dentro el ángulo exterior de la 2BDA y mantenerlo durante el tag
+m07-pca.17.o1	Hacia tercera para un tag en el borde de entrada, hacia primera para uno por fuera de la base
+m07-pca.17.o2	Acercarse en línea recta, usando la distancia para compensar el ángulo tapado
+m07-pca.17.o3	Mantener el carril elegido según el tiro, y ajustarse en la siguiente jugada
 m07-pca.17.why	La colocación interior tiene restricciones distintas de las de una posición inicial exterior. Lee el lugar probable del tag y usa el carril que lo mantenga delante, y adáptate si cambia. Son carriles de trabajo interiores, no un permiso para desplazarse más hacia la 1BLE desde la alternativa exterior del lado de tercera. Protege la separación de los elementos y evita simplemente reproducir la mecánica exterior.
 m07-pca.18.q	¿Cómo se sitúa U3 para un tiro de pickoff a tercera (Apéndice 5b)?
 m07-pca.18.o0	Quedarse más o menos a la profundidad inicial, usando la línea de tiro del receptor como ángulo
@@ -1130,30 +1130,30 @@ m08-pca.6.o1	Hacer el button-hook hacia dentro, como en una bola al jardín dere
 m08-pca.6.o2	Rotar a tercera, para que U3 pueda tomar el tiro en segunda
 m08-pca.6.o3	Ir hacia primera y dejar a U1 la siguiente jugada en segunda
 m08-pca.6.why	La sección detallada de rodados indica quedarse fuera para tener el ángulo del tiro de vuelta desde la izquierda. Indicar que no hay corredores también coincide con el ejemplo del mapa de memoria. Esto no anula la rotación interior obligatoria cuando sale un árbitro de base.
-m08-pca.7.q	U1 sale hacia la derecha con corredores en segunda y tercera. ¿Cómo cubre el resto de la cuadrilla?
-m08-pca.7.o0	U2 mantiene segunda; U3 toma primera y tercera; el PU va hacia primera
-m08-pca.7.o1	U3 va a segunda, U2 a home, el PU toma primera y tercera
-m08-pca.7.o2	U2 rota a tercera, U3 cubre home, el PU toma primera y segunda
+m08-pca.7.q	U1 sale hacia el jardín derecho con corredores en segunda y tercera. ¿Cómo cubre el resto de la cuadrilla?
+m08-pca.7.o0	U2 mantiene segunda, U3 mantiene tercera, el PU va hacia primera para ayudar
+m08-pca.7.o1	U3 rota a segunda, U2 hace el backfill a primera, el PU cubre home y tercera
+m08-pca.7.o2	U2 se queda fuera para primera y segunda, U3 mantiene tercera, el PU mantiene home
 m08-pca.7.o3	U2 hace el button-hook hacia dentro para primera y segunda, U3 mantiene tercera, el PU mantiene home
-m08-pca.7.why	Cuando U1 sale, U2 cubre primera y segunda y U3 se queda con tercera. Con la amenaza de anotación desde segunda o tercera, PU da prioridad a home y al POP en lugar de iniciar la rotación de U2/U3 que salen. Es una de las razones por las que la salida de U1 favorece una cobertura eficaz.
+m08-pca.7.why	Cuando U1 sale, U2 cubre primera y segunda y U3 mantiene tercera. Puede desarrollarse una jugada en home: el PU prioriza home y el POP en lugar de iniciar la rotación de cuando sale U2/U3. Es una de las razones por las que la salida de U1 favorece una cobertura eficiente.
 m08-pca.8.q	U2 sale. ¿Cuándo rota U1 a home si no había corredores al principio, comparado con corredores en base?
 m08-pca.8.o0	Sin corredores: cuando el corredor pasa segunda. Con corredores: tras el toque en primera
 m08-pca.8.o1	Sin corredores: en el contacto. Con corredores: cuando el bateador-corredor pasa segunda
 m08-pca.8.o2	Sin corredores: tras el toque en primera. Con corredores: cuando el corredor pasa segunda
 m08-pca.8.o3	En ambos casos: cuando el bateador-corredor ha pasado segunda y va hacia tercera
-m08-pca.8.why	El PDF detallado distingue el momento sin corredores del momento con corredores. La presentación insiste en no esperar sin necesidad en primera cuando el corredor adelantado puede amenazar home; mira por encima del hombro, comunícate y confía en la cobertura posterior de primera del árbitro que está dentro.
+m08-pca.8.why	El PDF detallado distingue el momento de rotar sin corredores del momento con corredores. La presentación insiste en no esperar sin necesidad en primera cuando el corredor adelantado avanza y puede anotar en home; mira por encima del hombro, comunica y confía en que el árbitro de dentro cubrirá después primera.
 m08-pca.9.q	U2 ha salido. El Árbitro de Home lee una jugada rápida en home antes de que U1 pueda llegar, y avisa de que se queda en home. ¿Qué debe hacer la cuadrilla?
 m08-pca.9.o0	U3 se queda en segunda; U1 sigue tomando home, como se le asignó al principio
 m08-pca.9.o1	U1 sigue hasta el POP y comparte la decisión en home con el PU
 m08-pca.9.o2	El árbitro de jardín deja la atrapada y corre a cubrir tercera base
 m08-pca.9.o3	U3 hace el backfill a tercera; U1 apoya primera y segunda, sin estorbar la jugada
-m08-pca.9.why	La primera jugada en home sigue siendo la prioridad. La decisión de PU activa el backfill: U3, que queda dentro, ocupa tercera y U1 se ajusta según haga falta para primera y segunda. No fuerces una rotación completa a home cuando PU ya se ha hecho cargo de la decisión.
+m08-pca.9.why	La primera jugada en home sigue siendo la prioridad. La decisión del PU activa el backfill: U3, que queda libre, cubre tercera, y U1 se ajusta según haga falta para primera y segunda.
 m08-pca.10.q	Compara a U1 (corredor en primera) con U3 (corredor en tercera). ¿En qué se diferencian sus posiciones iniciales?
 m08-pca.10.o0	Ambos a 3,5 m atrás y 2-3 m en territorio foul, con la misma separación cada uno
 m08-pca.10.o1	Ambos a 3,5 m atrás; U3 puede separarse más en territorio foul, ya que el corredor se adelanta hacia U3
 m08-pca.10.o2	Ambos a 3,5 m atrás; U1 se separa más en territorio foul, para mirar a través del corredor que vuelve
 m08-pca.10.o3	Ambos a 3,5 m atrás, cada uno puede usar una separación elegida antes del lanzamiento y mantenerla
-m08-pca.10.why	Las esquinas no son posiciones simétricas. En primera, el corredor despega alejándose de U1, así que U1 empieza justo fuera de la línea en territorio foul con una visión sin obstáculos de home. Empezar a 2-3 metros de la línea alarga sin necesidad la ruta hacia dentro si el tag lo exige. En tercera, el corredor puede despegar delante de U3, así que U3 puede necesitar más separación en territorio foul para mantener la visión del lanzador, el corredor, el bateador y el plato. Los dos leen el tag real y se ajustan; ninguna de las separaciones es una posición fija de decisión. La referencia anterior de U3 con corredor en segunda sigue siendo aproximadamente 4,5 metros detrás de tercera, justo fuera de la línea.
+m08-pca.10.why	Las esquinas no son posiciones simétricas. En primera, el corredor se aleja de U1, así que U1 empieza justo fuera de la línea en territorio foul con una visión libre de home. Empezar a 2-3 metros de la línea alarga sin necesidad la ruta hacia dentro si el tag lo requiere. En tercera, el corredor puede adelantarse por delante de U3, así que U3 puede necesitar separarse más de la línea en territorio foul para mantener la visión del lanzador, el corredor, el bateador y el plato. Ambos leen el tag real y se ajustan; ninguna de las dos es una posición fija de decisión.
 m08-pca.11.q	Corredores en base y U3 sale. ¿Cómo se reparten los pisa y sale?
 m08-pca.11.o0	U1 vigila primera y segunda, U2 vigila tercera, el PU vigila la atrapada
 m08-pca.11.o1	El PU vigila primera y segunda; U1 se queda en primera; U2 va hacia home
@@ -1231,3 +1231,12 @@ m08-pca.21.why	Las afirmaciones 1, 2 y 4 son correctas. Los árbitros de outfiel
 m02-mkc.1.why	Si la pelota está cerca de la línea de foul, el árbitro de home va a la línea y se coloca a horcajadas sobre ella para decidir fair o foul.
 m02-mkc.4.why	En todos los casos, el árbitro de home barre el plato y comprueba que el campo está despejado y listo para jugar; después se coloca detrás del receptor.
 m05-pca.7.why	El punto de contacto en el cuerpo del corredor determina la verdadera carrera entre el tag y la llegada del corredor a la base. Leer mal dónde se aplica el tag puede llevar a un orden equivocado de los hechos.
+m05-pca.0.why	Fijarse en el guante tocando al corredor puede llevarte a decidir «out» demasiado pronto. Mira tanto el tag como el contacto del corredor con tercera cuando se juntan todos los elementos, para juzgar qué ocurrió primero.
+m05-pca.1.why	Desde detrás del receptor, el Árbitro de Home ve la bola en ángulo respecto a la línea de foul. Ese ángulo puede hacer que la bola parezca pasar por el lado equivocado de la línea. El PU también debe ir a la línea de foul: una visión directa a lo largo de la línea da una base más clara para decidir fair o foul.
+m05-pca.2.why	Cuando el corredor se desliza hacia la esquina trasera de segunda, el mejor ángulo de visión puede cambiar. Muévete a lo largo de la Diagonal de Segunda Base o fuera de ella según haga falta, para mantener a la vista el tag y el contacto del corredor con la base.
+m05-pca.3.why	Tener que moverte de golpe para evitar al corredor indica que estabas en su trayectoria o te moviste demasiado pronto. Desde tu posición de observación, lee la trayectoria del corredor y el movimiento del fildeador, y luego ajústate a un ángulo claro sobre el tag.
+m05-pca.4.why	El árbitro cerca de segunda puede ver el pie de paso mejor que el Árbitro de Home. Canta lanzamiento ilegal cuando veas claramente que el pie de paso cae completamente fuera del carril de lanzamiento.
+m05-pca.5.why	Preparar la señal de out antes de que termine el tag aparta tu atención del final de la jugada y puede llevar a una decisión prematura. Mira la jugada hasta el final, procesa lo que pasó, y luego decide y señala.
+m05-pca.6.why	Cuando dos jardineros convergen en la zona compartida por U1 y U2, U1 tiene la primera opción de salir. U2 sale si U1 no lo hace. Si U1 sale, U2 entra para cubrir primera y segunda.
+m05-pca.8.why	El ángulo tiene prioridad sobre la distancia. La posición más lejana te da una visión clara de la bola, el fildeador y el suelo, y te ayuda a juzgar si la bola se atrapó limpiamente o tras botar.
+m05-pca.9.why	La posición inicial te da una primera visión de la jugada. Cuando el tiro y el tag se desplazan hacia el borde de entrada, ajústate lo necesario para mantener a la vista la bola, el corredor, el fildeador y la base en el momento del tag.
