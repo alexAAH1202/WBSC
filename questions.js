@@ -519,7 +519,7 @@ var QUIZ_BANK = {
         "why": "The umpire also hustles the teams on and off the field."
       },
       {
-        "q": "How many warm-up pitches are allowed at the start of each inning after the first inning?",
+        "q": "How many warm-up pitches are normally allowed at the start of each subsequent half inning when the same pitcher continues from the previous inning?",
         "options": [
           "Five",
           "Two",
@@ -527,7 +527,7 @@ var QUIZ_BANK = {
           "Eight"
         ],
         "ref": "Appendix 1 (One-Umpire Field Mechanics), \"Starting Position - Plate umpire\", page 5",
-        "why": "Five warm-up pitches are allowed for each pitcher in the first inning and with each new pitcher."
+        "why": "Five warm-up pitches are allowed in the first inning and for each new pitcher. A pitcher who continues from the previous inning normally has three at the start of each later half inning."
       },
       {
         "q": "During the warm-up pitches, what should the plate umpire tell the catcher?",

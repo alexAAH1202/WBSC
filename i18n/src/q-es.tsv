@@ -188,12 +188,12 @@ m02-pca.11.o1	El lado del equipo que sale del campo
 m02-pca.11.o2	El lado del banquillo del equipo local
 m02-pca.11.o3	El lado del banquillo del equipo visitante
 m02-pca.11.why	El árbitro también apura a los equipos para que entren y salgan del campo.
-m02-pca.12.q	¿Cuántos lanzamientos de calentamiento se permiten al inicio de cada entrada después de la primera?
+m02-pca.12.q	¿Cuántos lanzamientos de calentamiento se permiten normalmente al inicio de cada media entrada siguiente cuando continúa el mismo lanzador de la entrada anterior?
 m02-pca.12.o0	Cinco
 m02-pca.12.o1	Dos
 m02-pca.12.o2	Tres
 m02-pca.12.o3	Ocho
-m02-pca.12.why	Se permiten cinco lanzamientos de calentamiento a cada lanzador en la primera entrada y con cada nuevo lanzador.
+m02-pca.12.why	Se permiten cinco lanzamientos de calentamiento en la primera entrada y a cada nuevo lanzador. Un lanzador que continúa de la entrada anterior tiene normalmente tres al inicio de cada media entrada posterior.
 m02-pca.13.q	Durante los lanzamientos de calentamiento, ¿qué debe decirle el árbitro de home al receptor?
 m02-pca.13.o0	Cuándo se ha lanzado el penúltimo lanzamiento de calentamiento
 m02-pca.13.o1	Cuando se ha hecho el primero de los lanzamientos de calentamiento
