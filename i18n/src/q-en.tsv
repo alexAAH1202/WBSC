@@ -245,12 +245,12 @@ m02-pca.11.o1	The side of the team coming off the field
 m02-pca.11.o2	The side of the home team's dugout
 m02-pca.11.o3	The side of the visiting team's dugout
 m02-pca.11.why	The umpire also hustles the teams on and off the field.
-m02-pca.12.q	How many warm-up pitches are allowed at the start of each inning after the first inning?
+m02-pca.12.q	How many warm-up pitches are normally allowed at the start of each subsequent half inning when the same pitcher continues from the previous inning?
 m02-pca.12.o0	Five
 m02-pca.12.o1	Two
 m02-pca.12.o2	Three
 m02-pca.12.o3	Eight
-m02-pca.12.why	Five warm-up pitches are allowed for each pitcher in the first inning and with each new pitcher.
+m02-pca.12.why	Five warm-up pitches are allowed in the first inning and for each new pitcher. A pitcher who continues from the previous inning normally has three at the start of each later half inning.
 m02-pca.13.q	During the warm-up pitches, what should the plate umpire tell the catcher?
 m02-pca.13.o0	When the second to last warm-up pitch has been thrown
 m02-pca.13.o1	When the first of the warm-up pitches has been thrown
